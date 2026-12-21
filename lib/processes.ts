@@ -1,4 +1,5 @@
 import importedCatalog from "./generated/drive-catalog.json";
+import bookCatalog from "./generated/book-catalog.json";
 import { wireDrawingMarkdown } from "./wire-drawing-profile";
 export type Process = {
   slug: string;
@@ -158,4 +159,25 @@ export const processGroups = [
   { name: "Hybrid Processes", count: 5 },
 ];
 
-export const processes: Process[] = [...(importedCatalog as Process[]), ...originalProcesses.filter(p => !importedCatalog.some(i => i.slug === p.slug))];
+type BookProcess = {
+  slug: string; name: string; family: string; group: string; summary: string; description: string;
+  materials: string[]; applications: string[]; markdown: string; alt: string; diagram: string;
+};
+
+const proposedBookProcesses: Process[] = (bookCatalog as BookProcess[]).map(row => ({
+  slug: row.slug, name: row.name, family: row.family, group: row.group,
+  summary: row.summary, description: row.description,
+  materials: row.materials, applications: row.applications,
+  characteristics: [], features: [], related: [],
+  accent: "#7896aa", icon: row.name[0], status: "Proposed",
+  bundledMarkdown: row.markdown, sourceFile: row.name + " (OMKAR original educational profile)",
+  images: [{
+    key: row.slug + "-original", title: row.name + " process schematic",
+    source: "Original OMKAR educational illustration", localSrc: row.diagram, alt: row.alt,
+  }],
+}));
+
+export const processes: Process[] = [
+  ...(importedCatalog as Process[]), ...proposedBookProcesses,
+  ...originalProcesses.filter(p => !importedCatalog.some(i => i.slug === p.slug)),
+];
