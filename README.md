@@ -52,6 +52,12 @@ Migration `002_accounts_editing_reports.sql` creates isolated account-role, cont
 
 Admins can edit existing process metadata and Markdown, capability names/definitions, and machine-type names/descriptions. Publishing takes effect through the authenticated catalog/content APIs without deployment or approval. Original R2 documents remain preserved. Version checks reject stale writes; every successful publish has an audited revision. Members can submit corrections from any page, see their own requests and administrator responses; admins can resolve or dismiss requests.
 
+#### Structured process suggestions
+
+Members use **Add Process** to submit a new profile or **Report an issue** to suggest an addition, edit, or removal on an existing profile. Admin review identifies these change types and displays the proposed text beside any original text. Approving a structured process change publishes it in the same transaction as the review and creates an audit revision. Declining leaves the published text unchanged. General reports still require manual follow-up.
+
+Apply `supabase/migrations/004_structured_suggestion_review.sql` to the target Supabase database before deploying these app changes. Test the workflow in staging with a member and an administrator. The in-app help chat reads the member’s catalog and does not require model credentials. For bulk catalog intake, use the [reviewed batch preflight](imports/PROCESS-BATCH.md).
+
 Before enabling the production login gate, configure Supabase Auth Site URL to `https://omkar-rust.vercel.app` and allow `https://omkar-rust.vercel.app/auth/confirm`. Confirm email delivery for public users (custom SMTP is required by Supabase for arbitrary recipient addresses). The initial administrator must sign up and verify their own email; no shared admin password is created.
 
 Validation: `node --env-file=.env.production.local scripts/test-auth-integration.mjs` uses temporary verified test users and cleans up its own records. Run only against a staging/unmodified test entry (`capability:gas-compression` must have no managed revision). It covers anonymous access, role escalation denial, RLS, correction privacy, CSRF, direct publishing, revision history and stale edits. It does not send emails or validate email deliverability.
