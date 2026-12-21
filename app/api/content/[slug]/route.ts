@@ -11,9 +11,9 @@ export async function GET(request: Request, { params }: { params: Promise<{slug:
   const process = processes.find(p=>p.slug===slug);
   if(!/^[a-z0-9][a-z0-9-]{0,149}$/.test(slug))return new Response('Not found',{status:404});
   try {
-    const edited = await managedEntry(`process:${slug}`);
+    const edited = await managedEntry(`process:${slug}`).catch(error => { if (process?.bundledMarkdown) return null; throw error; });
     if(!process&&!(edited&&asReviewedProcess(slug,edited.data)))return new Response('Not found',{status:404});
-    const text = edited?.data.markdown ?? (process?.sourceKey ? await getR2Text(process.sourceKey) : null);
+    const text = edited?.data.markdown ?? process?.bundledMarkdown ?? (process?.sourceKey ? await getR2Text(process.sourceKey) : null);
     if (!text) return new Response('Content temporarily unavailable', { status:503 });
     if (new URL(request.url).searchParams.has('download')) return new Response(text, { headers: { 'Content-Type':'text/markdown; charset=utf-8', 'Content-Disposition':`attachment; filename="${slug}.md"`, 'X-Content-Type-Options':'nosniff' } });
     return Response.json({markdown:normalizeMarkdown(text)}, {headers:{'Cache-Control':'private, no-store'}});

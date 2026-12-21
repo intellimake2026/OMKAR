@@ -1,4 +1,5 @@
 import importedCatalog from "./generated/drive-catalog.json";
+import { wireDrawingMarkdown } from "./wire-drawing-profile";
 export type Process = {
   slug: string;
   name: string;
@@ -14,7 +15,8 @@ export type Process = {
   icon: string;
   sourceKey?: string;
   sourceFile?: string;
-  images?: { key: string; title: string; source: string }[];
+  bundledMarkdown?: string;
+  images?: { key: string; title: string; source: string; localSrc?: string; alt?: string }[];
   status?: "Imported" | "Proposed" | "Reviewed" | "Verified" | "Established";
   related?: string[];
   parameters?: { name: string; value: string; unit: string; context: string; source: string }[];
@@ -23,6 +25,31 @@ export type Process = {
 };
 
 const originalProcesses: Process[] = [
+  {
+    slug: "wire-drawing",
+    name: "Wire Drawing",
+    family: "Forming",
+    group: "Deformation",
+    summary: "Pull metal stock through a die to produce smaller-diameter wire.",
+    description: "Wire drawing pulls a metal rod or wire through a die. The opening reduces the stock’s cross-section by deforming it, rather than by cutting material away.",
+    characteristics: ["Material deforms through a die", "Pulling force is applied at the exit", "May use several dies in sequence"],
+    features: ["Smaller cross-section", "Controlled wire diameter"],
+    materials: ["Steel", "Copper", "Aluminum"],
+    applications: ["Electrical conductors", "Wire stock"],
+    accent: "#7896aa",
+    icon: "W",
+    status: "Proposed",
+    bundledMarkdown: wireDrawingMarkdown,
+    sourceFile: "Wire Drawing (OMKAR original educational profile)",
+    images: [{
+      key: "wire-drawing-original",
+      title: "Wire Drawing process schematic",
+      source: "Original OMKAR educational illustration",
+      localSrc: "/process-diagrams/wire-drawing.jpeg",
+      alt: "A larger metal rod enters a sectioned drawing die from the left and leaves as thinner wire on the right.",
+    }],
+    related: [],
+  },
   {
     slug: "broaching",
     name: "Broaching",

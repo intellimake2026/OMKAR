@@ -66,7 +66,7 @@ export async function PATCH(request:Request){
       markdown:`# ${change.field}\n\n### Full Overview\n${change.after}\n\n### Contributor references\n${report.message}`};
     }else{
      if(!base&&managed?.data.createdFromProposal!==true)return new Response('Process no longer exists.',{status:409});
-     const current=managed?.data[field!]??(field==='markdown'?(base?.sourceKey?await getR2Text(base.sourceKey):undefined):base?.[field!]);
+     const current=managed?.data[field!]??(field==='markdown'?(base?.bundledMarkdown ?? (base?.sourceKey?await getR2Text(base.sourceKey):undefined)):base?.[field!]);
      if(typeof current!=='string')return new Response('This field is unavailable for automatic approval.',{status:409});
      const updated=applyReviewChange(current,change);
      if(updated===undefined)return new Response('The current text does not uniquely match this proposal. Compare the live page before resubmitting.',{status:409});

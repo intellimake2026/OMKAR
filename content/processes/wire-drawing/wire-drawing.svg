@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2816" height="1536" viewBox="0 0 1408 768">
+<defs>
+  <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1">
+    <stop stop-color="#5f6b75"/><stop offset=".23" stop-color="#abb7c0"/><stop offset=".39" stop-color="#f2f5f7"/><stop offset=".54" stop-color="#c2c9cf"/><stop offset=".87" stop-color="#75818b"/><stop offset="1" stop-color="#4d5761"/>
+  </linearGradient>
+  <linearGradient id="blue" x1="0" y1="0" x2=".95" y2="1">
+    <stop stop-color="#c8d6df"/><stop offset=".55" stop-color="#879eaf"/><stop offset="1" stop-color="#526a7d"/>
+  </linearGradient>
+  <linearGradient id="dark" x1="0" y1="0" x2="0" y2="1">
+    <stop stop-color="#a2b7c5"/><stop offset="1" stop-color="#526676"/>
+  </linearGradient>
+  <marker id="arrow" viewBox="0 0 10 8" markerWidth="9" markerHeight="8" refX="9" refY="4" orient="auto">
+    <path d="M0 0 10 4 0 8 2.2 4Z" fill="#181c20"/>
+  </marker>
+  <marker id="flow" viewBox="0 0 14 10" markerWidth="9" markerHeight="7" refX="13" refY="5" orient="auto">
+    <path d="M0 0 14 5 0 10 3 5Z" fill="#181c20"/>
+  </marker>
+  <pattern id="hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(30)">
+    <path d="M0 0V9" stroke="#5a7181" stroke-width="1.2" opacity=".6"/>
+  </pattern>
+</defs>
+<rect width="1408" height="768" fill="#fff"/>
+<g fill="#16191d" font-family="Arial, Helvetica, sans-serif">
+  <text x="64" y="105" font-size="65" font-weight="900" letter-spacing="1.6">WIRE DRAWING</text>
+  <text x="65" y="148" font-size="31" font-weight="500">Single-pass deformation</text>
+  <text x="65" y="714" fill="#4b5865" font-size="18" letter-spacing="1.2">OMKAR / PROCESS SCHEMATIC / NOT TO SCALE</text>
+</g>
+
+<!-- Isometric, partially cut-away die and support block. -->
+<g stroke="#20272d" stroke-width="4" stroke-linejoin="round">
+  <path d="M409 570 737 570 954 483 954 514 738 604 409 604Z" fill="#617687"/>
+  <path d="M409 570 737 570 954 483 639 483Z" fill="url(#blue)"/>
+  <path d="M526 492V368L656 314V433Z" fill="url(#blue)"/>
+  <path d="M526 492 706 492 836 437 836 470 706 527 526 527Z" fill="url(#dark)"/>
+  <path d="M546 541 728 541 873 482" fill="none" opacity=".6"/>
+  <path d="M647 308 773 256 908 266 782 318Z" fill="#b9cbd8"/>
+  <path d="M782 318 908 266V427L782 482Z" fill="url(#dark)"/>
+  <path d="M647 308 782 318V482L647 471Z" fill="url(#blue)"/>
+  <path d="M647 308 782 318 908 266 902 351 782 397 745 396 692 374 647 370Z"
+        fill="#edf2f5" stroke="#354854"/>
+  <path d="M647 308 782 318 908 266 902 351 782 397 745 396 692 374 647 370Z"
+        fill="url(#hatch)" stroke="none"/>
+  <path d="M647 425 702 421 747 405 782 405 902 355 908 427 782 482 647 471Z"
+        fill="#d3dce3" stroke="#354854"/>
+  <path d="M647 425 702 421 747 405 782 405 902 355 908 427 782 482 647 471Z"
+        fill="url(#hatch)" stroke="none"/>
+  <path d="M647 370 692 374 747 396 782 397 902 351" fill="none" stroke="#455c6d" stroke-width="2.5"/>
+
+  <path d="M178 362 647 370 699 377 747 392 1197 390V406L747 408 699 424 646 427 178 419Z"
+        fill="url(#steel)"/>
+  <ellipse cx="178" cy="390.5" rx="13" ry="28.5" fill="#a9b4bd"/>
+  <ellipse cx="1197" cy="398" rx="5" ry="8" fill="#a9b4bd" stroke-width="2.5"/>
+  <path d="M637 384 691 387 747 398 1164 396" fill="none" stroke="#f7f8f9" stroke-width="2.4"/>
+  <path d="M646 370 694 374M646 427 699 424M747 392 782 392M747 408 782 408"
+        fill="none" stroke="#293d4b" stroke-width="2.4"/>
+  <g fill="#d6e1e9">
+    <ellipse cx="480" cy="560" rx="17" ry="8"/>
+    <ellipse cx="720" cy="551" rx="17" ry="8"/>
+    <ellipse cx="842" cy="512" rx="17" ry="8"/>
+  </g>
+</g>
+
+<g fill="#1a1d21" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="800" letter-spacing=".3">
+  <text x="74" y="259">INCOMING ROD</text>
+  <text x="941" y="123">DRAWING DIE</text>
+  <text x="967" y="526">DRAWN WIRE</text>
+  <text x="1261" y="313" text-anchor="end">PULL DIRECTION</text>
+  <text x="183" y="552">DIE HOLDER</text>
+</g>
+<g fill="none" stroke="#181c20" stroke-width="3" marker-end="url(#arrow)">
+  <path d="M79 279H215L273 360"/>
+  <path d="M929 134H850L809 285"/>
+  <path d="M965 504H1042L1076 413"/>
+  <path d="M184 566H344L525 500"/>
+</g>
+<path d="M1041 335H1273" fill="none" stroke="#181c20" stroke-width="5" marker-end="url(#flow)"/>
+</svg>
