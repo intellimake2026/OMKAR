@@ -1,0 +1,1386 @@
+[
+  {
+    "name": "Brake Forming",
+    "slug": "brake-forming",
+    "family": "Forming",
+    "group": "Deformation",
+    "overview": "A press brake bends flat sheet along a straight line. The punch pushes the sheet into the die opening; the bent flange springs back slightly when the load is removed.",
+    "steps": [
+      "Position the sheet against the backgauge.",
+      "Lower the punch so the sheet bends into the die opening.",
+      "Release the load and check flange angle and position."
+    ],
+    "materials": [
+      "Low-carbon steel sheet",
+      "Stainless steel sheet",
+      "Aluminum sheet"
+    ],
+    "uses": [
+      "Cabinet panels",
+      "Angle brackets",
+      "Equipment enclosures"
+    ],
+    "diagram": {
+      "shapes": [
+        "<rect x=\"420\" y=\"521\" width=\"540\" height=\"74\" rx=\"2\" fill=\"#a9b4bf\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"420,521 464,499 1004,499 960,521\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"960,521 1004,499 1004,573 960,595\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"442,495 605,495 699,574 799,495 977,495 948,551 809,551 699,607 590,551 443,551\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"443,478 603,478 700,546 796,478 979,478 1001,460 791,460 700,528 616,460 466,460\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<rect x=\"603\" y=\"224\" width=\"191\" height=\"86\" rx=\"2\" fill=\"#a9b4bf\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"603,224 647,202 838,202 794,224\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"794,224 838,202 838,288 794,310\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"627,310 775,310 700,510\" fill=\"#a9b4bf\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"775,310 817,289 744,488 700,510\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<line x1=\"883\" y1=\"235\" x2=\"883\" y2=\"389\" fill=\"none\" stroke=\"#293b4a\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"883,389 874,372 892,372\" fill=\"#293b4a\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Punch",
+          "x": 405,
+          "y": 258,
+          "tx": 675,
+          "ty": 284
+        },
+        {
+          "text": "Sheet bends",
+          "x": 1030,
+          "y": 394,
+          "tx": 812,
+          "ty": 482
+        },
+        {
+          "text": "V-die",
+          "x": 1045,
+          "y": 581,
+          "tx": 800,
+          "ty": 562
+        }
+      ]
+    }
+  },
+  {
+    "name": "Cold Heading",
+    "slug": "cold-heading",
+    "family": "Forming",
+    "group": "Deformation",
+    "overview": "Cold heading upsets the end of a short wire blank in one or more die stations. Supported shank stock stays narrow while the compressed end flows outward into a head cavity.",
+    "steps": [
+      "Cut a short blank from feed stock.",
+      "Support the future shank in a die and compress the exposed end with a punch.",
+      "Eject the headed blank for inspection or subsequent operations."
+    ],
+    "materials": [
+      "Low-carbon steel wire",
+      "Copper alloy wire",
+      "Ductile aluminum alloy wire"
+    ],
+    "uses": [
+      "Rivet blanks",
+      "Bolt heads",
+      "Electrical contact blanks"
+    ],
+    "diagram": {
+      "shapes": [
+        "<rect x=\"349\" y=\"374\" width=\"208\" height=\"126\" rx=\"2\" fill=\"#a9b4bf\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"349,374 393,352 601,352 557,374\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"557,374 601,352 601,478 557,500\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<rect x=\"782\" y=\"352\" width=\"197\" height=\"166\" rx=\"2\" fill=\"#a9b4bf\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"782,352 826,330 1023,330 979,352\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"979,352 1023,330 1023,496 979,518\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M547 394 H685 A21 42 0 0 1 685 478 H547 Z\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"547\" cy=\"436\" rx=\"21\" ry=\"42\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"547\" cy=\"436\" rx=\"8.4\" ry=\"14\" fill=\"#a9b4bf\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M687 353 H780 A41.5 83 0 0 1 780 519 H687 Z\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"687\" cy=\"436\" rx=\"41.5\" ry=\"83\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"687\" cy=\"436\" rx=\"16.6\" ry=\"27.666666666666668\" fill=\"#a9b4bf\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M915 408 H1055 A14 28 0 0 1 1055 464 H915 Z\" fill=\"#a9b4bf\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"915\" cy=\"436\" rx=\"14\" ry=\"28\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"915\" cy=\"436\" rx=\"9.333333333333334\" ry=\"19.040000000000003\" fill=\"#34495d\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M791 380 L825 397 L825 474 L791 494\" fill=\"#34495d\" stroke=\"#293b4a\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"789\" cy=\"436\" rx=\"18\" ry=\"51\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<line x1=\"413\" y1=\"298\" x2=\"642\" y2=\"298\" fill=\"none\" stroke=\"#293b4a\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"642,298 625,307 625,289\" fill=\"#293b4a\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Heading punch",
+          "x": 290,
+          "y": 294,
+          "tx": 430,
+          "ty": 412
+        },
+        {
+          "text": "Head cavity",
+          "x": 873,
+          "y": 239,
+          "tx": 793,
+          "ty": 390
+        },
+        {
+          "text": "Supported shank",
+          "x": 1056,
+          "y": 540,
+          "tx": 955,
+          "ty": 453
+        }
+      ]
+    }
+  },
+  {
+    "name": "Deep Drawing",
+    "slug": "deep-drawing",
+    "family": "Forming",
+    "group": "Deformation",
+    "overview": "Deep drawing pushes a sheet blank through a die to form a cup or shell. A surrounding holder controls material feeding from the flange and helps prevent wrinkles as the cup wall develops.",
+    "steps": [
+      "Center the blank over the die and apply the blank holder.",
+      "Advance the punch so sheet material flows over the die radius into the cavity.",
+      "Withdraw the punch, remove the shell, and inspect the wall and flange."
+    ],
+    "materials": [
+      "Drawing-quality steel",
+      "Aluminum sheet",
+      "Stainless steel sheet"
+    ],
+    "uses": [
+      "Cup-shaped housings",
+      "Kitchen sinks",
+      "Container shells"
+    ],
+    "diagram": {
+      "shapes": [
+        "<rect x=\"376\" y=\"446\" width=\"650\" height=\"115\" rx=\"2\" fill=\"#a9b4bf\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"376,446 420,424 1070,424 1026,446\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"1026,446 1070,424 1070,539 1026,561\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"511,443 893,443 964,409 584,409\" fill=\"#34495d\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M542 418 L604 416 L629 505 Q704 537 785 505 L811 416 L873 418 L823 531 Q708 579 590 531 Z\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<rect x=\"394\" y=\"371\" width=\"204\" height=\"60\" rx=\"2\" fill=\"#a9b4bf\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"394,371 438,349 642,349 598,371\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"598,371 642,349 642,409 598,431\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<rect x=\"817\" y=\"371\" width=\"194\" height=\"60\" rx=\"2\" fill=\"#a9b4bf\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"817,371 861,349 1055,349 1011,371\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"1011,371 1055,349 1055,409 1011,431\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<rect x=\"640\" y=\"197\" width=\"132\" height=\"172\" rx=\"2\" fill=\"#a9b4bf\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"640,197 684,175 816,175 772,197\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"772,197 816,175 816,347 772,369\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M640 363 L772 363 L772 465 Q705 506 640 465 Z\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<line x1=\"846\" y1=\"216\" x2=\"846\" y2=\"335\" fill=\"none\" stroke=\"#293b4a\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"846,335 837,318 855,318\" fill=\"#293b4a\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Blank holder",
+          "x": 296,
+          "y": 312,
+          "tx": 478,
+          "ty": 396
+        },
+        {
+          "text": "Drawing punch",
+          "x": 911,
+          "y": 254,
+          "tx": 747,
+          "ty": 312
+        },
+        {
+          "text": "Cup wall",
+          "x": 1000,
+          "y": 628,
+          "tx": 793,
+          "ty": 513
+        }
+      ]
+    }
+  },
+  {
+    "name": "Drop Forging",
+    "slug": "drop-forging",
+    "family": "Forming",
+    "group": "Deformation",
+    "overview": "In drop forging, a hammer delivers successive blows through tooling shaped like the target part. An impression die directs the flow of the stock, and excess material may appear as flash at the die split.",
+    "steps": [
+      "Place the prepared billet in the lower die impression.",
+      "Bring the upper die down with one or more controlled blows.",
+      "Open the tooling and remove the forging for trimming and inspection."
+    ],
+    "materials": [
+      "Carbon steel",
+      "Alloy steel",
+      "Suitable aluminum alloys"
+    ],
+    "uses": [
+      "Wrench bodies",
+      "Connecting rods",
+      "Industrial linkage parts"
+    ],
+    "diagram": {
+      "shapes": [
+        "<rect x=\"386\" y=\"489\" width=\"641\" height=\"79\" rx=\"2\" fill=\"#a9b4bf\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"386,489 430,467 1071,467 1027,489\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"1027,489 1071,467 1071,546 1027,568\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M473 484 Q423 441 506 433 L622 437 L835 429 Q925 416 941 453 Q943 491 859 494 L631 488 L510 504 Z\" fill=\"#34495d\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M501 466 Q470 443 528 443 L638 449 L833 440 Q905 433 912 456 Q913 475 848 478 L640 475 L527 485 Z\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<rect x=\"436\" y=\"245\" width=\"532\" height=\"86\" rx=\"2\" fill=\"#a9b4bf\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"436,245 480,223 1012,223 968,245\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"968,245 1012,223 1012,309 968,331\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<rect x=\"615\" y=\"172\" width=\"188\" height=\"59\" rx=\"2\" fill=\"#a9b4bf\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"615,172 659,150 847,150 803,172\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"803,172 847,150 847,209 803,231\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M478 330 L953 330 L890 369 L550 371 Z\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<line x1=\"1045\" y1=\"239\" x2=\"1045\" y2=\"420\" fill=\"none\" stroke=\"#293b4a\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"1045,420 1036,403 1054,403\" fill=\"#293b4a\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Upper hammer die",
+          "x": 286,
+          "y": 270,
+          "tx": 521,
+          "ty": 279
+        },
+        {
+          "text": "Shaped billet",
+          "x": 912,
+          "y": 393,
+          "tx": 826,
+          "ty": 459
+        },
+        {
+          "text": "Lower impression die",
+          "x": 1011,
+          "y": 612,
+          "tx": 948,
+          "ty": 524
+        }
+      ]
+    }
+  },
+  {
+    "name": "Impact Extrusion",
+    "slug": "impact-extrusion",
+    "family": "Forming",
+    "group": "Deformation",
+    "overview": "Impact extrusion forces a ductile slug to flow through a die clearance under a rapidly driven punch. In a backward-extrusion layout, metal rises around the entering punch to make a thin-walled body with a closed base.",
+    "steps": [
+      "Set a prepared slug in the extrusion die.",
+      "Drive the punch into the slug so metal flows through the annular clearance.",
+      "Withdraw and strip the formed container before trimming or inspection."
+    ],
+    "materials": [
+      "Ductile aluminum alloys",
+      "Tin alloys",
+      "Soft copper alloys"
+    ],
+    "uses": [
+      "Collapsible tubes",
+      "Thin-walled containers",
+      "Cylindrical housings"
+    ],
+    "diagram": {
+      "shapes": [
+        "<rect x=\"440\" y=\"451\" width=\"512\" height=\"116\" rx=\"2\" fill=\"#a9b4bf\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"440,451 484,429 996,429 952,451\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"952,451 996,429 996,545 952,567\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M556 446 L587 403 H819 L855 446 L827 545 H576 Z\" fill=\"#34495d\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M587 423 L614 411 L642 514 Q705 529 767 514 L797 411 L823 422 L791 541 Q702 565 616 541 Z\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<rect x=\"646\" y=\"209\" width=\"112\" height=\"224\" rx=\"2\" fill=\"#a9b4bf\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"646,209 690,187 802,187 758,209\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"758,209 802,187 802,411 758,433\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M647 431 H757 L750 502 Q702 524 653 502 Z\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<line x1=\"880\" y1=\"223\" x2=\"880\" y2=\"373\" fill=\"none\" stroke=\"#293b4a\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"880,373 871,356 889,356\" fill=\"#293b4a\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<line x1=\"609\" y1=\"493\" x2=\"588\" y2=\"408\" fill=\"none\" stroke=\"#293b4a\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"588,408 601,422 584,426\" fill=\"#293b4a\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<line x1=\"795\" y1=\"491\" x2=\"818\" y2=\"410\" fill=\"none\" stroke=\"#293b4a\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"818,410 822,429 805,424\" fill=\"#293b4a\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Driven punch",
+          "x": 459,
+          "y": 269,
+          "tx": 682,
+          "ty": 296
+        },
+        {
+          "text": "Backward metal flow",
+          "x": 943,
+          "y": 384,
+          "tx": 814,
+          "ty": 437
+        },
+        {
+          "text": "Closed base",
+          "x": 909,
+          "y": 623,
+          "tx": 721,
+          "ty": 548
+        }
+      ]
+    }
+  },
+  {
+    "name": "Plate Roll Bending",
+    "slug": "plate-roll-bending",
+    "family": "Forming",
+    "group": "Deformation",
+    "overview": "Offset rolls guide a flat plate into a curve without cutting away material. Changing the roll positions changes the curvature; long workpieces may pass through more than once.",
+    "steps": [
+      "Guide the plate into the roll gap.",
+      "Turn the rolls while a displaced roll bends the moving plate.",
+      "Adjust or repeat the pass as needed and check the resulting radius."
+    ],
+    "materials": [
+      "Mild-steel plate",
+      "Stainless steel plate",
+      "Aluminum plate"
+    ],
+    "uses": [
+      "Tank shells",
+      "Curved cladding",
+      "Cylindrical duct sections"
+    ],
+    "diagram": {
+      "shapes": [
+        "<path d=\"M446 440 H843 A31.5 63 0 0 1 843 566 H446 Z\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"446\" cy=\"503\" rx=\"31.5\" ry=\"63\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"446\" cy=\"503\" rx=\"12.6\" ry=\"21\" fill=\"#a9b4bf\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M645 474 H1025 A33.5 67 0 0 1 1025 608 H645 Z\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"645\" cy=\"541\" rx=\"33.5\" ry=\"67\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"645\" cy=\"541\" rx=\"13.4\" ry=\"22.333333333333332\" fill=\"#a9b4bf\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M297 459 Q595 463 719 466 Q864 467 977 434 Q1031 418 1084 346 L1101 360 Q1053 443 985 464 Q888 491 718 492 L297 484 Z\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M533 322 H930 A32 64 0 0 1 930 450 H533 Z\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"533\" cy=\"386\" rx=\"32\" ry=\"64\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"533\" cy=\"386\" rx=\"12.8\" ry=\"21.333333333333332\" fill=\"#a9b4bf\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<line x1=\"287\" y1=\"531\" x2=\"416\" y2=\"531\" fill=\"none\" stroke=\"#293b4a\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"416,531 399,540 399,522\" fill=\"#293b4a\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<line x1=\"1033\" y1=\"481\" x2=\"1072\" y2=\"430\" fill=\"none\" stroke=\"#293b4a\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"1072,430 1069,449 1055,438\" fill=\"#293b4a\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Flat plate enters",
+          "x": 275,
+          "y": 358,
+          "tx": 423,
+          "ty": 471
+        },
+        {
+          "text": "Top bending roll",
+          "x": 703,
+          "y": 252,
+          "tx": 683,
+          "ty": 356
+        },
+        {
+          "text": "Curved plate exits",
+          "x": 1020,
+          "y": 282,
+          "tx": 1078,
+          "ty": 384
+        }
+      ]
+    }
+  },
+  {
+    "name": "Progressive Die Drawing",
+    "slug": "progressive-die-drawing",
+    "family": "Forming",
+    "group": "Deformation",
+    "overview": "A progressive die advances a connected strip through multiple stations. A draw performed in later stations can deepen an earlier shallow form while the carrier strip keeps each workpiece indexed.",
+    "steps": [
+      "Feed and index the strip through the tooling.",
+      "Form a shallow draw at an early station and deepen or refine it at subsequent stations.",
+      "Separate the part from the carrier at the cutoff station."
+    ],
+    "materials": [
+      "Drawing-quality steel strip",
+      "Brass strip",
+      "Aluminum strip"
+    ],
+    "uses": [
+      "Shield cans",
+      "Stamped cups",
+      "Small connector shells"
+    ],
+    "diagram": {
+      "shapes": [
+        "<rect x=\"320\" y=\"510\" width=\"673\" height=\"80\" rx=\"2\" fill=\"#a9b4bf\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"320,510 364,488 1037,488 993,510\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"993,510 1037,488 1037,568 993,590\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"310,476 1036,476 1122,429 396,429\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"494\" cy=\"454\" rx=\"74\" ry=\"24\" fill=\"#34495d\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M442 454 Q494 472 546 454 V470 Q494 490 442 470 Z\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"494\" cy=\"454\" rx=\"52\" ry=\"15\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<rect x=\"455\" y=\"267\" width=\"78\" height=\"126\" rx=\"2\" fill=\"#a9b4bf\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"455,267 473,258 551,258 533,267\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"533,267 551,258 551,384 533,393\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"691\" cy=\"454\" rx=\"74\" ry=\"24\" fill=\"#34495d\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M639 454 Q691 472 743 454 V487 Q691 507 639 487 Z\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"691\" cy=\"454\" rx=\"52\" ry=\"15\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<rect x=\"652\" y=\"267\" width=\"78\" height=\"126\" rx=\"2\" fill=\"#a9b4bf\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"652,267 670,258 748,258 730,267\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"730,267 748,258 748,384 730,393\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"889\" cy=\"454\" rx=\"74\" ry=\"24\" fill=\"#34495d\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M837 454 Q889 472 941 454 V504 Q889 524 837 504 Z\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"889\" cy=\"454\" rx=\"52\" ry=\"15\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<rect x=\"850\" y=\"267\" width=\"78\" height=\"126\" rx=\"2\" fill=\"#a9b4bf\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"850,267 868,258 946,258 928,267\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"928,267 946,258 946,384 928,393\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<line x1=\"344\" y1=\"385\" x2=\"473\" y2=\"385\" fill=\"none\" stroke=\"#293b4a\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"473,385 456,394 456,376\" fill=\"#293b4a\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Carrier strip",
+          "x": 305,
+          "y": 587,
+          "tx": 388,
+          "ty": 472
+        },
+        {
+          "text": "First draw station",
+          "x": 328,
+          "y": 229,
+          "tx": 473,
+          "ty": 324
+        },
+        {
+          "text": "Deeper draw",
+          "x": 916,
+          "y": 223,
+          "tx": 909,
+          "ty": 348
+        }
+      ]
+    }
+  },
+  {
+    "name": "Progressive Roll Forming",
+    "slug": "progressive-roll-forming",
+    "family": "Forming",
+    "group": "Deformation",
+    "overview": "Roll forming bends a continuous strip by small increments as it moves through consecutive roll stands. The final cross section repeats along the length of the part.",
+    "steps": [
+      "Uncoil the strip and align its edges at entry.",
+      "Feed the strip through the sequence of paired roll profiles.",
+      "Cut the formed section to length and check the section dimensions."
+    ],
+    "materials": [
+      "Galvanized steel strip",
+      "Stainless steel strip",
+      "Aluminum strip"
+    ],
+    "uses": [
+      "Stud channels",
+      "Rain gutters",
+      "Long equipment rails"
+    ],
+    "diagram": {
+      "shapes": [
+        "<polygon points=\"298,504 986,504 1113,448 425,448\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M410 471 L1076 471 L1118 451 L1118 392 L1076 415 L1076 458 H410 Z\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<rect x=\"385\" y=\"342\" width=\"38\" height=\"149\" rx=\"2\" fill=\"#a9b4bf\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"385,342 408,330.5 446,330.5 423,342\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"423,342 446,330.5 446,479.5 423,491\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M416 351 H566 A15 30 0 0 1 566 411 H416 Z\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"416\" cy=\"381\" rx=\"15\" ry=\"30\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"416\" cy=\"381\" rx=\"6\" ry=\"10\" fill=\"#a9b4bf\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M416 475 H566 A12 24 0 0 1 566 523 H416 Z\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"416\" cy=\"499\" rx=\"12\" ry=\"24\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"416\" cy=\"499\" rx=\"4.8\" ry=\"8\" fill=\"#a9b4bf\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<rect x=\"568\" y=\"335\" width=\"39\" height=\"155\" rx=\"2\" fill=\"#a9b4bf\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"568,335 590,324 629,324 607,335\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"607,335 629,324 629,479 607,490\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<rect x=\"587\" y=\"322\" width=\"38\" height=\"169\" rx=\"2\" fill=\"#a9b4bf\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"587,322 610,310.5 648,310.5 625,322\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"625,322 648,310.5 648,479.5 625,491\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M618 326 H768 A17.5 35 0 0 1 768 396 H618 Z\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"618\" cy=\"361\" rx=\"17.5\" ry=\"35\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"618\" cy=\"361\" rx=\"7\" ry=\"11.666666666666666\" fill=\"#a9b4bf\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M618 469 H768 A12 24 0 0 1 768 517 H618 Z\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"618\" cy=\"493\" rx=\"12\" ry=\"24\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"618\" cy=\"493\" rx=\"4.8\" ry=\"8\" fill=\"#a9b4bf\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<rect x=\"770\" y=\"315\" width=\"39\" height=\"175\" rx=\"2\" fill=\"#a9b4bf\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"770,315 792,304 831,304 809,315\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"809,315 831,304 831,479 809,490\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<rect x=\"789\" y=\"302\" width=\"38\" height=\"189\" rx=\"2\" fill=\"#a9b4bf\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"789,302 812,290.5 850,290.5 827,302\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"827,302 850,290.5 850,479.5 827,491\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M820 301 H970 A20 40 0 0 1 970 381 H820 Z\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"820\" cy=\"341\" rx=\"20\" ry=\"40\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"820\" cy=\"341\" rx=\"8\" ry=\"13.333333333333334\" fill=\"#a9b4bf\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M820 463 H970 A12 24 0 0 1 970 511 H820 Z\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"820\" cy=\"487\" rx=\"12\" ry=\"24\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"820\" cy=\"487\" rx=\"4.8\" ry=\"8\" fill=\"#a9b4bf\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<rect x=\"972\" y=\"295\" width=\"39\" height=\"195\" rx=\"2\" fill=\"#a9b4bf\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"972,295 994,284 1033,284 1011,295\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"1011,295 1033,284 1033,479 1011,490\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<line x1=\"269\" y1=\"562\" x2=\"453\" y2=\"562\" fill=\"none\" stroke=\"#293b4a\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"453,562 436,571 436,553\" fill=\"#293b4a\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Coil strip enters",
+          "x": 265,
+          "y": 432,
+          "tx": 375,
+          "ty": 475
+        },
+        {
+          "text": "Successive roll stands",
+          "x": 621,
+          "y": 225,
+          "tx": 692,
+          "ty": 339
+        },
+        {
+          "text": "U-channel exits",
+          "x": 1032,
+          "y": 636,
+          "tx": 1081,
+          "ty": 445
+        }
+      ]
+    }
+  },
+  {
+    "name": "Stretch Draw Forming",
+    "slug": "stretch-draw-forming",
+    "family": "Forming",
+    "group": "Deformation",
+    "overview": "Grippers keep a sheet under tension as it is drawn over a contoured tool. The combined stretching and bending creates a smooth, broad panel and reduces the tendency to spring back.",
+    "steps": [
+      "Clamp opposite edges of the sheet.",
+      "Pull the sheet while bringing it into contact with the contoured tool.",
+      "Release it, trim the held edges as needed, and inspect the formed contour."
+    ],
+    "materials": [
+      "Aluminum sheet",
+      "Low-carbon steel sheet",
+      "Ductile stainless steel sheet"
+    ],
+    "uses": [
+      "Vehicle body skins",
+      "Curved architectural panels",
+      "Aircraft exterior panels"
+    ],
+    "diagram": {
+      "shapes": [
+        "<rect x=\"449\" y=\"557\" width=\"541\" height=\"53\" rx=\"2\" fill=\"#a9b4bf\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"449,557 493,535 1034,535 990,557\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"990,557 1034,535 1034,588 990,610\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M458 557 Q665 267 989 556 L1031 529 Q708 239 507 532 Z\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M458 557 Q668 269 989 556 Z\" fill=\"#a9b4bf\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M338 479 Q651 300 1044 448 L1104 434 Q679 271 388 454 Z\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<rect x=\"300\" y=\"452\" width=\"108\" height=\"69\" rx=\"2\" fill=\"#a9b4bf\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"300,452 331,436.5 439,436.5 408,452\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"408,452 439,436.5 439,505.5 408,521\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<rect x=\"1011\" y=\"423\" width=\"99\" height=\"70\" rx=\"2\" fill=\"#a9b4bf\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"1011,423 1037,410 1136,410 1110,423\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"1110,423 1136,410 1136,480 1110,493\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<line x1=\"375\" y1=\"585\" x2=\"272\" y2=\"585\" fill=\"none\" stroke=\"#293b4a\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"272,585 289,576 289,594\" fill=\"#293b4a\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<line x1=\"1016\" y1=\"574\" x2=\"1134\" y2=\"574\" fill=\"none\" stroke=\"#293b4a\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"1134,574 1117,583 1117,565\" fill=\"#293b4a\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Gripping jaws",
+          "x": 263,
+          "y": 345,
+          "tx": 355,
+          "ty": 469
+        },
+        {
+          "text": "Tensioned sheet",
+          "x": 676,
+          "y": 231,
+          "tx": 682,
+          "ty": 367
+        },
+        {
+          "text": "Contoured tool",
+          "x": 978,
+          "y": 354,
+          "tx": 905,
+          "ty": 512
+        }
+      ]
+    }
+  },
+  {
+    "name": "Swaging",
+    "slug": "swaging",
+    "family": "Forming",
+    "group": "Deformation",
+    "overview": "In rotary swaging, dies make repeated radial blows around a rod or tube. The metal flows to a smaller outside diameter; a mandrel can help control the inside shape when working hollow stock.",
+    "steps": [
+      "Guide the rod or tube through the die set.",
+      "Close the dies repeatedly around the stock as it advances.",
+      "Withdraw or continue feeding the reduced part and measure the formed section."
+    ],
+    "materials": [
+      "Steel tubing",
+      "Stainless steel tubing",
+      "Copper alloy rods"
+    ],
+    "uses": [
+      "Tube end reductions",
+      "Tapered shafts",
+      "Mechanical cable fittings"
+    ],
+    "diagram": {
+      "shapes": [
+        "<path d=\"M349 371 H683 A24.5 49 0 0 1 683 469 H349 Z\" fill=\"#a9b4bf\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"349\" cy=\"420\" rx=\"24.5\" ry=\"49\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"349\" cy=\"420\" rx=\"16.333333333333332\" ry=\"33.32\" fill=\"#34495d\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M753 392 H1085 A14 28 0 0 1 1085 448 H753 Z\" fill=\"#a9b4bf\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"753\" cy=\"420\" rx=\"14\" ry=\"28\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"753\" cy=\"420\" rx=\"9.333333333333334\" ry=\"19.040000000000003\" fill=\"#34495d\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M644 373 H706 L794 394 V447 L706 466 H644 Z\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<rect x=\"633\" y=\"239\" width=\"164\" height=\"62\" rx=\"2\" fill=\"#a9b4bf\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"633,239 677,217 841,217 797,239\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"797,239 841,217 841,279 797,301\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"633,300 797,300 759,368 672,368\" fill=\"#a9b4bf\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<rect x=\"633\" y=\"550\" width=\"164\" height=\"63\" rx=\"2\" fill=\"#a9b4bf\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"633,550 677,528 841,528 797,550\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"797,550 841,528 841,591 797,613\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"633,550 797,550 760,473 670,473\" fill=\"#a9b4bf\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"539,366 594,383 594,457 539,474\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"859,366 807,383 807,455 859,474\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<line x1=\"714\" y1=\"316\" x2=\"714\" y2=\"368\" fill=\"none\" stroke=\"#293b4a\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"714,368 705,351 723,351\" fill=\"#293b4a\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<line x1=\"714\" y1=\"533\" x2=\"714\" y2=\"479\" fill=\"none\" stroke=\"#293b4a\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"714,479 723,496 705,496\" fill=\"#293b4a\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<line x1=\"312\" y1=\"526\" x2=\"456\" y2=\"526\" fill=\"none\" stroke=\"#293b4a\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"456,526 439,535 439,517\" fill=\"#293b4a\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Tube feed",
+          "x": 285,
+          "y": 316,
+          "tx": 429,
+          "ty": 406
+        },
+        {
+          "text": "Radial dies",
+          "x": 892,
+          "y": 267,
+          "tx": 759,
+          "ty": 327
+        },
+        {
+          "text": "Reduced diameter",
+          "x": 1069,
+          "y": 543,
+          "tx": 968,
+          "ty": 425
+        }
+      ]
+    }
+  },
+  {
+    "name": "Axial Powder Compaction",
+    "slug": "axial-powder-compaction",
+    "family": "Forming",
+    "group": "Consolidation",
+    "overview": "Axial powder compaction presses a measured powder charge along the axis of a rigid die. The compact can be ejected as an unsintered green part and subsequently consolidated by sintering where required.",
+    "steps": [
+      "Feed a measured quantity of powder into the die.",
+      "Advance the punch or punches to form the green compact.",
+      "Eject the compact for inspection and any subsequent sintering step."
+    ],
+    "materials": [
+      "Iron powder blends",
+      "Bronze powders",
+      "Ceramic powders"
+    ],
+    "uses": [
+      "Porous bearings",
+      "Powder-metal gears",
+      "Ceramic preforms"
+    ],
+    "diagram": {
+      "shapes": [
+        "<rect x=\"412\" y=\"367\" width=\"558\" height=\"224\" rx=\"2\" fill=\"#a9b4bf\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"412,367 456,345 1014,345 970,367\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"970,367 1014,345 1014,569 970,591\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<rect x=\"571\" y=\"368\" width=\"225\" height=\"219\" rx=\"2\" fill=\"#34495d\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<rect x=\"577\" y=\"404\" width=\"213\" height=\"123\" rx=\"2\" fill=\"#a9b4bf\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"588\" cy=\"415\" rx=\"3\" ry=\"2\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"661\" cy=\"468\" rx=\"4\" ry=\"3\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"734\" cy=\"416\" rx=\"3\" ry=\"2\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"614\" cy=\"469\" rx=\"4\" ry=\"3\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"687\" cy=\"417\" rx=\"3\" ry=\"2\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"760\" cy=\"470\" rx=\"4\" ry=\"3\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"640\" cy=\"418\" rx=\"3\" ry=\"2\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"713\" cy=\"471\" rx=\"4\" ry=\"3\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"593\" cy=\"419\" rx=\"3\" ry=\"2\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"666\" cy=\"472\" rx=\"4\" ry=\"3\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"739\" cy=\"420\" rx=\"3\" ry=\"2\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"619\" cy=\"473\" rx=\"4\" ry=\"3\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"692\" cy=\"421\" rx=\"3\" ry=\"2\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"765\" cy=\"474\" rx=\"4\" ry=\"3\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"645\" cy=\"422\" rx=\"3\" ry=\"2\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"718\" cy=\"475\" rx=\"4\" ry=\"3\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"598\" cy=\"423\" rx=\"3\" ry=\"2\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"671\" cy=\"476\" rx=\"4\" ry=\"3\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"744\" cy=\"424\" rx=\"3\" ry=\"2\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"624\" cy=\"477\" rx=\"4\" ry=\"3\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"697\" cy=\"425\" rx=\"3\" ry=\"2\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"770\" cy=\"478\" rx=\"4\" ry=\"3\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"650\" cy=\"426\" rx=\"3\" ry=\"2\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"723\" cy=\"479\" rx=\"4\" ry=\"3\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"603\" cy=\"427\" rx=\"3\" ry=\"2\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"676\" cy=\"480\" rx=\"4\" ry=\"3\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"749\" cy=\"428\" rx=\"3\" ry=\"2\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"629\" cy=\"481\" rx=\"4\" ry=\"3\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"702\" cy=\"429\" rx=\"3\" ry=\"2\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"775\" cy=\"482\" rx=\"4\" ry=\"3\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"655\" cy=\"430\" rx=\"3\" ry=\"2\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"728\" cy=\"483\" rx=\"4\" ry=\"3\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"608\" cy=\"431\" rx=\"3\" ry=\"2\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"681\" cy=\"484\" rx=\"4\" ry=\"3\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<rect x=\"584\" y=\"206\" width=\"200\" height=\"98\" rx=\"2\" fill=\"#a9b4bf\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"584,206 616,190 816,190 784,206\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"784,206 816,190 816,288 784,304\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<rect x=\"584\" y=\"300\" width=\"200\" height=\"102\" rx=\"2\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<rect x=\"581\" y=\"526\" width=\"207\" height=\"57\" rx=\"2\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<line x1=\"865\" y1=\"240\" x2=\"865\" y2=\"342\" fill=\"none\" stroke=\"#293b4a\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"865,342 856,325 874,325\" fill=\"#293b4a\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<line x1=\"851\" y1=\"555\" x2=\"851\" y2=\"508\" fill=\"none\" stroke=\"#293b4a\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"851,508 860,525 842,525\" fill=\"#293b4a\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Moving punch",
+          "x": 379,
+          "y": 238,
+          "tx": 633,
+          "ty": 311
+        },
+        {
+          "text": "Powder charge",
+          "x": 954,
+          "y": 340,
+          "tx": 769,
+          "ty": 462
+        },
+        {
+          "text": "Lower punch",
+          "x": 1009,
+          "y": 585,
+          "tx": 762,
+          "ty": 554
+        }
+      ]
+    }
+  },
+  {
+    "name": "Blow Molding",
+    "slug": "blow-molding",
+    "family": "Casting",
+    "group": "Consolidation",
+    "overview": "Blow molding uses air pressure to expand a softened polymer preform or parison against a hollow mold. This diagram shows the conceptual extrusion-blow arrangement for a bottle.",
+    "steps": [
+      "Place a softened parison between the mold halves.",
+      "Close the mold and inflate the parison so it follows the cavity wall.",
+      "Cool, release, and trim the hollow product."
+    ],
+    "materials": [
+      "HDPE",
+      "Polypropylene",
+      "PET in suitable blow-molding variants"
+    ],
+    "uses": [
+      "Household bottles",
+      "Ducts",
+      "Hollow containers"
+    ],
+    "diagram": {
+      "shapes": [
+        "<rect x=\"374\" y=\"310\" width=\"242\" height=\"286\" rx=\"2\" fill=\"#a9b4bf\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"374,310 418,288 660,288 616,310\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"616,310 660,288 660,574 616,596\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<rect x=\"799\" y=\"310\" width=\"242\" height=\"286\" rx=\"2\" fill=\"#a9b4bf\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"799,310 843,288 1085,288 1041,310\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"1041,310 1085,288 1085,574 1041,596\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"570,321 616,312 616,589 570,609\" fill=\"#34495d\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"800,311 841,292 841,567 800,588\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M679 319 H742 V378 L786 418 V550 Q712 588 641 547 V418 L679 379 Z\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M695 255 H695 A15.5 31 0 0 1 695 317 H695 Z\" fill=\"#a9b4bf\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"695\" cy=\"286\" rx=\"15.5\" ry=\"31\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"695\" cy=\"286\" rx=\"10.333333333333334\" ry=\"21.080000000000002\" fill=\"#34495d\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<rect x=\"689\" y=\"203\" width=\"39\" height=\"106\" rx=\"2\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<line x1=\"711\" y1=\"248\" x2=\"711\" y2=\"377\" fill=\"none\" stroke=\"#293b4a\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"711,377 702,360 720,360\" fill=\"#293b4a\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<line x1=\"714\" y1=\"463\" x2=\"657\" y2=\"463\" fill=\"none\" stroke=\"#293b4a\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"657,463 674,454 674,472\" fill=\"#293b4a\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<line x1=\"716\" y1=\"463\" x2=\"768\" y2=\"463\" fill=\"none\" stroke=\"#293b4a\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"768,463 751,472 751,454\" fill=\"#293b4a\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Air inlet",
+          "x": 519,
+          "y": 207,
+          "tx": 707,
+          "ty": 227
+        },
+        {
+          "text": "Split mold halves",
+          "x": 997,
+          "y": 240,
+          "tx": 843,
+          "ty": 349
+        },
+        {
+          "text": "Expanded hollow wall",
+          "x": 995,
+          "y": 638,
+          "tx": 785,
+          "ty": 532
+        }
+      ]
+    }
+  },
+  {
+    "name": "Cold Chamber Die Casting",
+    "slug": "cold-chamber-die-casting",
+    "family": "Casting",
+    "group": "Consolidation",
+    "overview": "A separate source supplies liquid metal to a shot sleeve instead of keeping the injection mechanism immersed in a melt. A plunger forces the metal through a runner into a closed metal die.",
+    "steps": [
+      "Bring a controlled metal charge into the horizontal shot sleeve.",
+      "Advance the plunger so the charge fills the die cavity through its runner.",
+      "Let the casting solidify, open the die, and eject it for trimming."
+    ],
+    "materials": [
+      "Aluminum casting alloys",
+      "Magnesium casting alloys",
+      "Selected copper alloys"
+    ],
+    "uses": [
+      "Gearbox housings",
+      "Appliance brackets",
+      "Pump covers"
+    ],
+    "diagram": {
+      "shapes": [
+        "<rect x=\"763\" y=\"312\" width=\"234\" height=\"242\" rx=\"2\" fill=\"#a9b4bf\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"763,312 807,290 1041,290 997,312\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"997,312 1041,290 1041,532 997,554\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<rect x=\"988\" y=\"302\" width=\"102\" height=\"258\" rx=\"2\" fill=\"#a9b4bf\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"988,302 1024,284 1126,284 1090,302\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"1090,302 1126,284 1126,542 1090,560\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<rect x=\"306\" y=\"454\" width=\"503\" height=\"74\" rx=\"2\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<rect x=\"329\" y=\"468\" width=\"470\" height=\"41\" rx=\"2\" fill=\"#e8edf2\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<rect x=\"327\" y=\"472\" width=\"223\" height=\"31\" rx=\"2\" fill=\"#34495d\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M555 503 H772 V491 H794 L816 475 L848 443 L921 425 L965 439 L965 480 L914 499 L856 501 L812 514 H555 Z\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M509 315 Q564 296 597 320 L588 380 Q546 401 514 377 Z\" fill=\"#a9b4bf\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"550\" cy=\"320\" rx=\"44\" ry=\"14\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M586 360 Q606 385 612 462\" fill=\"none\" stroke=\"#293b4a\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<line x1=\"324\" y1=\"402\" x2=\"467\" y2=\"402\" fill=\"none\" stroke=\"#293b4a\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"467,402 450,411 450,393\" fill=\"#293b4a\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Charge enters shot sleeve",
+          "x": 359,
+          "y": 234,
+          "tx": 588,
+          "ty": 374
+        },
+        {
+          "text": "Injection plunger",
+          "x": 297,
+          "y": 586,
+          "tx": 430,
+          "ty": 485
+        },
+        {
+          "text": "Metal die cavity",
+          "x": 1023,
+          "y": 257,
+          "tx": 914,
+          "ty": 456
+        }
+      ]
+    }
+  },
+  {
+    "name": "Compression Molding",
+    "slug": "compression-molding",
+    "family": "Casting",
+    "group": "Consolidation",
+    "overview": "A measured charge is squeezed directly between matching mold halves. Heat and pressure allow molding compound to conform to the cavity; thermosets remain in the mold until adequately cured.",
+    "steps": [
+      "Place a measured charge in the open cavity.",
+      "Close the matching tools so the compound spreads to fill the cavity.",
+      "Hold until the material cures or sets, then open and remove the part."
+    ],
+    "materials": [
+      "Phenolic compounds",
+      "Sheet molding compound",
+      "Rubber compounds"
+    ],
+    "uses": [
+      "Electrical insulators",
+      "Composite enclosure panels",
+      "Molded elastomer pads"
+    ],
+    "diagram": {
+      "shapes": [
+        "<rect x=\"440\" y=\"501\" width=\"533\" height=\"89\" rx=\"2\" fill=\"#a9b4bf\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"440,501 484,479 1017,479 973,501\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"973,501 1017,479 1017,568 973,590\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M507 498 Q705 429 886 499 L859 528 Q710 566 537 526 Z\" fill=\"#34495d\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"700\" cy=\"492\" rx=\"100\" ry=\"29\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<rect x=\"470\" y=\"218\" width=\"480\" height=\"90\" rx=\"2\" fill=\"#a9b4bf\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"470,218 514,196 994,196 950,218\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"950,218 994,196 994,286 950,308\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M510 307 Q693 358 906 307 L876 358 Q703 408 541 354 Z\" fill=\"#a9b4bf\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<line x1=\"936\" y1=\"345\" x2=\"936\" y2=\"469\" fill=\"none\" stroke=\"#293b4a\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"936,469 927,452 945,452\" fill=\"#293b4a\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Upper mold half",
+          "x": 357,
+          "y": 219,
+          "tx": 550,
+          "ty": 264
+        },
+        {
+          "text": "Measured charge",
+          "x": 474,
+          "y": 376,
+          "tx": 667,
+          "ty": 487
+        },
+        {
+          "text": "Lower cavity",
+          "x": 989,
+          "y": 581,
+          "tx": 863,
+          "ty": 517
+        }
+      ]
+    }
+  },
+  {
+    "name": "Cored Sand Casting",
+    "slug": "cored-sand-casting",
+    "family": "Casting",
+    "group": "Consolidation",
+    "overview": "A sand core occupies space inside a sand mold, letting the surrounding metal form a hollow passage. Core prints support the core while the metal fills and solidifies around it.",
+    "steps": [
+      "Place the bonded sand core in its seats inside the mold.",
+      "Assemble the mold and fill through the gating system.",
+      "Break away the mold and remove the core from the solid casting."
+    ],
+    "materials": [
+      "Cast iron",
+      "Aluminum casting alloys",
+      "Copper casting alloys"
+    ],
+    "uses": [
+      "Pump bodies",
+      "Valve housings",
+      "Manifolds"
+    ],
+    "diagram": {
+      "shapes": [
+        "<rect x=\"381\" y=\"377\" width=\"642\" height=\"221\" rx=\"2\" fill=\"#a9b4bf\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"381,377 453,341 1095,341 1023,377\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"1023,377 1095,341 1095,562 1023,598\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M499 475 Q495 433 544 433 H837 Q911 431 916 492 Q906 548 838 550 H538 Q495 548 499 475 Z\" fill=\"#34495d\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M540 473 H642 Q668 439 756 454 L838 480 H883 V518 H833 L745 501 Q680 486 642 514 H540 Z\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M866 344 H923 L912 488 H884 Z\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"403\" cy=\"391\" rx=\"3\" ry=\"2\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"476\" cy=\"444\" rx=\"4\" ry=\"3\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"446\" cy=\"497\" rx=\"3\" ry=\"2\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"416\" cy=\"550\" rx=\"4\" ry=\"3\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"489\" cy=\"427\" rx=\"3\" ry=\"2\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"459\" cy=\"480\" rx=\"4\" ry=\"3\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"429\" cy=\"533\" rx=\"3\" ry=\"2\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"502\" cy=\"410\" rx=\"4\" ry=\"3\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"472\" cy=\"463\" rx=\"3\" ry=\"2\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"442\" cy=\"516\" rx=\"4\" ry=\"3\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"412\" cy=\"393\" rx=\"3\" ry=\"2\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"485\" cy=\"446\" rx=\"4\" ry=\"3\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"455\" cy=\"499\" rx=\"3\" ry=\"2\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"425\" cy=\"552\" rx=\"4\" ry=\"3\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"498\" cy=\"429\" rx=\"3\" ry=\"2\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"468\" cy=\"482\" rx=\"4\" ry=\"3\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"438\" cy=\"535\" rx=\"3\" ry=\"2\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"408\" cy=\"412\" rx=\"4\" ry=\"3\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"481\" cy=\"465\" rx=\"3\" ry=\"2\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"451\" cy=\"518\" rx=\"4\" ry=\"3\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"421\" cy=\"395\" rx=\"3\" ry=\"2\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"494\" cy=\"448\" rx=\"4\" ry=\"3\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"464\" cy=\"501\" rx=\"3\" ry=\"2\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"434\" cy=\"554\" rx=\"4\" ry=\"3\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"404\" cy=\"431\" rx=\"3\" ry=\"2\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"477\" cy=\"484\" rx=\"4\" ry=\"3\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"934\" cy=\"409\" rx=\"3\" ry=\"2\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"939\" cy=\"462\" rx=\"4\" ry=\"3\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"944\" cy=\"515\" rx=\"3\" ry=\"2\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"949\" cy=\"423\" rx=\"4\" ry=\"3\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"954\" cy=\"476\" rx=\"3\" ry=\"2\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"959\" cy=\"529\" rx=\"4\" ry=\"3\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"964\" cy=\"437\" rx=\"3\" ry=\"2\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"969\" cy=\"490\" rx=\"4\" ry=\"3\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"974\" cy=\"543\" rx=\"3\" ry=\"2\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"979\" cy=\"451\" rx=\"4\" ry=\"3\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"984\" cy=\"504\" rx=\"3\" ry=\"2\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"989\" cy=\"412\" rx=\"4\" ry=\"3\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"994\" cy=\"465\" rx=\"3\" ry=\"2\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"999\" cy=\"518\" rx=\"4\" ry=\"3\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"936\" cy=\"426\" rx=\"3\" ry=\"2\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"941\" cy=\"479\" rx=\"4\" ry=\"3\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"946\" cy=\"532\" rx=\"3\" ry=\"2\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"951\" cy=\"440\" rx=\"4\" ry=\"3\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"956\" cy=\"493\" rx=\"3\" ry=\"2\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"961\" cy=\"546\" rx=\"4\" ry=\"3\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"966\" cy=\"454\" rx=\"3\" ry=\"2\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Inlet sprue",
+          "x": 986,
+          "y": 255,
+          "tx": 899,
+          "ty": 370
+        },
+        {
+          "text": "Core and seat",
+          "x": 306,
+          "y": 461,
+          "tx": 553,
+          "ty": 492
+        },
+        {
+          "text": "Metal around core",
+          "x": 942,
+          "y": 619,
+          "tx": 752,
+          "ty": 527
+        }
+      ]
+    }
+  },
+  {
+    "name": "Extrusion Molding",
+    "slug": "extrusion-molding",
+    "family": "Casting",
+    "group": "Consolidation",
+    "overview": "A rotating screw moves and plasticizes polymer in a heated barrel, pushing the melt through a shaped die. The continuous product is drawn away and cooled with the intended cross section.",
+    "steps": [
+      "Feed polymer pellets through the hopper while the screw conveys and melts them.",
+      "Force the material through the profile die.",
+      "Cool, guide, and cut or wind the continuous product."
+    ],
+    "materials": [
+      "Polyethylene",
+      "Polypropylene",
+      "PVC compounds"
+    ],
+    "uses": [
+      "Window profiles",
+      "Plastic tubing",
+      "Continuous trim"
+    ],
+    "diagram": {
+      "shapes": [
+        "<rect x=\"351\" y=\"373\" width=\"486\" height=\"130\" rx=\"2\" fill=\"#a9b4bf\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"351,373 408,344.5 894,344.5 837,373\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"837,373 894,344.5 894,474.5 837,503\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<rect x=\"351\" y=\"396\" width=\"486\" height=\"69\" rx=\"2\" fill=\"#e8edf2\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<line x1=\"363\" y1=\"431\" x2=\"827\" y2=\"431\" fill=\"none\" stroke=\"#293b4a\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M365 457 Q391 452 397 429 T419 407\" fill=\"none\" stroke=\"#293b4a\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M423 457 Q449 452 455 429 T477 407\" fill=\"none\" stroke=\"#293b4a\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M481 457 Q507 452 513 429 T535 407\" fill=\"none\" stroke=\"#293b4a\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M539 457 Q565 452 571 429 T593 407\" fill=\"none\" stroke=\"#293b4a\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M597 457 Q623 452 629 429 T651 407\" fill=\"none\" stroke=\"#293b4a\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M655 457 Q681 452 687 429 T709 407\" fill=\"none\" stroke=\"#293b4a\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M713 457 Q739 452 745 429 T767 407\" fill=\"none\" stroke=\"#293b4a\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M771 457 Q797 452 803 429 T825 407\" fill=\"none\" stroke=\"#293b4a\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"420,207 558,207 525,302 506,322 506,370 469,370 469,321 453,299\" fill=\"#a9b4bf\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"489\" cy=\"207\" rx=\"67\" ry=\"15\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<rect x=\"837\" y=\"389\" width=\"78\" height=\"90\" rx=\"2\" fill=\"#a9b4bf\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"837,389 866,374.5 944,374.5 915,389\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"915,389 944,374.5 944,464.5 915,479\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M906 421 L1098 421 L1128 401 L1128 438 L1098 459 L906 459 Z\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<line x1=\"929\" y1=\"544\" x2=\"1114\" y2=\"544\" fill=\"none\" stroke=\"#293b4a\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"1114,544 1097,553 1097,535\" fill=\"#293b4a\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Feed hopper",
+          "x": 335,
+          "y": 236,
+          "tx": 462,
+          "ty": 244
+        },
+        {
+          "text": "Screw and barrel",
+          "x": 345,
+          "y": 553,
+          "tx": 594,
+          "ty": 439
+        },
+        {
+          "text": "Profile die",
+          "x": 961,
+          "y": 311,
+          "tx": 872,
+          "ty": 422
+        }
+      ]
+    }
+  },
+  {
+    "name": "Filament Winding",
+    "slug": "filament-winding",
+    "family": "Forming",
+    "group": "Consolidation",
+    "overview": "Filament winding places continuous reinforcing fiber around a rotating mandrel. The combination of mandrel rotation and feed travel sets the winding pattern, which is retained after resin cure.",
+    "steps": [
+      "Prepare the mandrel and guide the fiber from the feed carriage.",
+      "Rotate the mandrel while moving the guide to lay successive bands of fiber.",
+      "Cure the laminate and remove the former when the part design requires it."
+    ],
+    "materials": [
+      "Glass fiber with resin",
+      "Carbon fiber with resin",
+      "Aramid fiber with resin"
+    ],
+    "uses": [
+      "Industrial piping",
+      "Composite rollers",
+      "Drive shafts"
+    ],
+    "diagram": {
+      "shapes": [
+        "<path d=\"M484 317 H1000 A49 98 0 0 1 1000 513 H484 Z\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"484\" cy=\"415\" rx=\"49\" ry=\"98\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"484\" cy=\"415\" rx=\"19.6\" ry=\"32.666666666666664\" fill=\"#a9b4bf\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M404 394 H491 A10.5 21 0 0 1 491 436 H404 Z\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"404\" cy=\"415\" rx=\"10.5\" ry=\"21\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"404\" cy=\"415\" rx=\"4.2\" ry=\"7\" fill=\"#a9b4bf\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M997 392 H1073 A11.5 23 0 0 1 1073 438 H997 Z\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"997\" cy=\"415\" rx=\"11.5\" ry=\"23\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"997\" cy=\"415\" rx=\"4.6\" ry=\"7.666666666666667\" fill=\"#a9b4bf\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M501 321 Q485 422 555 506\" fill=\"none\" stroke=\"#293b4a\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M563 321 Q547 422 617 506\" fill=\"none\" stroke=\"#293b4a\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M625 321 Q609 422 679 506\" fill=\"none\" stroke=\"#293b4a\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M687 321 Q671 422 741 506\" fill=\"none\" stroke=\"#293b4a\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M749 321 Q733 422 803 506\" fill=\"none\" stroke=\"#293b4a\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M811 321 Q795 422 865 506\" fill=\"none\" stroke=\"#293b4a\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M873 321 Q857 422 927 506\" fill=\"none\" stroke=\"#293b4a\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M935 321 Q919 422 989 506\" fill=\"none\" stroke=\"#293b4a\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<rect x=\"649\" y=\"549\" width=\"169\" height=\"56\" rx=\"2\" fill=\"#a9b4bf\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"649,549 693,527 862,527 818,549\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"818,549 862,527 862,583 818,605\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"736\" cy=\"541\" rx=\"28\" ry=\"16\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<line x1=\"736\" y1=\"538\" x2=\"674\" y2=\"462\" fill=\"none\" stroke=\"#293b4a\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<line x1=\"865\" y1=\"628\" x2=\"568\" y2=\"628\" fill=\"none\" stroke=\"#293b4a\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"568,628 585,619 585,637\" fill=\"#293b4a\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M429 350 Q382 385 408 467\" fill=\"none\" stroke=\"#293b4a\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<line x1=\"398\" y1=\"452\" x2=\"409\" y2=\"470\" fill=\"none\" stroke=\"#293b4a\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"409,470 393,460 408,451\" fill=\"#293b4a\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Rotating mandrel",
+          "x": 325,
+          "y": 259,
+          "tx": 548,
+          "ty": 351
+        },
+        {
+          "text": "Wound fiber bands",
+          "x": 1006,
+          "y": 256,
+          "tx": 894,
+          "ty": 385
+        },
+        {
+          "text": "Traveling guide",
+          "x": 1027,
+          "y": 579,
+          "tx": 800,
+          "ty": 577
+        }
+      ]
+    }
+  },
+  {
+    "name": "Green Sand Casting",
+    "slug": "green-sand-casting",
+    "family": "Casting",
+    "group": "Consolidation",
+    "overview": "Green sand casting uses a damp sand mixture to make a temporary mold around a removable pattern. The pattern cavity is filled with metal and the mold is broken away after the casting solidifies.",
+    "steps": [
+      "Pack conditioned sand around the pattern in separate mold halves.",
+      "Remove the pattern and reassemble the mold with a feed path.",
+      "Fill, allow the metal to solidify, and shake out and inspect the casting."
+    ],
+    "materials": [
+      "Cast iron",
+      "Aluminum alloys",
+      "Common casting bronzes"
+    ],
+    "uses": [
+      "Machine bases",
+      "Pipe fittings",
+      "Motor housings"
+    ],
+    "diagram": {
+      "shapes": [
+        "<rect x=\"386\" y=\"359\" width=\"636\" height=\"234\" rx=\"2\" fill=\"#a9b4bf\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"386,359 459,322.5 1095,322.5 1022,359\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"1022,359 1095,322.5 1095,556.5 1022,593\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<line x1=\"389\" y1=\"465\" x2=\"1023\" y2=\"465\" fill=\"none\" stroke=\"#293b4a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<line x1=\"1023\" y1=\"465\" x2=\"1095\" y2=\"429\" fill=\"none\" stroke=\"#293b4a\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M541 502 L558 473 L593 472 L593 433 Q673 416 756 433 L756 472 H797 L815 499 L786 529 H567 Z\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M781 364 H833 L817 479 L790 496 H763 L763 484 L797 464 Z\" fill=\"#34495d\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"806\" cy=\"361\" rx=\"40\" ry=\"14\" fill=\"#34495d\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"415\" cy=\"382\" rx=\"3\" ry=\"2\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"488\" cy=\"435\" rx=\"4\" ry=\"3\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"439\" cy=\"415\" rx=\"3\" ry=\"2\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"512\" cy=\"395\" rx=\"4\" ry=\"3\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"463\" cy=\"448\" rx=\"3\" ry=\"2\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"536\" cy=\"428\" rx=\"4\" ry=\"3\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"487\" cy=\"408\" rx=\"3\" ry=\"2\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"438\" cy=\"388\" rx=\"4\" ry=\"3\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"511\" cy=\"441\" rx=\"3\" ry=\"2\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"462\" cy=\"421\" rx=\"4\" ry=\"3\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"535\" cy=\"401\" rx=\"3\" ry=\"2\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"486\" cy=\"454\" rx=\"4\" ry=\"3\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"437\" cy=\"434\" rx=\"3\" ry=\"2\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"510\" cy=\"414\" rx=\"4\" ry=\"3\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"461\" cy=\"394\" rx=\"3\" ry=\"2\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"534\" cy=\"447\" rx=\"4\" ry=\"3\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"485\" cy=\"427\" rx=\"3\" ry=\"2\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"436\" cy=\"407\" rx=\"4\" ry=\"3\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"509\" cy=\"387\" rx=\"3\" ry=\"2\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"460\" cy=\"440\" rx=\"4\" ry=\"3\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"533\" cy=\"420\" rx=\"3\" ry=\"2\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"484\" cy=\"400\" rx=\"4\" ry=\"3\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"435\" cy=\"453\" rx=\"3\" ry=\"2\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"508\" cy=\"433\" rx=\"4\" ry=\"3\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"459\" cy=\"413\" rx=\"3\" ry=\"2\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"532\" cy=\"393\" rx=\"4\" ry=\"3\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"483\" cy=\"446\" rx=\"3\" ry=\"2\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"434\" cy=\"426\" rx=\"4\" ry=\"3\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"507\" cy=\"406\" rx=\"3\" ry=\"2\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"415\" cy=\"488\" rx=\"3\" ry=\"2\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"488\" cy=\"541\" rx=\"4\" ry=\"3\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"443\" cy=\"517\" rx=\"3\" ry=\"2\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"516\" cy=\"493\" rx=\"4\" ry=\"3\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"471\" cy=\"546\" rx=\"3\" ry=\"2\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"426\" cy=\"522\" rx=\"4\" ry=\"3\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"499\" cy=\"498\" rx=\"3\" ry=\"2\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"454\" cy=\"551\" rx=\"4\" ry=\"3\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"527\" cy=\"527\" rx=\"3\" ry=\"2\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"482\" cy=\"503\" rx=\"4\" ry=\"3\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"437\" cy=\"556\" rx=\"3\" ry=\"2\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"510\" cy=\"532\" rx=\"4\" ry=\"3\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"465\" cy=\"508\" rx=\"3\" ry=\"2\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"420\" cy=\"561\" rx=\"4\" ry=\"3\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"493\" cy=\"537\" rx=\"3\" ry=\"2\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"448\" cy=\"513\" rx=\"4\" ry=\"3\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"521\" cy=\"489\" rx=\"3\" ry=\"2\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"476\" cy=\"542\" rx=\"4\" ry=\"3\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"431\" cy=\"518\" rx=\"3\" ry=\"2\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"504\" cy=\"494\" rx=\"4\" ry=\"3\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"459\" cy=\"547\" rx=\"3\" ry=\"2\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"532\" cy=\"523\" rx=\"4\" ry=\"3\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"487\" cy=\"499\" rx=\"3\" ry=\"2\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"442\" cy=\"552\" rx=\"4\" ry=\"3\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"515\" cy=\"528\" rx=\"3\" ry=\"2\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"857\" cy=\"380\" rx=\"3\" ry=\"2\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"930\" cy=\"433\" rx=\"4\" ry=\"3\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"868\" cy=\"418\" rx=\"3\" ry=\"2\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"941\" cy=\"403\" rx=\"4\" ry=\"3\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"879\" cy=\"388\" rx=\"3\" ry=\"2\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"952\" cy=\"441\" rx=\"4\" ry=\"3\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"890\" cy=\"426\" rx=\"3\" ry=\"2\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"963\" cy=\"411\" rx=\"4\" ry=\"3\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"901\" cy=\"396\" rx=\"3\" ry=\"2\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"974\" cy=\"381\" rx=\"4\" ry=\"3\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"912\" cy=\"434\" rx=\"3\" ry=\"2\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"985\" cy=\"419\" rx=\"4\" ry=\"3\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"923\" cy=\"404\" rx=\"3\" ry=\"2\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"861\" cy=\"389\" rx=\"4\" ry=\"3\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"934\" cy=\"442\" rx=\"3\" ry=\"2\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"872\" cy=\"427\" rx=\"4\" ry=\"3\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"945\" cy=\"412\" rx=\"3\" ry=\"2\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"883\" cy=\"397\" rx=\"4\" ry=\"3\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"956\" cy=\"382\" rx=\"3\" ry=\"2\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"894\" cy=\"435\" rx=\"4\" ry=\"3\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"967\" cy=\"420\" rx=\"3\" ry=\"2\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"905\" cy=\"405\" rx=\"4\" ry=\"3\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"978\" cy=\"390\" rx=\"3\" ry=\"2\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"916\" cy=\"443\" rx=\"4\" ry=\"3\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"989\" cy=\"428\" rx=\"3\" ry=\"2\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"927\" cy=\"413\" rx=\"4\" ry=\"3\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"865\" cy=\"398\" rx=\"3\" ry=\"2\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"938\" cy=\"383\" rx=\"4\" ry=\"3\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"876\" cy=\"436\" rx=\"3\" ry=\"2\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"853\" cy=\"482\" rx=\"3\" ry=\"2\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"926\" cy=\"535\" rx=\"4\" ry=\"3\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"862\" cy=\"513\" rx=\"3\" ry=\"2\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"935\" cy=\"491\" rx=\"4\" ry=\"3\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"871\" cy=\"544\" rx=\"3\" ry=\"2\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"944\" cy=\"522\" rx=\"4\" ry=\"3\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"880\" cy=\"500\" rx=\"3\" ry=\"2\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"953\" cy=\"553\" rx=\"4\" ry=\"3\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"889\" cy=\"531\" rx=\"3\" ry=\"2\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"962\" cy=\"509\" rx=\"4\" ry=\"3\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"898\" cy=\"487\" rx=\"3\" ry=\"2\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"971\" cy=\"540\" rx=\"4\" ry=\"3\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"907\" cy=\"518\" rx=\"3\" ry=\"2\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"980\" cy=\"496\" rx=\"4\" ry=\"3\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"916\" cy=\"549\" rx=\"3\" ry=\"2\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"989\" cy=\"527\" rx=\"4\" ry=\"3\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"925\" cy=\"505\" rx=\"3\" ry=\"2\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"861\" cy=\"483\" rx=\"4\" ry=\"3\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"934\" cy=\"536\" rx=\"3\" ry=\"2\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"870\" cy=\"514\" rx=\"4\" ry=\"3\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"943\" cy=\"492\" rx=\"3\" ry=\"2\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"879\" cy=\"545\" rx=\"4\" ry=\"3\" fill=\"#cdd7e1\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"952\" cy=\"523\" rx=\"3\" ry=\"2\" fill=\"#5c7896\" stroke=\"#293b4a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Moist sand mold",
+          "x": 322,
+          "y": 290,
+          "tx": 511,
+          "ty": 385
+        },
+        {
+          "text": "Sprue",
+          "x": 884,
+          "y": 251,
+          "tx": 804,
+          "ty": 368
+        },
+        {
+          "text": "Pattern-shaped cavity",
+          "x": 927,
+          "y": 628,
+          "tx": 744,
+          "ty": 502
+        }
+      ]
+    }
+  }
+]

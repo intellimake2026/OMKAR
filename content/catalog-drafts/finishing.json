@@ -1,0 +1,1810 @@
+[
+  {
+    "name": "Annealing",
+    "slug": "annealing",
+    "family": "Heat Treatment",
+    "group": "Annealing",
+    "overview": "Annealing is a family of heat treatments used to soften certain metals, restore ductility after working, or establish a desired structure. A full anneal of steel and an anneal of cold-worked copper are examples with different metallurgical mechanisms. Unlike quench hardening, softening is commonly the main objective.",
+    "steps": [
+      "The metal is heated in a controlled thermal environment.",
+      "The thermal exposure allows the metal structure to change.",
+      "Cooling leaves the metal in a condition selected for subsequent forming or machining."
+    ],
+    "materials": [
+      "Carbon steels",
+      "Copper and copper alloys",
+      "Aluminum alloys"
+    ],
+    "uses": [
+      "Restore forming ductility between operations",
+      "Produce a softer stock condition for subsequent processing"
+    ],
+    "diagram": {
+      "shapes": [
+        "<polygon points=\"420,253 490,214.5 940,214.5 870,253\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"870,253 940,214.5 940,518.5 870,557\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<rect x=\"420\" y=\"253\" width=\"450\" height=\"304\" rx=\"0\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"442\" y=\"277\" width=\"406\" height=\"258\" rx=\"20\" fill=\"#e8edf2\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"456\" y=\"293\" width=\"378\" height=\"228\" rx=\"15\" fill=\"#ffffff\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"552,401 605,371.85 788,371.85 735,401\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"735,401 788,371.85 788,443.85 735,473\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<rect x=\"552\" y=\"401\" width=\"183\" height=\"72\" rx=\"0\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"892\" y=\"374\" width=\"270\" height=\"167\" rx=\"10\" fill=\"#ffffff\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"906\" y=\"389\" width=\"242\" height=\"137\" rx=\"3\" fill=\"#e8edf2\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<line x1=\"922\" y1=\"402\" x2=\"974\" y2=\"444\" stroke=\"#5c7896\" stroke-width=\"3\" stroke-linecap=\"round\"/>",
+        "<line x1=\"974\" y1=\"444\" x2=\"1021\" y2=\"400\" stroke=\"#5c7896\" stroke-width=\"3\" stroke-linecap=\"round\"/>",
+        "<line x1=\"974\" y1=\"444\" x2=\"971\" y2=\"520\" stroke=\"#5c7896\" stroke-width=\"3\" stroke-linecap=\"round\"/>",
+        "<line x1=\"974\" y1=\"444\" x2=\"1038\" y2=\"470\" stroke=\"#5c7896\" stroke-width=\"3\" stroke-linecap=\"round\"/>",
+        "<line x1=\"1038\" y1=\"470\" x2=\"1083\" y2=\"421\" stroke=\"#5c7896\" stroke-width=\"3\" stroke-linecap=\"round\"/>",
+        "<line x1=\"1038\" y1=\"470\" x2=\"1054\" y2=\"520\" stroke=\"#5c7896\" stroke-width=\"3\" stroke-linecap=\"round\"/>",
+        "<line x1=\"1083\" y1=\"421\" x2=\"1139\" y2=\"453\" stroke=\"#5c7896\" stroke-width=\"3\" stroke-linecap=\"round\"/>",
+        "<line x1=\"1083\" y1=\"421\" x2=\"1073\" y2=\"397\" stroke=\"#5c7896\" stroke-width=\"3\" stroke-linecap=\"round\"/>",
+        "<line x1=\"1139\" y1=\"453\" x2=\"1114\" y2=\"520\" stroke=\"#5c7896\" stroke-width=\"3\" stroke-linecap=\"round\"/>",
+        "<polyline points=\"446,331 465,309 446,285\" fill=\"none\" stroke=\"#5c7896\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+        "<polyline points=\"478,331 497,309 478,285\" fill=\"none\" stroke=\"#5c7896\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+        "<line x1=\"784\" y1=\"402\" x2=\"898\" y2=\"403\" stroke=\"#34495d\" stroke-width=\"2\" stroke-linecap=\"round\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Controlled furnace",
+          "x": 304,
+          "y": 170,
+          "tx": 555,
+          "ty": 234
+        },
+        {
+          "text": "Workpiece",
+          "x": 278,
+          "y": 476,
+          "tx": 560,
+          "ty": 436
+        },
+        {
+          "text": "Illustrative grains",
+          "x": 1002,
+          "y": 624,
+          "tx": 1019,
+          "ty": 483
+        }
+      ]
+    }
+  },
+  {
+    "name": "Stress Relieving",
+    "slug": "stress-relieving",
+    "family": "Heat Treatment",
+    "group": "Annealing",
+    "overview": "Stress relieving reduces internal stress left by welding, cutting, forming, or earlier heat treatments. The operation is aimed at dimensional stability rather than at deliberately replacing the original bulk microstructure. Relaxation can reduce the tendency of a part to shift shape during later work.",
+    "steps": [
+      "Earlier processing leaves a residual stress field in the part.",
+      "A controlled heat exposure allows part of that stress to relax.",
+      "The part is cooled in a way that limits new thermal gradients."
+    ],
+    "materials": [
+      "Welded steel assemblies",
+      "Cast or machined metal parts"
+    ],
+    "uses": [
+      "Improve dimensional stability before finish machining",
+      "Reduce distortion in fabricated frames"
+    ],
+    "diagram": {
+      "shapes": [
+        "<polygon points=\"450,272 520,233.5 957,233.5 887,272\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"887,272 957,233.5 957,531.5 887,570\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<rect x=\"450\" y=\"272\" width=\"437\" height=\"298\" rx=\"0\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"472\" y=\"296\" width=\"393\" height=\"252\" rx=\"20\" fill=\"#e8edf2\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"486\" y=\"312\" width=\"365\" height=\"222\" rx=\"15\" fill=\"#ffffff\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"545,454 600,423.75 802,423.75 747,454\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"747,454 802,423.75 802,473.75 747,504\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<rect x=\"545\" y=\"454\" width=\"202\" height=\"50\" rx=\"0\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"615,383 636,370 636,433 615,446\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<rect x=\"616\" y=\"382\" width=\"30\" height=\"66\" rx=\"0\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<path d=\"M611 449 Q637 458 654 444\" fill=\"none\" stroke=\"#34495d\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<line x1=\"526\" y1=\"420\" x2=\"566.7659058407465\" y2=\"427.9759380992765\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"572,429 556.7,433.5 559.5,419.0\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"1\" stroke-linejoin=\"round\"/>",
+        "<line x1=\"746\" y1=\"429\" x2=\"697.2607675937714\" y2=\"437.1232054010381\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"692,438 704.8,428.4 707.2,443.0\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"1\" stroke-linejoin=\"round\"/>",
+        "<ellipse cx=\"1013\" cy=\"451\" rx=\"92\" ry=\"70\" fill=\"#e8edf2\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<path d=\"M944 455 Q1000 437 1076 454\" fill=\"none\" stroke=\"#34495d\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<line x1=\"960\" y1=\"427\" x2=\"981.837349876449\" y2=\"432.66153515315347\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"987,434 971.4,437.6 975.1,423.3\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"1\" stroke-linejoin=\"round\"/>",
+        "<line x1=\"1060\" y1=\"428\" x2=\"1037.0774856601881\" y2=\"435.3679510377967\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"1032,437 1043.3,425.6 1047.8,439.7\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"1\" stroke-linejoin=\"round\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Heated enclosure",
+          "x": 296,
+          "y": 207,
+          "tx": 510,
+          "ty": 249
+        },
+        {
+          "text": "Welded joint",
+          "x": 282,
+          "y": 499,
+          "tx": 639,
+          "ty": 445
+        },
+        {
+          "text": "Reduced stress, schematic",
+          "x": 952,
+          "y": 617,
+          "tx": 1010,
+          "ty": 438
+        }
+      ]
+    }
+  },
+  {
+    "name": "Tempering",
+    "slug": "tempering",
+    "family": "Heat Treatment",
+    "group": "Annealing",
+    "overview": "Tempering reheats previously hardened steel to modify its hardened structure. It commonly trades some hardness for improved toughness and dimensional stability, while retaining greater strength than an annealed condition would provide. It follows hardening rather than serving as the primary hardening operation.",
+    "steps": [
+      "A hardened steel part is the starting condition.",
+      "Reheating allows changes in the hardened structure without repeating the hardening cycle.",
+      "The selected final condition balances hardness and toughness for service."
+    ],
+    "materials": [
+      "Previously quenched carbon steels",
+      "Hardenable alloy steels"
+    ],
+    "uses": [
+      "Improve toughness of wear components",
+      "Tune hardness of hardened shop tooling"
+    ],
+    "diagram": {
+      "shapes": [
+        "<polygon points=\"465,271 535,232.5 932,232.5 862,271\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"862,271 932,232.5 932,516.5 862,555\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<rect x=\"465\" y=\"271\" width=\"397\" height=\"284\" rx=\"0\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"487\" y=\"295\" width=\"353\" height=\"238\" rx=\"20\" fill=\"#e8edf2\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"501\" y=\"311\" width=\"325\" height=\"208\" rx=\"15\" fill=\"#ffffff\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"574,422 626,393.4 788,393.4 736,422\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"736,422 788,393.4 788,457.4 736,486\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<rect x=\"574\" y=\"422\" width=\"162\" height=\"64\" rx=\"0\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"260\" y=\"370\" width=\"181\" height=\"145\" rx=\"10\" fill=\"#ffffff\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"274\" y=\"385\" width=\"153\" height=\"115\" rx=\"3\" fill=\"#e8edf2\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"925\" y=\"370\" width=\"206\" height=\"145\" rx=\"10\" fill=\"#ffffff\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"939\" y=\"385\" width=\"178\" height=\"115\" rx=\"3\" fill=\"#e8edf2\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<line x1=\"288\" y1=\"400\" x2=\"310\" y2=\"481\" stroke=\"#5c7896\" stroke-width=\"3\" stroke-linecap=\"round\"/>",
+        "<line x1=\"300\" y1=\"400\" x2=\"322\" y2=\"481\" stroke=\"#5c7896\" stroke-width=\"3\" stroke-linecap=\"round\"/>",
+        "<line x1=\"312\" y1=\"400\" x2=\"334\" y2=\"481\" stroke=\"#5c7896\" stroke-width=\"3\" stroke-linecap=\"round\"/>",
+        "<line x1=\"324\" y1=\"400\" x2=\"346\" y2=\"481\" stroke=\"#5c7896\" stroke-width=\"3\" stroke-linecap=\"round\"/>",
+        "<line x1=\"336\" y1=\"400\" x2=\"358\" y2=\"481\" stroke=\"#5c7896\" stroke-width=\"3\" stroke-linecap=\"round\"/>",
+        "<line x1=\"348\" y1=\"400\" x2=\"370\" y2=\"481\" stroke=\"#5c7896\" stroke-width=\"3\" stroke-linecap=\"round\"/>",
+        "<line x1=\"360\" y1=\"400\" x2=\"382\" y2=\"481\" stroke=\"#5c7896\" stroke-width=\"3\" stroke-linecap=\"round\"/>",
+        "<line x1=\"372\" y1=\"400\" x2=\"394\" y2=\"481\" stroke=\"#5c7896\" stroke-width=\"3\" stroke-linecap=\"round\"/>",
+        "<line x1=\"954\" y1=\"401\" x2=\"975\" y2=\"480\" stroke=\"#a9b4bf\" stroke-width=\"2\" stroke-linecap=\"round\"/>",
+        "<line x1=\"967\" y1=\"401\" x2=\"988\" y2=\"480\" stroke=\"#a9b4bf\" stroke-width=\"2\" stroke-linecap=\"round\"/>",
+        "<line x1=\"980\" y1=\"401\" x2=\"1001\" y2=\"480\" stroke=\"#a9b4bf\" stroke-width=\"2\" stroke-linecap=\"round\"/>",
+        "<line x1=\"993\" y1=\"401\" x2=\"1014\" y2=\"480\" stroke=\"#a9b4bf\" stroke-width=\"2\" stroke-linecap=\"round\"/>",
+        "<line x1=\"1006\" y1=\"401\" x2=\"1027\" y2=\"480\" stroke=\"#a9b4bf\" stroke-width=\"2\" stroke-linecap=\"round\"/>",
+        "<line x1=\"1019\" y1=\"401\" x2=\"1040\" y2=\"480\" stroke=\"#a9b4bf\" stroke-width=\"2\" stroke-linecap=\"round\"/>",
+        "<line x1=\"1032\" y1=\"401\" x2=\"1053\" y2=\"480\" stroke=\"#a9b4bf\" stroke-width=\"2\" stroke-linecap=\"round\"/>",
+        "<line x1=\"1045\" y1=\"401\" x2=\"1066\" y2=\"480\" stroke=\"#a9b4bf\" stroke-width=\"2\" stroke-linecap=\"round\"/>",
+        "<line x1=\"1058\" y1=\"401\" x2=\"1079\" y2=\"480\" stroke=\"#a9b4bf\" stroke-width=\"2\" stroke-linecap=\"round\"/>",
+        "<circle cx=\"951\" cy=\"401\" r=\"3.6\" fill=\"#5c7896\"/>",
+        "<circle cx=\"998\" cy=\"430\" r=\"3.6\" fill=\"#5c7896\"/>",
+        "<circle cx=\"1045\" cy=\"459\" r=\"3.6\" fill=\"#5c7896\"/>",
+        "<circle cx=\"963\" cy=\"414\" r=\"3.6\" fill=\"#5c7896\"/>",
+        "<circle cx=\"1010\" cy=\"443\" r=\"3.6\" fill=\"#5c7896\"/>",
+        "<circle cx=\"1057\" cy=\"472\" r=\"3.6\" fill=\"#5c7896\"/>",
+        "<circle cx=\"975\" cy=\"427\" r=\"3.6\" fill=\"#5c7896\"/>",
+        "<circle cx=\"1022\" cy=\"456\" r=\"3.6\" fill=\"#5c7896\"/>",
+        "<circle cx=\"1069\" cy=\"411\" r=\"3.6\" fill=\"#5c7896\"/>",
+        "<circle cx=\"987\" cy=\"440\" r=\"3.6\" fill=\"#5c7896\"/>",
+        "<circle cx=\"1034\" cy=\"469\" r=\"3.6\" fill=\"#5c7896\"/>",
+        "<circle cx=\"952\" cy=\"424\" r=\"3.6\" fill=\"#5c7896\"/>",
+        "<circle cx=\"999\" cy=\"453\" r=\"3.6\" fill=\"#5c7896\"/>",
+        "<circle cx=\"1046\" cy=\"408\" r=\"3.6\" fill=\"#5c7896\"/>",
+        "<circle cx=\"964\" cy=\"437\" r=\"3.6\" fill=\"#5c7896\"/>",
+        "<circle cx=\"1011\" cy=\"466\" r=\"3.6\" fill=\"#5c7896\"/>",
+        "<circle cx=\"1058\" cy=\"421\" r=\"3.6\" fill=\"#5c7896\"/>",
+        "<circle cx=\"976\" cy=\"450\" r=\"3.6\" fill=\"#5c7896\"/>",
+        "<circle cx=\"1023\" cy=\"405\" r=\"3.6\" fill=\"#5c7896\"/>",
+        "<circle cx=\"1070\" cy=\"434\" r=\"3.6\" fill=\"#5c7896\"/>",
+        "<circle cx=\"988\" cy=\"463\" r=\"3.6\" fill=\"#5c7896\"/>",
+        "<line x1=\"441\" y1=\"440\" x2=\"484.6666666666667\" y2=\"440.0\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"490,440 475.8,447.4 475.8,432.6\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"1\" stroke-linejoin=\"round\"/>",
+        "<line x1=\"846\" y1=\"440\" x2=\"906.6666666666666\" y2=\"440.0\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"912,440 897.8,447.4 897.8,432.6\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"1\" stroke-linejoin=\"round\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Hardened steel, schematic",
+          "x": 252,
+          "y": 630,
+          "tx": 318,
+          "ty": 486
+        },
+        {
+          "text": "Reheat stage",
+          "x": 468,
+          "y": 199,
+          "tx": 615,
+          "ty": 242
+        },
+        {
+          "text": "Tempered structure",
+          "x": 965,
+          "y": 623,
+          "tx": 1020,
+          "ty": 481
+        }
+      ]
+    }
+  },
+  {
+    "name": "Age Hardening",
+    "slug": "age-hardening",
+    "family": "Heat Treatment",
+    "group": "Hardening",
+    "overview": "Age hardening strengthens suitable alloys by forming fine precipitates inside the metal. These particles hinder the motion of crystal defects that enable plastic deformation. Aging can occur over time at ambient conditions or during controlled heating, depending on the alloy.",
+    "steps": [
+      "The alloy begins in a condition that retains solute in the metal matrix.",
+      "During aging, part of the solute forms small precipitates.",
+      "The precipitate distribution alters the strength and ductility of the alloy."
+    ],
+    "materials": [
+      "Heat-treatable aluminum alloys",
+      "Precipitation-hardening stainless steels",
+      "Some nickel alloys"
+    ],
+    "uses": [
+      "Strengthen lightweight structural parts",
+      "Set properties of precipitation-hardenable components"
+    ],
+    "diagram": {
+      "shapes": [
+        "<polygon points=\"365,458 475,397.5 1033,397.5 923,458\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"923,458 1033,397.5 1033,487.5 923,548\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<rect x=\"365\" y=\"458\" width=\"558\" height=\"90\" rx=\"0\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"313\" y=\"267\" width=\"277\" height=\"152\" rx=\"10\" fill=\"#ffffff\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"327\" y=\"282\" width=\"249\" height=\"122\" rx=\"3\" fill=\"#e8edf2\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"760\" y=\"267\" width=\"279\" height=\"152\" rx=\"10\" fill=\"#ffffff\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"774\" y=\"282\" width=\"251\" height=\"122\" rx=\"3\" fill=\"#e8edf2\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<circle cx=\"344\" cy=\"291\" r=\"3\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"395\" cy=\"328\" r=\"3\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"446\" cy=\"365\" r=\"3\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"497\" cy=\"300\" r=\"3\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"548\" cy=\"337\" r=\"3\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"386\" cy=\"374\" r=\"3\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"437\" cy=\"309\" r=\"3\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"488\" cy=\"346\" r=\"3\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"539\" cy=\"383\" r=\"3\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"377\" cy=\"318\" r=\"3\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"428\" cy=\"355\" r=\"3\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"479\" cy=\"392\" r=\"3\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"530\" cy=\"327\" r=\"3\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"368\" cy=\"364\" r=\"3\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"419\" cy=\"299\" r=\"3\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"470\" cy=\"336\" r=\"3\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"521\" cy=\"373\" r=\"3\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"359\" cy=\"308\" r=\"3\" fill=\"#a9b4bf\"/>",
+        "<ellipse cx=\"790\" cy=\"295\" rx=\"8\" ry=\"5\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"1\"/>",
+        "<ellipse cx=\"838\" cy=\"326\" rx=\"8\" ry=\"5\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"1\"/>",
+        "<ellipse cx=\"886\" cy=\"357\" rx=\"8\" ry=\"5\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"1\"/>",
+        "<ellipse cx=\"934\" cy=\"297\" rx=\"8\" ry=\"5\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"1\"/>",
+        "<ellipse cx=\"982\" cy=\"328\" rx=\"8\" ry=\"5\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"1\"/>",
+        "<ellipse cx=\"812\" cy=\"359\" rx=\"8\" ry=\"5\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"1\"/>",
+        "<ellipse cx=\"860\" cy=\"299\" rx=\"8\" ry=\"5\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"1\"/>",
+        "<ellipse cx=\"908\" cy=\"330\" rx=\"8\" ry=\"5\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"1\"/>",
+        "<ellipse cx=\"956\" cy=\"361\" rx=\"8\" ry=\"5\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"1\"/>",
+        "<ellipse cx=\"1004\" cy=\"301\" rx=\"8\" ry=\"5\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"1\"/>",
+        "<ellipse cx=\"834\" cy=\"332\" rx=\"8\" ry=\"5\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"1\"/>",
+        "<ellipse cx=\"882\" cy=\"363\" rx=\"8\" ry=\"5\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"1\"/>",
+        "<ellipse cx=\"930\" cy=\"303\" rx=\"8\" ry=\"5\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"1\"/>",
+        "<line x1=\"610\" y1=\"346\" x2=\"730.6666666666666\" y2=\"346.0\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"736,346 721.8,353.4 721.8,338.6\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"1\" stroke-linejoin=\"round\"/>",
+        "<line x1=\"432\" y1=\"430\" x2=\"449\" y2=\"449\" stroke=\"#34495d\" stroke-width=\"2\" stroke-linecap=\"round\"/>",
+        "<line x1=\"920\" y1=\"425\" x2=\"905\" y2=\"445\" stroke=\"#34495d\" stroke-width=\"2\" stroke-linecap=\"round\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Solute in the matrix",
+          "x": 250,
+          "y": 212,
+          "tx": 423,
+          "ty": 338
+        },
+        {
+          "text": "After aging: precipitates",
+          "x": 818,
+          "y": 207,
+          "tx": 894,
+          "ty": 330
+        },
+        {
+          "text": "Alloy workpiece",
+          "x": 470,
+          "y": 620,
+          "tx": 572,
+          "ty": 513
+        }
+      ]
+    }
+  },
+  {
+    "name": "Carbonitriding",
+    "slug": "carbonitriding",
+    "family": "Heat Treatment",
+    "group": "Hardening",
+    "overview": "Carbonitriding modifies the surface of steel by introducing both carbon and nitrogen. Subsequent hardening can produce a wear-resistant case with a different composition from the interior. The process differs from carburizing because both elements participate in forming the case.",
+    "steps": [
+      "The steel surface is exposed to a controlled industrial treatment atmosphere.",
+      "Carbon and nitrogen enter the near-surface region.",
+      "The subsequent hardening stage develops the case while the core retains different properties."
+    ],
+    "materials": [
+      "Suitable low-carbon steels",
+      "Selected alloy steels"
+    ],
+    "uses": [
+      "Improve wear resistance of small steel parts",
+      "Create a hard case on repetitive production components"
+    ],
+    "diagram": {
+      "shapes": [
+        "<polygon points=\"425,265 495,226.5 999,226.5 929,265\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"929,265 999,226.5 999,551.5 929,590\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<rect x=\"425\" y=\"265\" width=\"504\" height=\"325\" rx=\"0\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"447\" y=\"289\" width=\"460\" height=\"279\" rx=\"20\" fill=\"#e8edf2\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"461\" y=\"305\" width=\"432\" height=\"249\" rx=\"15\" fill=\"#ffffff\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"517,438 598,393.45 894,393.45 813,438\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"813,438 894,393.45 894,487.45 813,532\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<rect x=\"517\" y=\"438\" width=\"296\" height=\"94\" rx=\"0\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"517\" y=\"438\" width=\"296\" height=\"21\" rx=\"0\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"813,438 894,393 894,414 813,459\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"517,438 598,393 894,393 813,438\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<circle cx=\"548\" cy=\"317\" r=\"7\" fill=\"#5c7896\"/>",
+        "<circle cx=\"575\" cy=\"341\" r=\"7\" fill=\"#5c7896\"/>",
+        "<circle cx=\"602\" cy=\"317\" r=\"7\" fill=\"#5c7896\"/>",
+        "<circle cx=\"629\" cy=\"341\" r=\"7\" fill=\"#5c7896\"/>",
+        "<circle cx=\"656\" cy=\"317\" r=\"7\" fill=\"#5c7896\"/>",
+        "<circle cx=\"683\" cy=\"341\" r=\"7\" fill=\"#5c7896\"/>",
+        "<circle cx=\"710\" cy=\"317\" r=\"7\" fill=\"#5c7896\"/>",
+        "<circle cx=\"737\" cy=\"341\" r=\"7\" fill=\"#5c7896\"/>",
+        "<circle cx=\"764\" cy=\"317\" r=\"7\" fill=\"#5c7896\"/>",
+        "<circle cx=\"791\" cy=\"341\" r=\"7\" fill=\"#5c7896\"/>",
+        "<circle cx=\"564\" cy=\"365\" r=\"6\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"596\" cy=\"382\" r=\"6\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"628\" cy=\"365\" r=\"6\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"660\" cy=\"382\" r=\"6\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"692\" cy=\"365\" r=\"6\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"724\" cy=\"382\" r=\"6\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"756\" cy=\"365\" r=\"6\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"788\" cy=\"382\" r=\"6\" fill=\"#a9b4bf\"/>",
+        "<line x1=\"612\" y1=\"354\" x2=\"612.0\" y2=\"405.6666666666667\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"612,411 604.6,396.8 619.4,396.8\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"1\" stroke-linejoin=\"round\"/>",
+        "<line x1=\"748\" y1=\"351\" x2=\"748.0\" y2=\"401.6666666666667\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"748,407 740.6,392.8 755.4,392.8\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"1\" stroke-linejoin=\"round\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Treatment chamber",
+          "x": 278,
+          "y": 204,
+          "tx": 523,
+          "ty": 236
+        },
+        {
+          "text": "Carbon and nitrogen transfer",
+          "x": 786,
+          "y": 203,
+          "tx": 754,
+          "ty": 357
+        },
+        {
+          "text": "Enriched case",
+          "x": 1020,
+          "y": 507,
+          "tx": 835,
+          "ty": 435
+        },
+        {
+          "text": "Steel core",
+          "x": 1022,
+          "y": 609,
+          "tx": 699,
+          "ty": 498
+        }
+      ]
+    }
+  },
+  {
+    "name": "Carburizing",
+    "slug": "carburizing",
+    "family": "Heat Treatment",
+    "group": "Hardening",
+    "overview": "Carburizing adds carbon to the surface of suitable steel. After hardening, the enriched zone can resist contact wear while the lower-carbon center retains different mechanical properties. Material composition therefore varies gradually from the surface toward the core.",
+    "steps": [
+      "Carbon reaches the steel surface from a controlled industrial environment.",
+      "Diffusion enriches a region beneath the exposed face.",
+      "A subsequent hardening stage develops the mechanical properties of the enriched case."
+    ],
+    "materials": [
+      "Low-carbon steels designed for case hardening",
+      "Carburizing-grade alloy steels"
+    ],
+    "uses": [
+      "Protect mechanical contact surfaces against wear",
+      "Combine a durable outer case with a tougher interior"
+    ],
+    "diagram": {
+      "shapes": [
+        "<polygon points=\"413,432 494,387.45 857,387.45 776,432\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"776,432 857,387.45 857,481.45 776,526\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<rect x=\"413\" y=\"432\" width=\"363\" height=\"94\" rx=\"0\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"413\" y=\"432\" width=\"363\" height=\"21\" rx=\"0\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"776,432 857,387 857,408 776,453\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"413,432 494,387 857,387 776,432\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<rect x=\"923\" y=\"360\" width=\"224\" height=\"171\" rx=\"10\" fill=\"#ffffff\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"937\" y=\"375\" width=\"196\" height=\"141\" rx=\"3\" fill=\"#e8edf2\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"941\" y=\"382\" width=\"185\" height=\"30\" rx=\"0\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"941\" y=\"412\" width=\"185\" height=\"31\" rx=\"0\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"941\" y=\"443\" width=\"185\" height=\"65\" rx=\"0\" fill=\"#e8edf2\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<circle cx=\"495\" cy=\"285\" r=\"7\" fill=\"#5c7896\"/>",
+        "<circle cx=\"535\" cy=\"304\" r=\"7\" fill=\"#5c7896\"/>",
+        "<circle cx=\"575\" cy=\"323\" r=\"7\" fill=\"#5c7896\"/>",
+        "<circle cx=\"615\" cy=\"285\" r=\"7\" fill=\"#5c7896\"/>",
+        "<circle cx=\"655\" cy=\"304\" r=\"7\" fill=\"#5c7896\"/>",
+        "<circle cx=\"695\" cy=\"323\" r=\"7\" fill=\"#5c7896\"/>",
+        "<circle cx=\"735\" cy=\"285\" r=\"7\" fill=\"#5c7896\"/>",
+        "<circle cx=\"775\" cy=\"304\" r=\"7\" fill=\"#5c7896\"/>",
+        "<line x1=\"552\" y1=\"323\" x2=\"552.0\" y2=\"392.6666666666667\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"552,398 544.6,383.8 559.4,383.8\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"1\" stroke-linejoin=\"round\"/>",
+        "<line x1=\"675\" y1=\"312\" x2=\"675.0\" y2=\"380.6666666666667\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"675,386 667.6,371.8 682.4,371.8\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"1\" stroke-linejoin=\"round\"/>",
+        "<line x1=\"791\" y1=\"419\" x2=\"923\" y2=\"418\" stroke=\"#34495d\" stroke-width=\"2\" stroke-linecap=\"round\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Carbon moves inward",
+          "x": 287,
+          "y": 227,
+          "tx": 551,
+          "ty": 381
+        },
+        {
+          "text": "Enriched surface region",
+          "x": 848,
+          "y": 285,
+          "tx": 1047,
+          "ty": 397
+        },
+        {
+          "text": "Lower-carbon core",
+          "x": 952,
+          "y": 611,
+          "tx": 1037,
+          "ty": 475
+        }
+      ]
+    }
+  },
+  {
+    "name": "Induction Hardening",
+    "slug": "induction-hardening",
+    "family": "Heat Treatment",
+    "group": "Hardening",
+    "overview": "Induction hardening uses a coil to heat a selected region of a hardenable steel component. An alternating field creates electrical currents within the part. Subsequent rapid cooling can harden the heated surface without adding alloying elements to it.",
+    "steps": [
+      "A coil surrounds or approaches the area that needs localized heating.",
+      "Induced currents heat the nearby material.",
+      "Cooling develops a hard surface zone if the steel and heat cycle are suitable."
+    ],
+    "materials": [
+      "Hardenable medium-carbon steels",
+      "Selected alloy steels"
+    ],
+    "uses": [
+      "Harden local shaft wear surfaces",
+      "Treat selected contact tracks without heating the whole part equally"
+    ],
+    "diagram": {
+      "shapes": [
+        "<rect x=\"562\" y=\"322\" width=\"287\" height=\"219\" rx=\"40\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<ellipse cx=\"848\" cy=\"431\" rx=\"70\" ry=\"108\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<ellipse cx=\"849\" cy=\"429\" rx=\"50\" ry=\"76\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<ellipse cx=\"849\" cy=\"429\" rx=\"28\" ry=\"48\" fill=\"#e8edf2\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<path d=\"M551 320 C500 282 482 397 482 449 C482 531 510 574 551 555\" fill=\"none\" stroke=\"#5c7896\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M608 320 C557 282 539 397 539 449 C539 531 567 574 608 555\" fill=\"none\" stroke=\"#5c7896\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M666 320 C615 282 597 397 597 449 C597 531 625 574 666 555\" fill=\"none\" stroke=\"#5c7896\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M724 320 C673 282 655 397 655 449 C655 531 683 574 724 555\" fill=\"none\" stroke=\"#5c7896\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<line x1=\"773\" y1=\"302\" x2=\"907\" y2=\"302\" stroke=\"#5c7896\" stroke-width=\"4\" stroke-linecap=\"round\"/>",
+        "<line x1=\"777\" y1=\"559\" x2=\"908\" y2=\"559\" stroke=\"#5c7896\" stroke-width=\"4\" stroke-linecap=\"round\"/>",
+        "<line x1=\"1001\" y1=\"351\" x2=\"930\" y2=\"390\" stroke=\"#a9b4bf\" stroke-width=\"3\" stroke-linecap=\"round\"/>",
+        "<line x1=\"1001\" y1=\"399\" x2=\"930\" y2=\"419\" stroke=\"#a9b4bf\" stroke-width=\"3\" stroke-linecap=\"round\"/>",
+        "<line x1=\"1001\" y1=\"447\" x2=\"930\" y2=\"448\" stroke=\"#a9b4bf\" stroke-width=\"3\" stroke-linecap=\"round\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Induction coil",
+          "x": 303,
+          "y": 252,
+          "tx": 552,
+          "ty": 294
+        },
+        {
+          "text": "Steel workpiece",
+          "x": 905,
+          "y": 253,
+          "tx": 835,
+          "ty": 343
+        },
+        {
+          "text": "Heated outer zone",
+          "x": 942,
+          "y": 600,
+          "tx": 887,
+          "ty": 449
+        },
+        {
+          "text": "Cooling, schematic",
+          "x": 964,
+          "y": 305,
+          "tx": 977,
+          "ty": 378
+        }
+      ]
+    }
+  },
+  {
+    "name": "Quench Hardening",
+    "slug": "quench-hardening",
+    "family": "Heat Treatment",
+    "group": "Hardening",
+    "overview": "Quench hardening changes the structure of suitable steel by cooling it quickly after the preceding high-temperature condition. For many hardenable steels, this can form a hard structure called martensite. High hardness may be accompanied by brittleness and internal stress; tempering commonly follows.",
+    "steps": [
+      "A suitable steel is brought to the intended high-temperature metallurgical condition.",
+      "The workpiece loses heat rapidly to a selected cooling medium.",
+      "The resulting structure is assessed and may be tempered to adjust properties."
+    ],
+    "materials": [
+      "Hardenable carbon steels",
+      "Alloy and tool steels selected for hardening"
+    ],
+    "uses": [
+      "Increase hardness of wear parts",
+      "Prepare hardened steels for later tempering"
+    ],
+    "diagram": {
+      "shapes": [
+        "<polygon points=\"446,350 546,295.0 1022,295.0 922,350\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"922,350 1022,295.0 1022,499.0 922,554\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<rect x=\"446\" y=\"350\" width=\"476\" height=\"204\" rx=\"0\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"462,350 548,304 1009,304 906,350\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<rect x=\"463\" y=\"366\" width=\"442\" height=\"176\" rx=\"5\" fill=\"#e8edf2\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<path d=\"M465 403 Q503 389 541 403 T618 403 T695 403 T772 403 T903 403 L903 540 L465 540 Z\" fill=\"#cdd7e1\" stroke=\"#5c7896\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<line x1=\"647\" y1=\"210\" x2=\"647\" y2=\"327\" stroke=\"#34495d\" stroke-width=\"7\" stroke-linecap=\"round\"/>",
+        "<line x1=\"736\" y1=\"210\" x2=\"736\" y2=\"327\" stroke=\"#34495d\" stroke-width=\"7\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"601,357 646,332.25 829,332.25 784,357\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"784,357 829,332.25 829,420.25 784,445\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<rect x=\"601\" y=\"357\" width=\"183\" height=\"88\" rx=\"0\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polyline points=\"589,387 570,377 549,383\" fill=\"none\" stroke=\"#5c7896\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+        "<polyline points=\"782,398 810,383 836,391\" fill=\"none\" stroke=\"#5c7896\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+        "<line x1=\"869\" y1=\"233\" x2=\"869.0\" y2=\"343.6666666666667\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"869,349 861.6,334.8 876.4,334.8\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"1\" stroke-linejoin=\"round\"/>",
+        "<path d=\"M523 412 Q544 423 522 438 T522 465\" fill=\"none\" stroke=\"#5c7896\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M850 416 Q870 426 850 443 T850 470\" fill=\"none\" stroke=\"#5c7896\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Part lowered into tank",
+          "x": 412,
+          "y": 182,
+          "tx": 649,
+          "ty": 276
+        },
+        {
+          "text": "Cooling medium",
+          "x": 278,
+          "y": 505,
+          "tx": 544,
+          "ty": 463
+        },
+        {
+          "text": "Heat leaves workpiece",
+          "x": 935,
+          "y": 592,
+          "tx": 844,
+          "ty": 430
+        }
+      ]
+    }
+  },
+  {
+    "name": "Chemical Degreasing",
+    "slug": "chemical-degreasing",
+    "family": "Surface Engineering & Finishing",
+    "group": "Surface Preparation",
+    "overview": "Chemical degreasing removes oil and related soils from part surfaces, often with formulated water-based cleaners. Cleaning agents loosen or suspend contamination so that it can be carried away, leaving a more consistent surface for coating or inspection. The cleaning action is not itself a protective coating.",
+    "steps": [
+      "Oil and soils are present on the incoming workpiece.",
+      "The cleaning stage separates surface contamination from the part.",
+      "Subsequent rinsing or separation removes loosened soils from the production stream."
+    ],
+    "materials": [
+      "Oily steel and aluminum parts",
+      "Compatible industrial substrates"
+    ],
+    "uses": [
+      "Prepare fabricated parts for painting",
+      "Remove machining and handling residues"
+    ],
+    "diagram": {
+      "shapes": [
+        "<polygon points=\"333,489 448,425.75 1161,425.75 1046,489\" fill=\"#e8edf2\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"1046,489 1161,425.75 1161,514.75 1046,578\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<rect x=\"333\" y=\"489\" width=\"713\" height=\"89\" rx=\"0\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"368,463 410,439.9 562,439.9 520,463\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"520,463 562,439.9 562,469.9 520,493\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<rect x=\"368\" y=\"463\" width=\"152\" height=\"30\" rx=\"0\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"694,463 736,439.9 888,439.9 846,463\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"846,463 888,439.9 888,469.9 846,493\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<rect x=\"694\" y=\"463\" width=\"152\" height=\"30\" rx=\"0\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"572\" y=\"252\" width=\"296\" height=\"77\" rx=\"9\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"607\" y=\"327\" width=\"48\" height=\"23\" rx=\"0\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"702\" y=\"327\" width=\"48\" height=\"23\" rx=\"0\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"795\" y=\"327\" width=\"48\" height=\"23\" rx=\"0\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<path d=\"M630 368.2 Q620.9 379.9 624.8 383.8 Q630 389.0 635.2 383.8 Q639.1 379.9 630 368.2 Z\" fill=\"#a9b4bf\" stroke=\"#a9b4bf\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M648 404.2 Q638.9 415.9 642.8 419.8 Q648 425.0 653.2 419.8 Q657.1 415.9 648 404.2 Z\" fill=\"#a9b4bf\" stroke=\"#a9b4bf\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M726 375.2 Q716.9 386.9 720.8 390.8 Q726 396.0 731.2 390.8 Q735.1 386.9 726 375.2 Z\" fill=\"#a9b4bf\" stroke=\"#a9b4bf\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M710 406.2 Q700.9 417.9 704.8 421.8 Q710 427.0 715.2 421.8 Q719.1 417.9 710 406.2 Z\" fill=\"#a9b4bf\" stroke=\"#a9b4bf\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M818 377.2 Q808.9 388.9 812.8 392.8 Q818 398.0 823.2 392.8 Q827.1 388.9 818 377.2 Z\" fill=\"#a9b4bf\" stroke=\"#a9b4bf\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M794 407.2 Q784.9 418.9 788.8 422.8 Q794 428.0 799.2 422.8 Q803.1 418.9 794 407.2 Z\" fill=\"#a9b4bf\" stroke=\"#a9b4bf\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M410 442.2 Q400.9 453.9 404.8 457.8 Q410 463.0 415.2 457.8 Q419.1 453.9 410 442.2 Z\" fill=\"#a9b4bf\" stroke=\"#a9b4bf\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M458 426.2 Q448.9 437.9 452.8 441.8 Q458 447.0 463.2 441.8 Q467.1 437.9 458 426.2 Z\" fill=\"#a9b4bf\" stroke=\"#a9b4bf\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M486 448.2 Q476.9 459.9 480.8 463.8 Q486 469.0 491.2 463.8 Q495.1 459.9 486 448.2 Z\" fill=\"#a9b4bf\" stroke=\"#a9b4bf\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<line x1=\"514\" y1=\"440\" x2=\"590.6666666666666\" y2=\"440.0\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"596,440 581.8,447.4 581.8,432.6\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"1\" stroke-linejoin=\"round\"/>",
+        "<line x1=\"882\" y1=\"444\" x2=\"1014.6666666666666\" y2=\"444.0\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"1020,444 1005.8,451.4 1005.8,436.6\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"1\" stroke-linejoin=\"round\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Oily incoming part",
+          "x": 256,
+          "y": 345,
+          "tx": 445,
+          "ty": 450
+        },
+        {
+          "text": "Cleaner spray zone",
+          "x": 617,
+          "y": 179,
+          "tx": 744,
+          "ty": 333
+        },
+        {
+          "text": "Cleaned part",
+          "x": 1000,
+          "y": 371,
+          "tx": 822,
+          "ty": 462
+        },
+        {
+          "text": "Conveyor travel",
+          "x": 1000,
+          "y": 646,
+          "tx": 945,
+          "ty": 444
+        }
+      ]
+    }
+  },
+  {
+    "name": "Chromate Conversion",
+    "slug": "chromate-conversion",
+    "family": "Surface Engineering & Finishing",
+    "group": "Surface Preparation",
+    "overview": "Chromate conversion changes the outer surface of a compatible metal by chemical reaction, leaving a thin protective film rather than a separately attached metal layer. The classification covers industrial chemistries with different hazards and restrictions. It is often specified to improve corrosion resistance or provide a base for a later coating.",
+    "steps": [
+      "A prepared metal surface enters a controlled treatment stage.",
+      "A reaction at the interface forms a thin conversion film.",
+      "The treated surface is inspected as part of the overall coating system."
+    ],
+    "materials": [
+      "Compatible aluminum alloys",
+      "Some zinc-coated surfaces"
+    ],
+    "uses": [
+      "Improve corrosion resistance on compatible metal parts",
+      "Prepare surfaces for selected coating systems"
+    ],
+    "diagram": {
+      "shapes": [
+        "<polygon points=\"434,432 515,387.45 862,387.45 781,432\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"781,432 862,387.45 862,481.45 781,526\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<rect x=\"434\" y=\"432\" width=\"347\" height=\"94\" rx=\"0\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"434\" y=\"432\" width=\"347\" height=\"21\" rx=\"0\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"781,432 862,387 862,408 781,453\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"434,432 515,387 862,387 781,432\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<rect x=\"922\" y=\"383\" width=\"226\" height=\"171\" rx=\"10\" fill=\"#ffffff\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"936\" y=\"398\" width=\"198\" height=\"141\" rx=\"3\" fill=\"#e8edf2\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"942\" y=\"407\" width=\"185\" height=\"19\" rx=\"0\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"942\" y=\"426\" width=\"185\" height=\"105\" rx=\"0\" fill=\"#e8edf2\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<line x1=\"944\" y1=\"426\" x2=\"953\" y2=\"442\" stroke=\"#a9b4bf\" stroke-width=\"2\" stroke-linecap=\"round\"/>",
+        "<line x1=\"961\" y1=\"426\" x2=\"970\" y2=\"442\" stroke=\"#a9b4bf\" stroke-width=\"2\" stroke-linecap=\"round\"/>",
+        "<line x1=\"978\" y1=\"426\" x2=\"987\" y2=\"442\" stroke=\"#a9b4bf\" stroke-width=\"2\" stroke-linecap=\"round\"/>",
+        "<line x1=\"995\" y1=\"426\" x2=\"1004\" y2=\"442\" stroke=\"#a9b4bf\" stroke-width=\"2\" stroke-linecap=\"round\"/>",
+        "<line x1=\"1012\" y1=\"426\" x2=\"1021\" y2=\"442\" stroke=\"#a9b4bf\" stroke-width=\"2\" stroke-linecap=\"round\"/>",
+        "<line x1=\"1029\" y1=\"426\" x2=\"1038\" y2=\"442\" stroke=\"#a9b4bf\" stroke-width=\"2\" stroke-linecap=\"round\"/>",
+        "<line x1=\"1046\" y1=\"426\" x2=\"1055\" y2=\"442\" stroke=\"#a9b4bf\" stroke-width=\"2\" stroke-linecap=\"round\"/>",
+        "<line x1=\"1063\" y1=\"426\" x2=\"1072\" y2=\"442\" stroke=\"#a9b4bf\" stroke-width=\"2\" stroke-linecap=\"round\"/>",
+        "<line x1=\"1080\" y1=\"426\" x2=\"1089\" y2=\"442\" stroke=\"#a9b4bf\" stroke-width=\"2\" stroke-linecap=\"round\"/>",
+        "<line x1=\"1097\" y1=\"426\" x2=\"1106\" y2=\"442\" stroke=\"#a9b4bf\" stroke-width=\"2\" stroke-linecap=\"round\"/>",
+        "<path d=\"M513 300.0 Q502.5 313.5 507.0 318.0 Q513 324.0 519.0 318.0 Q523.5 313.5 513 300.0 Z\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M614 300.0 Q603.5 313.5 608.0 318.0 Q614 324.0 620.0 318.0 Q624.5 313.5 614 300.0 Z\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M714 300.0 Q703.5 313.5 708.0 318.0 Q714 324.0 720.0 318.0 Q724.5 313.5 714 300.0 Z\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M806 300.0 Q795.5 313.5 800.0 318.0 Q806 324.0 812.0 318.0 Q816.5 313.5 806 300.0 Z\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<line x1=\"513\" y1=\"335\" x2=\"513.0\" y2=\"394.6666666666667\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"513,400 505.6,385.8 520.4,385.8\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"1\" stroke-linejoin=\"round\"/>",
+        "<line x1=\"714\" y1=\"335\" x2=\"714.0\" y2=\"387.6666666666667\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"714,393 706.6,378.8 721.4,378.8\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"1\" stroke-linejoin=\"round\"/>",
+        "<line x1=\"784\" y1=\"416\" x2=\"920\" y2=\"421\" stroke=\"#34495d\" stroke-width=\"2\" stroke-linecap=\"round\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Treatment at surface",
+          "x": 287,
+          "y": 237,
+          "tx": 613,
+          "ty": 326
+        },
+        {
+          "text": "Conversion film, enlarged",
+          "x": 970,
+          "y": 310,
+          "tx": 1041,
+          "ty": 417
+        },
+        {
+          "text": "Metal substrate",
+          "x": 970,
+          "y": 606,
+          "tx": 1044,
+          "ty": 473
+        }
+      ]
+    }
+  },
+  {
+    "name": "Phosphate Conversion",
+    "slug": "phosphate-conversion",
+    "family": "Surface Engineering & Finishing",
+    "group": "Surface Preparation",
+    "overview": "Phosphate conversion grows a chemically formed phosphate layer on suitable metal. The layer can give a paint system a more receptive surface or support selected metal-forming finishes. It is distinct from ordinary cleaning because the surface acquires a new layer.",
+    "steps": [
+      "The prepared workpiece encounters the controlled conversion stage.",
+      "Phosphate compounds form at the metal interface.",
+      "The layer becomes part of the surface system used by later coating or forming operations."
+    ],
+    "materials": [
+      "Steel",
+      "Compatible zinc-bearing metals"
+    ],
+    "uses": [
+      "Prepare steel panels for paint",
+      "Support friction-control finishes during forming"
+    ],
+    "diagram": {
+      "shapes": [
+        "<polygon points=\"432,442 513,397.45 880,397.45 799,442\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"799,442 880,397.45 880,491.45 799,536\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<rect x=\"432\" y=\"442\" width=\"367\" height=\"94\" rx=\"0\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"432\" y=\"442\" width=\"367\" height=\"21\" rx=\"0\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"799,442 880,397 880,418 799,463\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"432,442 513,397 880,397 799,442\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<rect x=\"938\" y=\"354\" width=\"223\" height=\"185\" rx=\"10\" fill=\"#ffffff\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"952\" y=\"369\" width=\"195\" height=\"155\" rx=\"3\" fill=\"#e8edf2\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"954\" y=\"429\" width=\"187\" height=\"85\" rx=\"0\" fill=\"#e8edf2\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"957,430 965,404 972,413 976,430\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"976,430 984,410 991,413 995,430\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"995,430 1003,416 1010,413 1014,430\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"1014,430 1022,404 1029,413 1033,430\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"1033,430 1041,410 1048,413 1052,430\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"1052,430 1060,416 1067,413 1071,430\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"1071,430 1079,404 1086,413 1090,430\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"1090,430 1098,410 1105,413 1109,430\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"1109,430 1117,416 1124,413 1128,430\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<ellipse cx=\"609\" cy=\"311\" rx=\"93\" ry=\"24\" fill=\"#e8edf2\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"516\" y=\"311\" width=\"186\" height=\"38\" rx=\"0\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<ellipse cx=\"609\" cy=\"349\" rx=\"93\" ry=\"23\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<line x1=\"801\" y1=\"434\" x2=\"938\" y2=\"431\" stroke=\"#34495d\" stroke-width=\"2\" stroke-linecap=\"round\"/>",
+        "<line x1=\"611\" y1=\"370\" x2=\"611.0\" y2=\"401.6666666666667\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"611,407 603.6,392.8 618.4,392.8\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"1\" stroke-linejoin=\"round\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Conversion stage",
+          "x": 285,
+          "y": 260,
+          "tx": 586,
+          "ty": 348
+        },
+        {
+          "text": "Phosphate film, enlarged",
+          "x": 927,
+          "y": 279,
+          "tx": 1030,
+          "ty": 419
+        },
+        {
+          "text": "Metal underneath",
+          "x": 970,
+          "y": 604,
+          "tx": 1035,
+          "ty": 478
+        }
+      ]
+    }
+  },
+  {
+    "name": "Solvent Degreasing",
+    "slug": "solvent-degreasing",
+    "family": "Surface Engineering & Finishing",
+    "group": "Surface Preparation",
+    "overview": "Liquid solvent degreasing removes soluble oils and greases by placing them in contact with a compatible liquid. The liquid carries dissolved contamination away from the surface. It differs from vapor degreasing in which fresh solvent first condenses on a cooler part.",
+    "steps": [
+      "The incoming part has soluble surface contamination.",
+      "Liquid solvent contacts the part and dissolves compatible residues.",
+      "The part and contaminated solvent are separated within a managed industrial system."
+    ],
+    "materials": [
+      "Oil-contaminated machined metals",
+      "Substrates compatible with the selected process"
+    ],
+    "uses": [
+      "Clean precision parts before inspection",
+      "Remove compatible oils where other cleaning approaches are unsuitable"
+    ],
+    "diagram": {
+      "shapes": [
+        "<polygon points=\"441,331 541,276.0 1025,276.0 925,331\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"925,331 1025,276.0 1025,493.0 925,548\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<rect x=\"441\" y=\"331\" width=\"484\" height=\"217\" rx=\"0\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"457,331 543,285 1012,285 909,331\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<rect x=\"458\" y=\"347\" width=\"450\" height=\"189\" rx=\"5\" fill=\"#e8edf2\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<path d=\"M460 384 Q498 370 536 384 T613 384 T690 384 T767 384 T906 384 L906 534 L460 534 Z\" fill=\"#cdd7e1\" stroke=\"#5c7896\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<rect x=\"423\" y=\"280\" width=\"518\" height=\"44\" rx=\"8\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"427\" y=\"269\" width=\"506\" height=\"15\" rx=\"2\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<line x1=\"664\" y1=\"290\" x2=\"664\" y2=\"416\" stroke=\"#34495d\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<line x1=\"733\" y1=\"290\" x2=\"733\" y2=\"416\" stroke=\"#34495d\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"616,430 658,406.9 810,406.9 768,430\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"768,430 810,406.9 810,436.9 768,460\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<rect x=\"616\" y=\"430\" width=\"152\" height=\"30\" rx=\"0\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<circle cx=\"603\" cy=\"407\" r=\"4\" fill=\"#5c7896\"/>",
+        "<circle cx=\"632\" cy=\"454\" r=\"4\" fill=\"#5c7896\"/>",
+        "<circle cx=\"661\" cy=\"419\" r=\"4\" fill=\"#5c7896\"/>",
+        "<circle cx=\"690\" cy=\"466\" r=\"4\" fill=\"#5c7896\"/>",
+        "<circle cx=\"719\" cy=\"431\" r=\"4\" fill=\"#5c7896\"/>",
+        "<circle cx=\"748\" cy=\"478\" r=\"4\" fill=\"#5c7896\"/>",
+        "<circle cx=\"777\" cy=\"443\" r=\"4\" fill=\"#5c7896\"/>",
+        "<circle cx=\"614\" cy=\"408\" r=\"4\" fill=\"#5c7896\"/>",
+        "<circle cx=\"643\" cy=\"455\" r=\"4\" fill=\"#5c7896\"/>",
+        "<circle cx=\"672\" cy=\"420\" r=\"4\" fill=\"#5c7896\"/>",
+        "<circle cx=\"701\" cy=\"467\" r=\"4\" fill=\"#5c7896\"/>",
+        "<circle cx=\"730\" cy=\"432\" r=\"4\" fill=\"#5c7896\"/>",
+        "<circle cx=\"759\" cy=\"479\" r=\"4\" fill=\"#5c7896\"/>",
+        "<circle cx=\"788\" cy=\"444\" r=\"4\" fill=\"#5c7896\"/>",
+        "<circle cx=\"625\" cy=\"409\" r=\"4\" fill=\"#5c7896\"/>",
+        "<circle cx=\"654\" cy=\"456\" r=\"4\" fill=\"#5c7896\"/>",
+        "<circle cx=\"683\" cy=\"421\" r=\"4\" fill=\"#5c7896\"/>",
+        "<path d=\"M480 573 L480 606 L938 606 L938 554\" fill=\"none\" stroke=\"#34495d\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<rect x=\"622\" y=\"584\" width=\"153\" height=\"45\" rx=\"7\" fill=\"#e8edf2\" stroke=\"#34495d\" stroke-width=\"3\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Managed enclosure",
+          "x": 281,
+          "y": 226,
+          "tx": 581,
+          "ty": 292
+        },
+        {
+          "text": "Liquid dissolves residue",
+          "x": 966,
+          "y": 429,
+          "tx": 788,
+          "ty": 466
+        },
+        {
+          "text": "Recovery loop",
+          "x": 968,
+          "y": 618,
+          "tx": 754,
+          "ty": 601
+        },
+        {
+          "text": "Workpiece",
+          "x": 284,
+          "y": 519,
+          "tx": 680,
+          "ty": 456
+        }
+      ]
+    }
+  },
+  {
+    "name": "Ultrasonic Cleaning",
+    "slug": "ultrasonic-cleaning",
+    "family": "Surface Engineering & Finishing",
+    "group": "Surface Preparation",
+    "overview": "Ultrasonic cleaning drives sound through a liquid bath. Small bubbles form and collapse, and that cavitation helps release loosely attached particles and films. An ultrasonic bath can reach fine features that a brush cannot directly contact when the geometry and materials are compatible.",
+    "steps": [
+      "A part is held in a compatible cleaning liquid.",
+      "Transducers couple ultrasonic energy into the bath, causing cavitation.",
+      "Released material remains in the bath or is removed in downstream cleaning stages."
+    ],
+    "materials": [
+      "Metal precision parts",
+      "Compatible glass and ceramic pieces"
+    ],
+    "uses": [
+      "Remove debris from recessed workpiece features",
+      "Clean small precision parts before assembly"
+    ],
+    "diagram": {
+      "shapes": [
+        "<polygon points=\"427,324 527,269.0 1027,269.0 927,324\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"927,324 1027,269.0 1027,475.0 927,530\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<rect x=\"427\" y=\"324\" width=\"500\" height=\"206\" rx=\"0\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"443,324 529,278 1014,278 911,324\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<rect x=\"444\" y=\"340\" width=\"466\" height=\"178\" rx=\"5\" fill=\"#e8edf2\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<path d=\"M446 377 Q484 363 522 377 T599 377 T676 377 T753 377 T908 377 L908 516 L446 516 Z\" fill=\"#cdd7e1\" stroke=\"#5c7896\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<rect x=\"544\" y=\"512\" width=\"56\" height=\"34\" rx=\"0\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"649\" y=\"512\" width=\"56\" height=\"34\" rx=\"0\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"756\" y=\"512\" width=\"56\" height=\"34\" rx=\"0\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<line x1=\"595\" y1=\"285\" x2=\"595\" y2=\"400\" stroke=\"#34495d\" stroke-width=\"4\" stroke-linecap=\"round\"/>",
+        "<line x1=\"775\" y1=\"285\" x2=\"775\" y2=\"400\" stroke=\"#34495d\" stroke-width=\"4\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"599,412 641,388.9 793,388.9 751,412\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"751,412 793,388.9 793,418.9 751,442\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<rect x=\"599\" y=\"412\" width=\"152\" height=\"30\" rx=\"0\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<path d=\"M551 497 Q570 480 589 497 M542 480 Q570 456 598 480\" fill=\"none\" stroke=\"#5c7896\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M657 497 Q676 480 695 497 M648 480 Q676 456 704 480\" fill=\"none\" stroke=\"#5c7896\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M761 497 Q780 480 799 497 M752 480 Q780 456 808 480\" fill=\"none\" stroke=\"#5c7896\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"523\" cy=\"378\" rx=\"5\" ry=\"4\" fill=\"#e8edf2\" stroke=\"#5c7896\" stroke-width=\"2\"/>",
+        "<ellipse cx=\"586\" cy=\"421\" rx=\"6\" ry=\"5\" fill=\"#e8edf2\" stroke=\"#5c7896\" stroke-width=\"2\"/>",
+        "<ellipse cx=\"649\" cy=\"464\" rx=\"7\" ry=\"6\" fill=\"#e8edf2\" stroke=\"#5c7896\" stroke-width=\"2\"/>",
+        "<ellipse cx=\"712\" cy=\"393\" rx=\"8\" ry=\"7\" fill=\"#e8edf2\" stroke=\"#5c7896\" stroke-width=\"2\"/>",
+        "<ellipse cx=\"775\" cy=\"436\" rx=\"5\" ry=\"4\" fill=\"#e8edf2\" stroke=\"#5c7896\" stroke-width=\"2\"/>",
+        "<ellipse cx=\"838\" cy=\"479\" rx=\"6\" ry=\"5\" fill=\"#e8edf2\" stroke=\"#5c7896\" stroke-width=\"2\"/>",
+        "<ellipse cx=\"561\" cy=\"408\" rx=\"7\" ry=\"6\" fill=\"#e8edf2\" stroke=\"#5c7896\" stroke-width=\"2\"/>",
+        "<ellipse cx=\"624\" cy=\"451\" rx=\"8\" ry=\"7\" fill=\"#e8edf2\" stroke=\"#5c7896\" stroke-width=\"2\"/>",
+        "<ellipse cx=\"687\" cy=\"380\" rx=\"5\" ry=\"4\" fill=\"#e8edf2\" stroke=\"#5c7896\" stroke-width=\"2\"/>",
+        "<ellipse cx=\"750\" cy=\"423\" rx=\"6\" ry=\"5\" fill=\"#e8edf2\" stroke=\"#5c7896\" stroke-width=\"2\"/>",
+        "<ellipse cx=\"813\" cy=\"466\" rx=\"7\" ry=\"6\" fill=\"#e8edf2\" stroke=\"#5c7896\" stroke-width=\"2\"/>",
+        "<ellipse cx=\"536\" cy=\"395\" rx=\"8\" ry=\"7\" fill=\"#e8edf2\" stroke=\"#5c7896\" stroke-width=\"2\"/>",
+        "<ellipse cx=\"599\" cy=\"438\" rx=\"5\" ry=\"4\" fill=\"#e8edf2\" stroke=\"#5c7896\" stroke-width=\"2\"/>",
+        "<ellipse cx=\"662\" cy=\"481\" rx=\"6\" ry=\"5\" fill=\"#e8edf2\" stroke=\"#5c7896\" stroke-width=\"2\"/>",
+        "<ellipse cx=\"725\" cy=\"410\" rx=\"7\" ry=\"6\" fill=\"#e8edf2\" stroke=\"#5c7896\" stroke-width=\"2\"/>",
+        "<ellipse cx=\"788\" cy=\"453\" rx=\"8\" ry=\"7\" fill=\"#e8edf2\" stroke=\"#5c7896\" stroke-width=\"2\"/>",
+        "<ellipse cx=\"851\" cy=\"382\" rx=\"5\" ry=\"4\" fill=\"#e8edf2\" stroke=\"#5c7896\" stroke-width=\"2\"/>",
+        "<ellipse cx=\"574\" cy=\"425\" rx=\"6\" ry=\"5\" fill=\"#e8edf2\" stroke=\"#5c7896\" stroke-width=\"2\"/>",
+        "<ellipse cx=\"637\" cy=\"468\" rx=\"7\" ry=\"6\" fill=\"#e8edf2\" stroke=\"#5c7896\" stroke-width=\"2\"/>",
+        "<ellipse cx=\"700\" cy=\"397\" rx=\"8\" ry=\"7\" fill=\"#e8edf2\" stroke=\"#5c7896\" stroke-width=\"2\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Part support",
+          "x": 298,
+          "y": 231,
+          "tx": 594,
+          "ty": 316
+        },
+        {
+          "text": "Cavitation in liquid",
+          "x": 989,
+          "y": 380,
+          "tx": 811,
+          "ty": 403
+        },
+        {
+          "text": "Ultrasonic transducers",
+          "x": 976,
+          "y": 611,
+          "tx": 783,
+          "ty": 527
+        }
+      ]
+    }
+  },
+  {
+    "name": "Vapor Degreasing",
+    "slug": "vapor-degreasing",
+    "family": "Surface Engineering & Finishing",
+    "group": "Surface Preparation",
+    "overview": "Vapor degreasing uses condensation to deliver clean solvent to a cooler workpiece. The condensate picks up compatible oil or grease and drains away while the vapor and liquid are managed within industrial equipment. It differs from ordinary liquid immersion because phase change delivers the solvent.",
+    "steps": [
+      "A workpiece enters the controlled vapor zone.",
+      "Solvent vapor condenses on the cooler surface.",
+      "Condensate carries soluble contamination into the recovery system."
+    ],
+    "materials": [
+      "Compatible steel parts",
+      "Selected nonferrous metal parts"
+    ],
+    "uses": [
+      "Remove persistent oils from complex compatible components",
+      "Prepare precision parts for later finishing"
+    ],
+    "diagram": {
+      "shapes": [
+        "<polygon points=\"404,260 474,221.5 980,221.5 910,260\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"910,260 980,221.5 980,556.5 910,595\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<rect x=\"404\" y=\"260\" width=\"506\" height=\"335\" rx=\"0\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"426\" y=\"284\" width=\"462\" height=\"289\" rx=\"20\" fill=\"#e8edf2\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"440\" y=\"300\" width=\"434\" height=\"259\" rx=\"15\" fill=\"#ffffff\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<path d=\"M430 306 L886 306\" fill=\"none\" stroke=\"#5c7896\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<line x1=\"605\" y1=\"302\" x2=\"605\" y2=\"371\" stroke=\"#34495d\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<line x1=\"723\" y1=\"302\" x2=\"723\" y2=\"371\" stroke=\"#34495d\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"586,377 628,353.9 780,353.9 738,377\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"738,377 780,353.9 780,383.9 738,407\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<rect x=\"586\" y=\"377\" width=\"152\" height=\"30\" rx=\"0\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"447\" y=\"496\" width=\"422\" height=\"68\" rx=\"4\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<path d=\"M450 496 Q485 482 520 496 T590 496 T660 496 T730 496 T800 496 T864 496\" fill=\"none\" stroke=\"#5c7896\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M495 482 Q519 468 495 452 Q477 438 495 426\" fill=\"none\" stroke=\"#a9b4bf\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M535 482 Q559 468 535 452 Q517 438 535 426\" fill=\"none\" stroke=\"#a9b4bf\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M820 482 Q844 468 820 452 Q802 438 820 426\" fill=\"none\" stroke=\"#a9b4bf\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M854 482 Q878 468 854 452 Q836 438 854 426\" fill=\"none\" stroke=\"#a9b4bf\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M599 427.2 Q589.9 438.9 593.8 442.8 Q599 448.0 604.2 442.8 Q608.1 438.9 599 427.2 Z\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M638 455.2 Q628.9 466.9 632.8 470.8 Q638 476.0 643.2 470.8 Q647.1 466.9 638 455.2 Z\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M681 427.2 Q671.9 438.9 675.8 442.8 Q681 448.0 686.2 442.8 Q690.1 438.9 681 427.2 Z\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M719 455.2 Q709.9 466.9 713.8 470.8 Q719 476.0 724.2 470.8 Q728.1 466.9 719 455.2 Z\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M741 427.2 Q731.9 438.9 735.8 442.8 Q741 448.0 746.2 442.8 Q750.1 438.9 741 427.2 Z\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Controlled vapor zone",
+          "x": 280,
+          "y": 213,
+          "tx": 508,
+          "ty": 436
+        },
+        {
+          "text": "Condensate on part",
+          "x": 965,
+          "y": 360,
+          "tx": 729,
+          "ty": 421
+        },
+        {
+          "text": "Solvent recovery sump",
+          "x": 967,
+          "y": 595,
+          "tx": 824,
+          "ty": 539
+        }
+      ]
+    }
+  },
+  {
+    "name": "Air Gun Spraying",
+    "slug": "air-gun-spraying",
+    "family": "Surface Engineering & Finishing",
+    "group": "Surface Coating",
+    "overview": "An air spray gun uses a moving air stream to break liquid coating into droplets. The droplets travel to the article and join into a film. The film changes the surface appearance or adds protection, depending on the coating system.",
+    "steps": [
+      "Liquid coating and air meet at an atomizing nozzle.",
+      "A fan of droplets travels toward the prepared workpiece.",
+      "Deposited droplets form a film that sets according to the coating system."
+    ],
+    "materials": [
+      "Liquid industrial coatings",
+      "Compatible metal, wood, or polymer surfaces"
+    ],
+    "uses": [
+      "Apply decorative paint to panels",
+      "Apply protective liquid finishes to suitable fabricated parts"
+    ],
+    "diagram": {
+      "shapes": [
+        "<polygon points=\"360,414 421,391 537,391 559,414 537,438 421,438\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<rect x=\"532\" y=\"401\" width=\"48\" height=\"26\" rx=\"3\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"435,439 478,439 461,516 424,516\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<rect x=\"436\" y=\"348\" width=\"62\" height=\"43\" rx=\"10\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"940,281 1023,243 1023,504 940,543\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"1023,243 1053,261 1053,519 1023,504\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"940,281 1023,243 1053,261 970,300\" fill=\"#e8edf2\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<circle cx=\"608\" cy=\"398.0769230769231\" r=\"2.6\" fill=\"#5c7896\"/>",
+        "<circle cx=\"616\" cy=\"421.0769230769231\" r=\"2.9\" fill=\"#5c7896\"/>",
+        "<circle cx=\"624\" cy=\"405.38461538461536\" r=\"3.2\" fill=\"#5c7896\"/>",
+        "<circle cx=\"632\" cy=\"443.1923076923077\" r=\"2.6\" fill=\"#5c7896\"/>",
+        "<circle cx=\"640\" cy=\"424.2307692307692\" r=\"2.9\" fill=\"#5c7896\"/>",
+        "<circle cx=\"648\" cy=\"399.11538461538464\" r=\"3.2\" fill=\"#5c7896\"/>",
+        "<circle cx=\"656\" cy=\"454.61538461538464\" r=\"2.6\" fill=\"#5c7896\"/>",
+        "<circle cx=\"664\" cy=\"426.2307692307692\" r=\"2.9\" fill=\"#5c7896\"/>",
+        "<circle cx=\"672\" cy=\"391.6923076923077\" r=\"3.2\" fill=\"#5c7896\"/>",
+        "<circle cx=\"680\" cy=\"464.88461538461536\" r=\"2.6\" fill=\"#5c7896\"/>",
+        "<circle cx=\"688\" cy=\"427.0769230769231\" r=\"2.9\" fill=\"#5c7896\"/>",
+        "<circle cx=\"696\" cy=\"383.11538461538464\" r=\"3.2\" fill=\"#5c7896\"/>",
+        "<circle cx=\"704\" cy=\"474.0\" r=\"2.6\" fill=\"#5c7896\"/>",
+        "<circle cx=\"712\" cy=\"426.7692307692308\" r=\"2.9\" fill=\"#5c7896\"/>",
+        "<circle cx=\"720\" cy=\"373.38461538461536\" r=\"3.2\" fill=\"#5c7896\"/>",
+        "<circle cx=\"728\" cy=\"481.96153846153845\" r=\"2.6\" fill=\"#5c7896\"/>",
+        "<circle cx=\"736\" cy=\"425.3076923076923\" r=\"2.9\" fill=\"#5c7896\"/>",
+        "<circle cx=\"744\" cy=\"362.5\" r=\"3.2\" fill=\"#5c7896\"/>",
+        "<circle cx=\"752\" cy=\"488.7692307692308\" r=\"2.6\" fill=\"#5c7896\"/>",
+        "<circle cx=\"760\" cy=\"422.6923076923077\" r=\"2.9\" fill=\"#5c7896\"/>",
+        "<circle cx=\"768\" cy=\"350.46153846153845\" r=\"3.2\" fill=\"#5c7896\"/>",
+        "<circle cx=\"776\" cy=\"494.4230769230769\" r=\"2.6\" fill=\"#5c7896\"/>",
+        "<circle cx=\"784\" cy=\"418.9230769230769\" r=\"2.9\" fill=\"#5c7896\"/>",
+        "<circle cx=\"792\" cy=\"337.2692307692308\" r=\"3.2\" fill=\"#5c7896\"/>",
+        "<circle cx=\"800\" cy=\"498.9230769230769\" r=\"2.6\" fill=\"#5c7896\"/>",
+        "<circle cx=\"808\" cy=\"414.0\" r=\"2.9\" fill=\"#5c7896\"/>",
+        "<circle cx=\"816\" cy=\"322.9230769230769\" r=\"3.2\" fill=\"#5c7896\"/>",
+        "<circle cx=\"824\" cy=\"502.2692307692308\" r=\"2.6\" fill=\"#5c7896\"/>",
+        "<circle cx=\"832\" cy=\"407.9230769230769\" r=\"2.9\" fill=\"#5c7896\"/>",
+        "<circle cx=\"840\" cy=\"307.4230769230769\" r=\"3.2\" fill=\"#5c7896\"/>",
+        "<circle cx=\"848\" cy=\"504.46153846153845\" r=\"2.6\" fill=\"#5c7896\"/>",
+        "<circle cx=\"856\" cy=\"400.6923076923077\" r=\"2.9\" fill=\"#5c7896\"/>",
+        "<circle cx=\"864\" cy=\"290.7692307692308\" r=\"3.2\" fill=\"#5c7896\"/>",
+        "<circle cx=\"872\" cy=\"505.5\" r=\"2.6\" fill=\"#5c7896\"/>",
+        "<circle cx=\"880\" cy=\"392.3076923076923\" r=\"2.9\" fill=\"#5c7896\"/>",
+        "<circle cx=\"888\" cy=\"272.96153846153845\" r=\"3.2\" fill=\"#5c7896\"/>",
+        "<circle cx=\"896\" cy=\"505.38461538461536\" r=\"2.6\" fill=\"#5c7896\"/>",
+        "<circle cx=\"904\" cy=\"382.7692307692308\" r=\"2.9\" fill=\"#5c7896\"/>",
+        "<circle cx=\"912\" cy=\"254.0\" r=\"3.2\" fill=\"#5c7896\"/>",
+        "<circle cx=\"920\" cy=\"504.11538461538464\" r=\"2.6\" fill=\"#5c7896\"/>",
+        "<circle cx=\"928\" cy=\"372.0769230769231\" r=\"2.9\" fill=\"#5c7896\"/>",
+        "<circle cx=\"936\" cy=\"233.8846153846154\" r=\"3.2\" fill=\"#5c7896\"/>",
+        "<circle cx=\"944\" cy=\"501.69230769230774\" r=\"2.6\" fill=\"#5c7896\"/>",
+        "<path d=\"M586 414 Q758.5 384 931 313.0\" fill=\"none\" stroke=\"#a9b4bf\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M586 414 Q758.5 444 931 515.0\" fill=\"none\" stroke=\"#a9b4bf\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"943,422 1020,384 1020,463 943,502\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"1\" stroke-linejoin=\"round\"/>",
+        "<path d=\"M390 509 Q342 533 364 590 L521 590\" fill=\"none\" stroke=\"#34495d\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Atomizing air nozzle",
+          "x": 331,
+          "y": 256,
+          "tx": 565,
+          "ty": 410
+        },
+        {
+          "text": "Liquid droplet fan",
+          "x": 644,
+          "y": 234,
+          "tx": 756,
+          "ty": 396
+        },
+        {
+          "text": "Wet film on panel",
+          "x": 982,
+          "y": 600,
+          "tx": 958,
+          "ty": 466
+        },
+        {
+          "text": "Air supply",
+          "x": 287,
+          "y": 661,
+          "tx": 395,
+          "ty": 591
+        }
+      ]
+    }
+  },
+  {
+    "name": "Electroplating",
+    "slug": "electroplating",
+    "family": "Surface Engineering & Finishing",
+    "group": "Surface Coating",
+    "overview": "Electroplating uses electric current to deposit metal from an electrolyte onto a conductive surface. The workpiece is the receiving electrode, and coating ions are converted to solid metal at its surface. The deposited metal can serve a decorative, conductive, or protective purpose.",
+    "steps": [
+      "The conductive article and the other electrode are positioned in an electrolyte.",
+      "An electrical circuit drives metal deposition at the article surface.",
+      "The resulting metal layer is evaluated for coverage and its intended performance."
+    ],
+    "materials": [
+      "Conductive steel and copper parts",
+      "Other electrically conductive substrates",
+      "Coating metals selected for the finish"
+    ],
+    "uses": [
+      "Provide a conductive finish on compatible electrical contacts",
+      "Add a wear, corrosion, or appearance layer"
+    ],
+    "diagram": {
+      "shapes": [
+        "<polygon points=\"403,342 503,287.0 1075,287.0 975,342\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"975,342 1075,287.0 1075,505.0 975,560\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<rect x=\"403\" y=\"342\" width=\"572\" height=\"218\" rx=\"0\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"419,342 505,296 1062,296 959,342\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<rect x=\"420\" y=\"358\" width=\"538\" height=\"190\" rx=\"5\" fill=\"#e8edf2\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<path d=\"M422 395 Q460 381 498 395 T575 395 T652 395 T729 395 T956 395 L956 546 L422 546 Z\" fill=\"#cdd7e1\" stroke=\"#5c7896\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<rect x=\"630\" y=\"198\" width=\"174\" height=\"56\" rx=\"10\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<circle cx=\"662\" cy=\"225\" r=\"6\" fill=\"#5c7896\"/>",
+        "<circle cx=\"772\" cy=\"225\" r=\"6\" fill=\"#5c7896\"/>",
+        "<polyline points=\"662,226 662,271 535,271 535,415\" fill=\"none\" stroke=\"#34495d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+        "<polyline points=\"772,226 772,271 870,271 870,416\" fill=\"none\" stroke=\"#34495d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+        "<rect x=\"508\" y=\"387\" width=\"55\" height=\"120\" rx=\"0\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"848\" y=\"385\" width=\"44\" height=\"123\" rx=\"0\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"837\" y=\"391\" width=\"11\" height=\"109\" rx=\"0\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<circle cx=\"587\" cy=\"408\" r=\"5\" fill=\"#5c7896\"/>",
+        "<circle cx=\"648\" cy=\"461\" r=\"5\" fill=\"#5c7896\"/>",
+        "<circle cx=\"709\" cy=\"432\" r=\"5\" fill=\"#5c7896\"/>",
+        "<circle cx=\"770\" cy=\"485\" r=\"5\" fill=\"#5c7896\"/>",
+        "<circle cx=\"606\" cy=\"456\" r=\"5\" fill=\"#5c7896\"/>",
+        "<circle cx=\"667\" cy=\"427\" r=\"5\" fill=\"#5c7896\"/>",
+        "<circle cx=\"728\" cy=\"480\" r=\"5\" fill=\"#5c7896\"/>",
+        "<circle cx=\"789\" cy=\"451\" r=\"5\" fill=\"#5c7896\"/>",
+        "<circle cx=\"625\" cy=\"422\" r=\"5\" fill=\"#5c7896\"/>",
+        "<circle cx=\"686\" cy=\"475\" r=\"5\" fill=\"#5c7896\"/>",
+        "<circle cx=\"747\" cy=\"446\" r=\"5\" fill=\"#5c7896\"/>",
+        "<circle cx=\"808\" cy=\"417\" r=\"5\" fill=\"#5c7896\"/>",
+        "<circle cx=\"644\" cy=\"470\" r=\"5\" fill=\"#5c7896\"/>",
+        "<circle cx=\"705\" cy=\"441\" r=\"5\" fill=\"#5c7896\"/>",
+        "<circle cx=\"766\" cy=\"412\" r=\"5\" fill=\"#5c7896\"/>",
+        "<circle cx=\"602\" cy=\"465\" r=\"5\" fill=\"#5c7896\"/>",
+        "<circle cx=\"663\" cy=\"436\" r=\"5\" fill=\"#5c7896\"/>",
+        "<line x1=\"744\" y1=\"476\" x2=\"818.6666666666666\" y2=\"476.0\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"824,476 809.8,483.4 809.8,468.6\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"1\" stroke-linejoin=\"round\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Electrical circuit",
+          "x": 294,
+          "y": 205,
+          "tx": 651,
+          "ty": 227
+        },
+        {
+          "text": "Other electrode",
+          "x": 259,
+          "y": 433,
+          "tx": 532,
+          "ty": 433
+        },
+        {
+          "text": "Metal deposits on part",
+          "x": 1007,
+          "y": 446,
+          "tx": 854,
+          "ty": 456
+        },
+        {
+          "text": "Electrolyte",
+          "x": 495,
+          "y": 626,
+          "tx": 676,
+          "ty": 526
+        }
+      ]
+    }
+  },
+  {
+    "name": "Electrostatic Coating",
+    "slug": "electrostatic-coating",
+    "family": "Surface Engineering & Finishing",
+    "group": "Surface Coating",
+    "overview": "Electrostatic coating uses an electric field to help charged coating material move toward a grounded article. Charging is a transfer aid and can be used with more than one coating type. In powder coating, deposited particles normally form the final film during a separate curing stage.",
+    "steps": [
+      "Coating particles or droplets are charged as part of the delivery system.",
+      "An electric field helps guide the coating to the grounded workpiece.",
+      "The deposited layer forms its final finish through the coating system’s downstream setting stage."
+    ],
+    "materials": [
+      "Industrial coating powders or compatible liquid coatings",
+      "Conductive articles or compatible prepared substrates"
+    ],
+    "uses": [
+      "Coat fabricated metal products",
+      "Improve transfer to exposed faces in controlled spray systems"
+    ],
+    "diagram": {
+      "shapes": [
+        "<polygon points=\"354,427 415,404 531,404 553,427 531,451 415,451\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<rect x=\"526\" y=\"414\" width=\"48\" height=\"26\" rx=\"3\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"429,452 472,452 455,529 418,529\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<rect x=\"430\" y=\"361\" width=\"62\" height=\"43\" rx=\"10\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"901,294 984,256 984,517 901,556\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"984,256 1014,274 1014,532 984,517\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"901,294 984,256 1014,274 931,313\" fill=\"#e8edf2\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<path d=\"M578 426 Q716 241 1001 350\" fill=\"none\" stroke=\"#5c7896\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M578 425 Q775 350 922 390\" fill=\"none\" stroke=\"#5c7896\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M578 429 Q753 541 918 472\" fill=\"none\" stroke=\"#5c7896\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M578 430 Q763 625 1000 493\" fill=\"none\" stroke=\"#5c7896\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"904,391 970,362 970,450 904,478\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"1\" stroke-linejoin=\"round\"/>",
+        "<line x1=\"981\" y1=\"524\" x2=\"981\" y2=\"570\" stroke=\"#34495d\" stroke-width=\"4\" stroke-linecap=\"round\"/>",
+        "<line x1=\"956\" y1=\"570\" x2=\"1006\" y2=\"570\" stroke=\"#34495d\" stroke-width=\"4\" stroke-linecap=\"round\"/>",
+        "<line x1=\"966\" y1=\"580\" x2=\"997\" y2=\"580\" stroke=\"#34495d\" stroke-width=\"4\" stroke-linecap=\"round\"/>",
+        "<line x1=\"974\" y1=\"591\" x2=\"989\" y2=\"591\" stroke=\"#34495d\" stroke-width=\"4\" stroke-linecap=\"round\"/>",
+        "<circle cx=\"615\" cy=\"399\" r=\"4\" fill=\"#5c7896\"/>",
+        "<circle cx=\"682\" cy=\"452\" r=\"4\" fill=\"#5c7896\"/>",
+        "<circle cx=\"749\" cy=\"435\" r=\"4\" fill=\"#5c7896\"/>",
+        "<circle cx=\"816\" cy=\"418\" r=\"4\" fill=\"#5c7896\"/>",
+        "<circle cx=\"883\" cy=\"401\" r=\"4\" fill=\"#5c7896\"/>",
+        "<circle cx=\"679\" cy=\"454\" r=\"4\" fill=\"#5c7896\"/>",
+        "<circle cx=\"746\" cy=\"437\" r=\"4\" fill=\"#5c7896\"/>",
+        "<circle cx=\"813\" cy=\"420\" r=\"4\" fill=\"#5c7896\"/>",
+        "<circle cx=\"880\" cy=\"403\" r=\"4\" fill=\"#5c7896\"/>",
+        "<circle cx=\"676\" cy=\"456\" r=\"4\" fill=\"#5c7896\"/>",
+        "<circle cx=\"743\" cy=\"439\" r=\"4\" fill=\"#5c7896\"/>",
+        "<circle cx=\"810\" cy=\"422\" r=\"4\" fill=\"#5c7896\"/>",
+        "<circle cx=\"877\" cy=\"405\" r=\"4\" fill=\"#5c7896\"/>",
+        "<circle cx=\"673\" cy=\"458\" r=\"4\" fill=\"#5c7896\"/>",
+        "<circle cx=\"740\" cy=\"441\" r=\"4\" fill=\"#5c7896\"/>",
+        "<circle cx=\"807\" cy=\"424\" r=\"4\" fill=\"#5c7896\"/>",
+        "<circle cx=\"874\" cy=\"407\" r=\"4\" fill=\"#5c7896\"/>",
+        "<circle cx=\"670\" cy=\"460\" r=\"4\" fill=\"#5c7896\"/>",
+        "<circle cx=\"737\" cy=\"443\" r=\"4\" fill=\"#5c7896\"/>",
+        "<circle cx=\"804\" cy=\"426\" r=\"4\" fill=\"#5c7896\"/>",
+        "<circle cx=\"871\" cy=\"409\" r=\"4\" fill=\"#5c7896\"/>",
+        "<circle cx=\"667\" cy=\"462\" r=\"4\" fill=\"#5c7896\"/>",
+        "<circle cx=\"734\" cy=\"445\" r=\"4\" fill=\"#5c7896\"/>",
+        "<circle cx=\"801\" cy=\"428\" r=\"4\" fill=\"#5c7896\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Charging zone",
+          "x": 284,
+          "y": 219,
+          "tx": 558,
+          "ty": 426
+        },
+        {
+          "text": "Field guides the coating",
+          "x": 651,
+          "y": 213,
+          "tx": 745,
+          "ty": 303
+        },
+        {
+          "text": "Coating on part",
+          "x": 1000,
+          "y": 311,
+          "tx": 936,
+          "ty": 411
+        },
+        {
+          "text": "Ground connection",
+          "x": 993,
+          "y": 650,
+          "tx": 984,
+          "ty": 574
+        }
+      ]
+    }
+  },
+  {
+    "name": "Hot Dip Coating",
+    "slug": "hot-dip-coating",
+    "family": "Surface Engineering & Finishing",
+    "group": "Surface Coating",
+    "overview": "Hot dip coating covers a metal article by immersion in a molten coating metal. Hot-dip galvanizing is a familiar example: zinc reacts with steel to form bonded layers at the interface. This differs from electroplating, which deposits the coating from a solution by electric current.",
+    "steps": [
+      "A prepared article enters a managed molten-metal bath.",
+      "The coating metal wets the surface and may react with the substrate.",
+      "The article is withdrawn and its coating is evaluated."
+    ],
+    "materials": [
+      "Steel and iron for zinc galvanizing",
+      "Other compatible substrate and coating-metal combinations"
+    ],
+    "uses": [
+      "Protect steel outdoor structures from corrosion",
+      "Coat compatible fabricated sections and hardware"
+    ],
+    "diagram": {
+      "shapes": [
+        "<polygon points=\"415,354 515,299.0 1072,299.0 972,354\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"972,354 1072,299.0 1072,510.0 972,565\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<rect x=\"415\" y=\"354\" width=\"557\" height=\"211\" rx=\"0\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"431,354 517,308 1059,308 956,354\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<rect x=\"432\" y=\"370\" width=\"523\" height=\"183\" rx=\"5\" fill=\"#e8edf2\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<path d=\"M434 407 Q472 393 510 407 T587 407 T664 407 T741 407 T953 407 L953 551 L434 551 Z\" fill=\"#cdd7e1\" stroke=\"#5c7896\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<line x1=\"690\" y1=\"207\" x2=\"690\" y2=\"330\" stroke=\"#34495d\" stroke-width=\"7\" stroke-linecap=\"round\"/>",
+        "<path d=\"M690 330 Q720 335 710 362 Q690 378 676 356\" fill=\"none\" stroke=\"#34495d\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"607,367 721,321 784,443 671,490\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"619,377 717,339 767,438 677,475\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"1\" stroke-linejoin=\"round\"/>",
+        "<rect x=\"958\" y=\"274\" width=\"151\" height=\"74\" rx=\"5\" fill=\"#e8edf2\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"971\" y=\"289\" width=\"126\" height=\"11\" rx=\"0\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"971\" y=\"300\" width=\"126\" height=\"11\" rx=\"0\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"971\" y=\"311\" width=\"126\" height=\"23\" rx=\"0\" fill=\"#e8edf2\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<line x1=\"772\" y1=\"404\" x2=\"961\" y2=\"318\" stroke=\"#34495d\" stroke-width=\"2\" stroke-linecap=\"round\"/>",
+        "<line x1=\"565\" y1=\"254\" x2=\"565.0\" y2=\"370.6666666666667\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"565,376 557.6,361.8 572.4,361.8\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"1\" stroke-linejoin=\"round\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Article enters bath",
+          "x": 279,
+          "y": 211,
+          "tx": 563,
+          "ty": 322
+        },
+        {
+          "text": "Molten coating metal",
+          "x": 300,
+          "y": 620,
+          "tx": 564,
+          "ty": 504
+        },
+        {
+          "text": "Coating layers, enlarged",
+          "x": 959,
+          "y": 206,
+          "tx": 1028,
+          "ty": 298
+        }
+      ]
+    }
+  },
+  {
+    "name": "Ion Plating",
+    "slug": "ion-plating",
+    "family": "Surface Engineering & Finishing",
+    "group": "Surface Coating",
+    "overview": "Ion plating is a vacuum coating method in which energetic ions bombarding the substrate are part of the deposition process. The coating material may be supplied by different vapor sources. The ion bombardment can influence adhesion and the structure of the film, rather than simply transporting every particle that becomes the film.",
+    "steps": [
+      "A vapor source supplies coating material inside a controlled chamber.",
+      "Energetic ions bombard the substrate while deposition takes place.",
+      "The combined deposition and bombardment influence the emerging film."
+    ],
+    "materials": [
+      "Compatible metal parts",
+      "Other substrates compatible with vacuum processing",
+      "Metal and compound coating materials"
+    ],
+    "uses": [
+      "Deposit adhesion-sensitive protective films",
+      "Treat selected wear and decorative surfaces"
+    ],
+    "diagram": {
+      "shapes": [
+        "<polygon points=\"434,265 504,226.5 1002,226.5 932,265\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"932,265 1002,226.5 1002,541.5 932,580\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<rect x=\"434\" y=\"265\" width=\"498\" height=\"315\" rx=\"0\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"456\" y=\"289\" width=\"454\" height=\"269\" rx=\"20\" fill=\"#e8edf2\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"470\" y=\"305\" width=\"426\" height=\"239\" rx=\"15\" fill=\"#ffffff\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"508\" y=\"493\" width=\"352\" height=\"42\" rx=\"6\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<ellipse cx=\"685\" cy=\"502\" rx=\"156\" ry=\"28\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<ellipse cx=\"686\" cy=\"492\" rx=\"142\" ry=\"24\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"591\" y=\"318\" width=\"199\" height=\"21\" rx=\"3\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"574\" y=\"301\" width=\"230\" height=\"17\" rx=\"4\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<ellipse cx=\"678\" cy=\"529\" rx=\"86\" ry=\"28\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"595\" y=\"523\" width=\"164\" height=\"13\" rx=\"4\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<circle cx=\"575\" cy=\"361\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"618\" cy=\"408\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"661\" cy=\"455\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"704\" cy=\"392\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"747\" cy=\"439\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"575\" cy=\"376\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"618\" cy=\"423\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"661\" cy=\"470\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"704\" cy=\"407\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"747\" cy=\"454\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"575\" cy=\"391\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"618\" cy=\"438\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"661\" cy=\"375\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"704\" cy=\"422\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"747\" cy=\"469\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"575\" cy=\"406\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"618\" cy=\"453\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"661\" cy=\"390\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"704\" cy=\"437\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"747\" cy=\"374\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"575\" cy=\"421\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"618\" cy=\"468\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"661\" cy=\"405\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"704\" cy=\"452\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"747\" cy=\"389\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"575\" cy=\"436\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<line x1=\"596\" y1=\"465\" x2=\"614.1451022643646\" y2=\"353.26437026680776\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"615,348 620.0,363.2 605.4,360.8\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"1\" stroke-linejoin=\"round\"/>",
+        "<line x1=\"665\" y1=\"463\" x2=\"670.7221170883253\" y2=\"353.3260891404335\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"671,348 677.6,362.6 662.9,361.8\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"1\" stroke-linejoin=\"round\"/>",
+        "<line x1=\"730\" y1=\"463\" x2=\"722.3669444886153\" y2=\"352.3206950849226\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"722,347 730.3,360.6 715.6,361.7\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"1\" stroke-linejoin=\"round\"/>",
+        "<line x1=\"812\" y1=\"459\" x2=\"778.5405966634563\" y2=\"348.1059775131694\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"777,343 788.2,354.5 774.0,358.7\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"1\" stroke-linejoin=\"round\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Vacuum chamber",
+          "x": 296,
+          "y": 229,
+          "tx": 509,
+          "ty": 226
+        },
+        {
+          "text": "Coated workpiece",
+          "x": 938,
+          "y": 220,
+          "tx": 773,
+          "ty": 323
+        },
+        {
+          "text": "Ion bombardment",
+          "x": 961,
+          "y": 398,
+          "tx": 721,
+          "ty": 380
+        },
+        {
+          "text": "Vapor source",
+          "x": 939,
+          "y": 601,
+          "tx": 737,
+          "ty": 522
+        }
+      ]
+    }
+  },
+  {
+    "name": "Sputtering",
+    "slug": "sputtering",
+    "family": "Surface Engineering & Finishing",
+    "group": "Surface Coating",
+    "overview": "Sputtering uses energetic particles to eject atoms from a solid target. Some of the ejected atoms reach a substrate and form a thin film. The coating source is a bombarded solid rather than a pool that must be heated to evaporate.",
+    "steps": [
+      "A controlled plasma provides ions that strike a solid target.",
+      "Target atoms are ejected and cross part of the chamber.",
+      "Atoms that reach the substrate build up a coating."
+    ],
+    "materials": [
+      "Metal or compound sputtering targets",
+      "Compatible glass, metal, and semiconductor substrates"
+    ],
+    "uses": [
+      "Apply thin films to optical or electronic surfaces",
+      "Deposit functional coatings on suitable components"
+    ],
+    "diagram": {
+      "shapes": [
+        "<polygon points=\"426,265 496,226.5 1002,226.5 932,265\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"932,265 1002,226.5 1002,536.5 932,575\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<rect x=\"426\" y=\"265\" width=\"506\" height=\"310\" rx=\"0\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"448\" y=\"289\" width=\"462\" height=\"264\" rx=\"20\" fill=\"#e8edf2\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"462\" y=\"305\" width=\"434\" height=\"234\" rx=\"15\" fill=\"#ffffff\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"556\" y=\"319\" width=\"247\" height=\"32\" rx=\"3\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"568\" y=\"487\" width=\"224\" height=\"24\" rx=\"3\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"567\" y=\"483\" width=\"226\" height=\"6\" rx=\"1\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<circle cx=\"490\" cy=\"427\" r=\"15\" fill=\"#5c7896\"/>",
+        "<circle cx=\"569\" cy=\"373\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"622\" cy=\"420\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"675\" cy=\"467\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"728\" cy=\"419\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"781\" cy=\"466\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"601\" cy=\"418\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"654\" cy=\"465\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"707\" cy=\"417\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"760\" cy=\"464\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"580\" cy=\"416\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"633\" cy=\"463\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"686\" cy=\"415\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"739\" cy=\"462\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"792\" cy=\"414\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"612\" cy=\"461\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"665\" cy=\"413\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"718\" cy=\"460\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"771\" cy=\"412\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"591\" cy=\"459\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"644\" cy=\"411\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"697\" cy=\"458\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"750\" cy=\"410\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"570\" cy=\"457\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"623\" cy=\"409\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"676\" cy=\"456\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"729\" cy=\"408\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<line x1=\"614\" y1=\"414\" x2=\"588.1660718189518\" y2=\"355.8736615926414\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"586,351 598.5,361.0 585.0,367.0\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"1\" stroke-linejoin=\"round\"/>",
+        "<line x1=\"673\" y1=\"415\" x2=\"663.8628001443545\" y2=\"359.2630808805628\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"663,354 672.6,366.8 658.0,369.2\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"1\" stroke-linejoin=\"round\"/>",
+        "<line x1=\"762\" y1=\"407\" x2=\"781.0669532738402\" y2=\"357.9706915815536\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"783,353 784.7,368.9 771.0,363.5\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"1\" stroke-linejoin=\"round\"/>",
+        "<line x1=\"621\" y1=\"364\" x2=\"648.5007118842124\" y2=\"457.8817405702424\" stroke=\"#a9b4bf\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"650,463 638.9,451.5 653.1,447.3\" fill=\"#a9b4bf\" stroke=\"#a9b4bf\" stroke-width=\"1\" stroke-linejoin=\"round\"/>",
+        "<line x1=\"755\" y1=\"367\" x2=\"729.377375682028\" y2=\"462.84759467093255\" stroke=\"#a9b4bf\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"728,468 724.5,452.4 738.8,456.2\" fill=\"#a9b4bf\" stroke=\"#a9b4bf\" stroke-width=\"1\" stroke-linejoin=\"round\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Bombarded solid target",
+          "x": 320,
+          "y": 195,
+          "tx": 603,
+          "ty": 337
+        },
+        {
+          "text": "Plasma in vacuum chamber",
+          "x": 974,
+          "y": 295,
+          "tx": 774,
+          "ty": 410
+        },
+        {
+          "text": "Ejected target material",
+          "x": 961,
+          "y": 471,
+          "tx": 735,
+          "ty": 455
+        },
+        {
+          "text": "Film on substrate",
+          "x": 952,
+          "y": 605,
+          "tx": 771,
+          "ty": 489
+        }
+      ]
+    }
+  },
+  {
+    "name": "Vacuum Metallizing",
+    "slug": "vacuum-metallizing",
+    "family": "Surface Engineering & Finishing",
+    "group": "Surface Coating",
+    "overview": "Vacuum metallizing commonly evaporates a metal in a low-pressure chamber so that it can condense on exposed surfaces. A small amount of deposited metal can change reflectivity or appearance without replacing the bulk of the part. This entry describes thermal evaporation rather than sputtering.",
+    "steps": [
+      "Metal at the source passes into vapor in the chamber.",
+      "Vapor reaches line-of-sight workpiece surfaces.",
+      "Metal condenses on those surfaces as a thin film."
+    ],
+    "materials": [
+      "Aluminum and other suitable coating metals",
+      "Compatible glass and polymer parts",
+      "Metal substrates compatible with the coating system"
+    ],
+    "uses": [
+      "Provide reflective layers on compatible surfaces",
+      "Add metallic appearance to lightweight components"
+    ],
+    "diagram": {
+      "shapes": [
+        "<polygon points=\"420,259 490,220.5 1012,220.5 942,259\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"942,259 1012,220.5 1012,550.5 942,589\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<rect x=\"420\" y=\"259\" width=\"522\" height=\"330\" rx=\"0\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"442\" y=\"283\" width=\"478\" height=\"284\" rx=\"20\" fill=\"#e8edf2\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"456\" y=\"299\" width=\"450\" height=\"254\" rx=\"15\" fill=\"#ffffff\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<line x1=\"560\" y1=\"315\" x2=\"832\" y2=\"315\" stroke=\"#34495d\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<rect x=\"597\" y=\"320\" width=\"191\" height=\"34\" rx=\"5\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"599\" y=\"347\" width=\"185\" height=\"9\" rx=\"2\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"623,518 755,518 784,494 606,494\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<rect x=\"622\" y=\"518\" width=\"133\" height=\"22\" rx=\"3\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<circle cx=\"594\" cy=\"376\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"661\" cy=\"437\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"728\" cy=\"398\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"601\" cy=\"459\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"668\" cy=\"420\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"735\" cy=\"381\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"608\" cy=\"442\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"675\" cy=\"403\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"742\" cy=\"464\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"615\" cy=\"425\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"682\" cy=\"386\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"749\" cy=\"447\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"622\" cy=\"408\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"689\" cy=\"469\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"756\" cy=\"430\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"629\" cy=\"391\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"696\" cy=\"452\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"763\" cy=\"413\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"636\" cy=\"474\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"703\" cy=\"435\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"770\" cy=\"396\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"643\" cy=\"457\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"710\" cy=\"418\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<circle cx=\"777\" cy=\"379\" r=\"4\" fill=\"#a9b4bf\"/>",
+        "<path d=\"M645 481 Q624 460 642 438 T631 396\" fill=\"none\" stroke=\"#5c7896\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M693 484 Q674 465 692 442 T696 392\" fill=\"none\" stroke=\"#5c7896\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M743 481 Q762 462 742 436 T758 396\" fill=\"none\" stroke=\"#5c7896\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<line x1=\"694\" y1=\"418\" x2=\"694.0\" y2=\"369.3333333333333\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"694,364 701.4,378.2 686.6,378.2\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"1\" stroke-linejoin=\"round\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Low-pressure chamber",
+          "x": 287,
+          "y": 200,
+          "tx": 516,
+          "ty": 229
+        },
+        {
+          "text": "Film on exposed surface",
+          "x": 956,
+          "y": 264,
+          "tx": 750,
+          "ty": 352
+        },
+        {
+          "text": "Metal vapor",
+          "x": 1006,
+          "y": 410,
+          "tx": 732,
+          "ty": 420
+        },
+        {
+          "text": "Evaporation source",
+          "x": 953,
+          "y": 621,
+          "tx": 731,
+          "ty": 506
+        }
+      ]
+    }
+  },
+  {
+    "name": "Barrel Tumbling",
+    "slug": "barrel-tumbling",
+    "family": "Surface Engineering & Finishing",
+    "group": "Surface Modification",
+    "overview": "Barrel tumbling is a mass-finishing process in which parts and media move together inside a rotating vessel. Repeated rubbing and impacts can smooth edges, remove light burrs, or change appearance. Unlike vibratory finishing, the rotating barrel itself lifts and redistributes the contents.",
+    "steps": [
+      "Loose parts and suitable media occupy the barrel.",
+      "Rotation lifts the mixture, which then cascades and rubs against itself.",
+      "The parts are separated from the media after the intended finish develops."
+    ],
+    "materials": [
+      "Small metal stampings and castings",
+      "Compatible plastic components",
+      "Finishing media selected for the desired effect"
+    ],
+    "uses": [
+      "Round sharp edges on small parts",
+      "Deburr or polish batches of compatible parts"
+    ],
+    "diagram": {
+      "shapes": [
+        "<polygon points=\"430,333 767,288 938,384 914,523 599,568 440,480\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"430,333 595,423 938,384 767,288\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"440,480 599,568 595,423 430,333\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"595,423 938,384 914,523 599,568\" fill=\"#e8edf2\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"630,441 907,411 891,504 620,545\" fill=\"#ffffff\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"646,465 657,472 643,479\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"1\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"685,496 696,503 682,510\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"1\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"724,473 735,480 721,487\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"1\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"763,504 774,511 760,518\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"1\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"802,481 813,488 799,495\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"1\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"841,512 852,519 838,526\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"1\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"651,489 662,496 648,503\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"1\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"690,466 701,473 687,480\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"1\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"729,497 740,504 726,511\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"1\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"768,474 779,481 765,488\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"1\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"807,505 818,512 804,519\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"1\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"846,482 857,489 843,496\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"1\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"656,513 667,520 653,527\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"1\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"695,490 706,497 692,504\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"1\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"734,467 745,474 731,481\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"1\" stroke-linejoin=\"round\"/>",
+        "<rect x=\"705\" y=\"477\" width=\"17\" height=\"13\" rx=\"2\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"819\" y=\"462\" width=\"19\" height=\"13\" rx=\"2\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"757\" y=\"495\" width=\"18\" height=\"13\" rx=\"2\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<path d=\"M530 313 Q572 240 680 236 Q724 237 766 251\" fill=\"none\" stroke=\"#5c7896\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<line x1=\"738\" y1=\"246\" x2=\"759.837349876449\" y2=\"251.66153515315347\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"765,253 749.4,256.6 753.1,242.3\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"1\" stroke-linejoin=\"round\"/>",
+        "<line x1=\"742\" y1=\"451\" x2=\"787.4671856442006\" y2=\"479.1896550994044\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"792,482 776.0,480.8 783.8,468.2\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"1\" stroke-linejoin=\"round\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Rotating barrel shell",
+          "x": 261,
+          "y": 258,
+          "tx": 488,
+          "ty": 348
+        },
+        {
+          "text": "Parts and finishing media",
+          "x": 930,
+          "y": 244,
+          "tx": 821,
+          "ty": 470
+        },
+        {
+          "text": "Cascading motion",
+          "x": 930,
+          "y": 619,
+          "tx": 772,
+          "ty": 469
+        }
+      ]
+    }
+  }
+]

@@ -234,7 +234,13 @@ def read_drafts(folder):
                     raise ValueError(f"{name} is not in the publisher’s {group} table-of-contents group")
                 if family not in FAMILIES:
                     raise ValueError("family must match an existing OMKAR filter")
-                if not SLUG.fullmatch(slug) or canonical(slug) in slugs or normalized in occupied or normalized in names:
+                # The book combines turning and facing. Upgrade the original turning
+                # entry at its existing URL rather than creating a duplicate process.
+                is_turning_upgrade = (slug == "turning" and normalized == "turning-facing"
+                                      and group == "Mechanical Reduction")
+                existing_slug = canonical(slug) in slugs and not (
+                    is_turning_upgrade and canonical(slug) in occupied and normalized not in names)
+                if not SLUG.fullmatch(slug) or existing_slug or normalized in occupied or normalized in names:
                     raise ValueError("duplicate or invalid process name/slug (including existing OMKAR entries)")
                 if canonical(slug) in names or normalized in slugs:
                     raise ValueError("process name conflicts with another row’s slug")

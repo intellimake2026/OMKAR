@@ -1,0 +1,1411 @@
+[
+  {
+    "name": "Shaping/Planing",
+    "slug": "shaping-planing",
+    "family": "Subtractive Manufacturing",
+    "group": "Mechanical Reduction",
+    "overview": "Shaping and planing create flat or straight-sided surfaces with a single-point cutter and repeated straight cutting strokes. On a shaper the tool reciprocates; on a planer the workpiece travels beneath the tool.",
+    "steps": [
+      "The work is supported so that the intended surface lies in the cutting path.",
+      "The tool and work move past each other on the cutting stroke; the return stroke is usually non-cutting.",
+      "A small position change between strokes covers the width of the surface."
+    ],
+    "materials": [
+      "Steel",
+      "Cast iron"
+    ],
+    "uses": [
+      "Machine bed surfaces",
+      "Straight guide surfaces",
+      "Large flat faces"
+    ],
+    "diagram": {
+      "shapes": [
+        "<polygon points=\"320,540 408,498 1068,498 980,540\" fill=\"#dce4eb\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"980,540 1068,498 1068,537 980,579\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"320\" y=\"540\" width=\"660\" height=\"39\" rx=\"0\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"440,475 514,439 939,439 865,475\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"865,475 939,439 939,479 865,515\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"440\" y=\"475\" width=\"425\" height=\"40\" rx=\"0\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"630\" y=\"232\" width=\"80\" height=\"115\" rx=\"3\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"650,348 708,348 697,462 674,477 661,433\" fill=\"#667583\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<line x1=\"508\" y1=\"482\" x2=\"632\" y2=\"482\" stroke=\"#5c7896\" stroke-width=\"4\" stroke-linecap=\"round\"/>",
+        "<line x1=\"527\" y1=\"491\" x2=\"626\" y2=\"491\" stroke=\"#5c7896\" stroke-width=\"3\" stroke-linecap=\"round\"/>",
+        "<line x1=\"548\" y1=\"301\" x2=\"466\" y2=\"301\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"466,301 484,309 484,293\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"2\"/>",
+        "<line x1=\"740\" y1=\"301\" x2=\"828\" y2=\"301\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"828,301 810,293 810,309\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"2\"/>",
+        "<path d=\"M 666 476 q -21 -22 -44 -12\" fill=\"none\" stroke=\"#5c7896\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Reciprocating motion",
+          "x": 345,
+          "y": 246,
+          "tx": 511,
+          "ty": 302
+        },
+        {
+          "text": "Single-point tool",
+          "x": 895,
+          "y": 285,
+          "tx": 686,
+          "ty": 415
+        },
+        {
+          "text": "Workpiece face",
+          "x": 953,
+          "y": 482,
+          "tx": 841,
+          "ty": 470
+        }
+      ]
+    }
+  },
+  {
+    "name": "Shearing",
+    "slug": "shearing",
+    "family": "Subtractive Manufacturing",
+    "group": "Mechanical Reduction",
+    "overview": "Straight shearing separates sheet along a line as an upper blade moves past a fixed lower blade. The opposing edges concentrate deformation until the sheet fractures through its thickness.",
+    "steps": [
+      "The sheet rests across a lower cutting edge and an adjacent support.",
+      "An upper blade passes the lower edge and concentrates shear in the sheet.",
+      "The separated work and offcut leave the straight cut line."
+    ],
+    "materials": [
+      "Low-carbon steel sheet",
+      "Stainless steel sheet",
+      "Aluminum sheet"
+    ],
+    "uses": [
+      "Rectangular blanks",
+      "Sheet trimming",
+      "Straight stock cuts"
+    ],
+    "diagram": {
+      "shapes": [
+        "<polygon points=\"320,540 408,498 1068,498 980,540\" fill=\"#dce4eb\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"980,540 1068,498 1068,537 980,579\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"320\" y=\"540\" width=\"660\" height=\"39\" rx=\"0\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"429,422 511,374 951,374 876,422\" fill=\"#dce4eb\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"399,467 462,430 908,430 846,466\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"399\" y=\"467\" width=\"447\" height=\"20\" rx=\"3\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"455,430 905,430 905,452 455,452\" fill=\"#667583\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"415,282 462,256 938,256 891,282\" fill=\"#dce4eb\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"415,282 891,282 891,394 415,425\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"415,425 891,394 907,402 430,433\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<line x1=\"680\" y1=\"213\" x2=\"680\" y2=\"261\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"680,261 688,243 672,243\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"2\"/>",
+        "<line x1=\"469\" y1=\"427\" x2=\"885\" y2=\"427\" stroke=\"#34495d\" stroke-width=\"4\" stroke-linecap=\"round\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Moving upper blade",
+          "x": 937,
+          "y": 228,
+          "tx": 863,
+          "ty": 355
+        },
+        {
+          "text": "Fixed lower edge",
+          "x": 1005,
+          "y": 510,
+          "tx": 870,
+          "ty": 447
+        },
+        {
+          "text": "Sheet",
+          "x": 284,
+          "y": 478,
+          "tx": 427,
+          "ty": 464
+        },
+        {
+          "text": "Separation line",
+          "x": 349,
+          "y": 608,
+          "tx": 516,
+          "ty": 426
+        }
+      ]
+    }
+  },
+  {
+    "name": "Slitting",
+    "slug": "slitting",
+    "family": "Subtractive Manufacturing",
+    "group": "Mechanical Reduction",
+    "overview": "Rotary slitting divides a moving strip into narrower strips using overlapping circular knives. Their positions across paired arbors determine the slit lines and resulting strip widths.",
+    "steps": [
+      "A broad strip enters the rotating knife stack.",
+      "Paired rotary edges shear the strip along parallel lengthwise lines.",
+      "The narrower strips continue toward separate winding or downstream handling."
+    ],
+    "materials": [
+      "Steel coil",
+      "Aluminum coil",
+      "Copper alloy strip"
+    ],
+    "uses": [
+      "Narrow coil stock",
+      "Roll-formed strip blanks",
+      "Coil edge trimming"
+    ],
+    "diagram": {
+      "shapes": [
+        "<polygon points=\"318,470 420,410 905,410 809,470\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"750,415 1000,415 1080,369 830,369\" fill=\"#dce4eb\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"703,443 952,443 1032,398 779,398\" fill=\"#dce4eb\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"650,473 900,473 981,428 729,428\" fill=\"#dce4eb\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<path d=\"M 430 311 H 892 V 345 H 430 A 19 17 0 0 1 430 311 Z\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"892\" cy=\"328\" rx=\"19\" ry=\"17\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<ellipse cx=\"892\" cy=\"328\" rx=\"7\" ry=\"6.12\" fill=\"#486071\" stroke=\"#34495d\" stroke-width=\"2\"/>",
+        "<path d=\"M 391 465 H 839 V 499 H 391 A 19 17 0 0 1 391 465 Z\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"839\" cy=\"482\" rx=\"19\" ry=\"17\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<ellipse cx=\"839\" cy=\"482\" rx=\"7\" ry=\"6.12\" fill=\"#486071\" stroke=\"#34495d\" stroke-width=\"2\"/>",
+        "<ellipse cx=\"550\" cy=\"339\" rx=\"36\" ry=\"84\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<ellipse cx=\"681\" cy=\"339\" rx=\"36\" ry=\"84\" fill=\"#667583\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<ellipse cx=\"812\" cy=\"339\" rx=\"36\" ry=\"84\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<ellipse cx=\"521\" cy=\"482\" rx=\"32\" ry=\"69\" fill=\"#667583\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<ellipse cx=\"652\" cy=\"482\" rx=\"32\" ry=\"69\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<ellipse cx=\"783\" cy=\"482\" rx=\"32\" ry=\"69\" fill=\"#667583\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<line x1=\"340\" y1=\"520\" x2=\"450\" y2=\"520\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"450,520 432,512 432,528\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"2\"/>",
+        "<line x1=\"981\" y1=\"512\" x2=\"1100\" y2=\"512\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"1100,512 1082,504 1082,520\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"2\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Circular knife stack",
+          "x": 307,
+          "y": 221,
+          "tx": 550,
+          "ty": 272
+        },
+        {
+          "text": "Upper arbor",
+          "x": 986,
+          "y": 272,
+          "tx": 875,
+          "ty": 329
+        },
+        {
+          "text": "Divided strips",
+          "x": 965,
+          "y": 567,
+          "tx": 979,
+          "ty": 444
+        }
+      ]
+    }
+  },
+  {
+    "name": "Steel-Rule-Die Blanking",
+    "slug": "steel-rule-die-blanking",
+    "family": "Subtractive Manufacturing",
+    "group": "Mechanical Reduction",
+    "overview": "Steel-rule die blanking cuts a shaped outline from sheet stock. A narrow, sharpened metal rule follows the perimeter in a die board and acts against a flat backing surface.",
+    "steps": [
+      "A shaped steel rule is supported in a rigid die board.",
+      "Press motion brings the rule through sheet stock against a backing surface.",
+      "The blank is freed from the surrounding web; both follow the outline of the rule."
+    ],
+    "materials": [
+      "Paperboard",
+      "Gasket sheet",
+      "Thin polymer sheet"
+    ],
+    "uses": [
+      "Packaging blanks",
+      "Nonmetallic gasket profiles",
+      "Flat craft and display parts"
+    ],
+    "diagram": {
+      "shapes": [
+        "<polygon points=\"370,544 458,502 1092,502 1004,544\" fill=\"#dce4eb\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"1004,544 1092,502 1092,541 1004,583\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"370\" y=\"544\" width=\"634\" height=\"39\" rx=\"0\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"406,499 481,463 1031,463 956,499\" fill=\"#dce4eb\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"956,499 1031,463 1031,484 956,520\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"406\" y=\"499\" width=\"550\" height=\"21\" rx=\"0\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"426,281 483,249 935,249 875,281\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"426,281 875,281 875,335 426,335\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"875,281 935,249 935,303 875,335\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<path d=\"M 504 327 H 751 Q 821 327 821 370 V 395 Q 821 431 745 431 H 538 Q 499 431 475 408 L 463 388 Q 438 350 504 327 Z\" fill=\"#dce4eb\" stroke=\"#34495d\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M 516 489 H 742 Q 816 489 815 508 H 493 Q 473 502 516 489 Z\" fill=\"none\" stroke=\"#5c7896\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<line x1=\"685\" y1=\"449\" x2=\"685\" y2=\"480\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"685,480 693,462 677,462\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"2\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Die board",
+          "x": 334,
+          "y": 240,
+          "tx": 486,
+          "ty": 271
+        },
+        {
+          "text": "Shaped steel rule",
+          "x": 952,
+          "y": 371,
+          "tx": 801,
+          "ty": 397
+        },
+        {
+          "text": "Sheet stock",
+          "x": 267,
+          "y": 499,
+          "tx": 424,
+          "ty": 504
+        },
+        {
+          "text": "Backing surface",
+          "x": 1019,
+          "y": 619,
+          "tx": 955,
+          "ty": 547
+        }
+      ]
+    }
+  },
+  {
+    "name": "Superfinishing",
+    "slug": "superfinishing",
+    "family": "Subtractive Manufacturing",
+    "group": "Mechanical Reduction",
+    "overview": "Superfinishing lightly abrades the peaks of an already-machined surface. A fine abrasive stone oscillates against a slowly rotating outside diameter to change the surface texture with little bulk removal.",
+    "steps": [
+      "A previously finished cylindrical surface is presented to a fine abrasive stone.",
+      "The part rotates while the stone oscillates along its surface.",
+      "The overlapping contact tracks reduce local peaks and produce a more uniform finish."
+    ],
+    "materials": [
+      "Hardened steel",
+      "Bearing steel"
+    ],
+    "uses": [
+      "Bearing raceways",
+      "Precision shafts",
+      "Sliding seal surfaces"
+    ],
+    "diagram": {
+      "shapes": [
+        "<polygon points=\"387,550 475,508 1083,508 995,550\" fill=\"#dce4eb\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"995,550 1083,508 1083,547 995,589\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"387\" y=\"550\" width=\"608\" height=\"39\" rx=\"0\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<path d=\"M 413 418 H 957 V 528 H 413 A 19 55 0 0 1 413 418 Z\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"957\" cy=\"473\" rx=\"19\" ry=\"55\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<ellipse cx=\"957\" cy=\"473\" rx=\"7\" ry=\"19.8\" fill=\"#486071\" stroke=\"#34495d\" stroke-width=\"2\"/>",
+        "<path d=\"M 506 435 Q 562 474 506 507 M 547 432 Q 601 474 547 512 M 592 430 Q 646 475 592 515 M 637 432 Q 691 474 637 511\" fill=\"none\" stroke=\"#5c7896\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<rect x=\"621\" y=\"237\" width=\"73\" height=\"115\" rx=\"3\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"552,367 611,339 763,339 705,367\" fill=\"#dce4eb\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"552,367 705,367 705,425 552,425\" fill=\"#667583\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"705,367 763,339 763,396 705,425\" fill=\"#486071\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<line x1=\"574\" y1=\"307\" x2=\"522\" y2=\"307\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"522,307 540,315 540,299\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"2\"/>",
+        "<line x1=\"726\" y1=\"307\" x2=\"779\" y2=\"307\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"779,307 761,299 761,315\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"2\"/>",
+        "<path d=\"M 956 392 C 1017 398 1020 477 994 511\" fill=\"none\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Oscillating fine stone",
+          "x": 345,
+          "y": 257,
+          "tx": 593,
+          "ty": 407
+        },
+        {
+          "text": "Rotating part",
+          "x": 990,
+          "y": 290,
+          "tx": 965,
+          "ty": 445
+        },
+        {
+          "text": "Worked surface band",
+          "x": 310,
+          "y": 521,
+          "tx": 555,
+          "ty": 482
+        }
+      ]
+    }
+  },
+  {
+    "name": "Surface Grinding",
+    "slug": "surface-grinding",
+    "family": "Subtractive Manufacturing",
+    "group": "Mechanical Reduction",
+    "overview": "A surface grinder uses the periphery or face of a rotating abrasive wheel to make a workpiece surface flat and smooth. In a common horizontal-spindle arrangement the work travels on a reciprocating table under the wheel.",
+    "steps": [
+      "The workpiece is held against a flat chuck or fixture.",
+      "The abrasive wheel turns while the table carries the work beneath it.",
+      "Successive shallow passes cover the specified area."
+    ],
+    "materials": [
+      "Steel",
+      "Cast iron",
+      "Selected nonferrous alloys"
+    ],
+    "uses": [
+      "Flat datum faces",
+      "Tooling plates",
+      "Precision fixture surfaces"
+    ],
+    "diagram": {
+      "shapes": [
+        "<polygon points=\"337,546 425,504 1061,504 973,546\" fill=\"#dce4eb\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"973,546 1061,504 1061,543 973,585\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"337\" y=\"546\" width=\"636\" height=\"39\" rx=\"0\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"432,498 505,463 953,463 880,498\" fill=\"#dce4eb\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"880,498 953,463 953,494 880,529\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"432\" y=\"498\" width=\"448\" height=\"31\" rx=\"0\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"505,466 566,437 888,437 827,466\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"827,466 888,437 888,464 827,493\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"505\" y=\"466\" width=\"322\" height=\"27\" rx=\"0\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"717\" y=\"211\" width=\"70\" height=\"137\" rx=\"3\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<ellipse cx=\"738\" cy=\"319\" rx=\"130\" ry=\"105\" fill=\"#486071\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<ellipse cx=\"705\" cy=\"331\" rx=\"130\" ry=\"105\" fill=\"#dce4eb\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<ellipse cx=\"705\" cy=\"331\" rx=\"31\" ry=\"25\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<path d=\"M 689 445 Q 716 440 746 451 M 697 451 Q 720 448 755 458\" fill=\"none\" stroke=\"#5c7896\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<line x1=\"516\" y1=\"548\" x2=\"421\" y2=\"548\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"421,548 439,556 439,540\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"2\"/>",
+        "<line x1=\"749\" y1=\"552\" x2=\"883\" y2=\"552\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"883,552 865,544 865,560\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"2\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Abrasive wheel",
+          "x": 340,
+          "y": 259,
+          "tx": 586,
+          "ty": 300
+        },
+        {
+          "text": "Grinding contact",
+          "x": 918,
+          "y": 352,
+          "tx": 721,
+          "ty": 429
+        },
+        {
+          "text": "Workpiece and chuck",
+          "x": 994,
+          "y": 485,
+          "tx": 824,
+          "ty": 484
+        },
+        {
+          "text": "Table traverse",
+          "x": 449,
+          "y": 655,
+          "tx": 533,
+          "ty": 550
+        }
+      ]
+    }
+  },
+  {
+    "name": "Tapping",
+    "slug": "tapping",
+    "family": "Subtractive Manufacturing",
+    "group": "Mechanical Reduction",
+    "overview": "A tap creates an internal screw thread in an existing hole. A cutting tap has threaded cutting edges and flutes for chip space; this profile shows the cutting version, not a displacement-forming tap.",
+    "steps": [
+      "A pilot hole already defines the axis of the thread.",
+      "The tap rotates and advances so the cutting teeth follow a helical path.",
+      "The threaded hole remains after the tap is removed."
+    ],
+    "materials": [
+      "Steel",
+      "Aluminum",
+      "Brass"
+    ],
+    "uses": [
+      "Threaded housings",
+      "Mounting holes",
+      "Fastener interfaces"
+    ],
+    "diagram": {
+      "shapes": [
+        "<polygon points=\"392,550 480,508 1084,508 996,550\" fill=\"#dce4eb\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"996,550 1084,508 1084,547 996,589\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"392\" y=\"550\" width=\"604\" height=\"39\" rx=\"0\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"491,455 565,419 937,419 863,455\" fill=\"#dce4eb\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"863,455 937,419 937,494 863,530\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"491\" y=\"455\" width=\"372\" height=\"75\" rx=\"0\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<ellipse cx=\"700\" cy=\"444\" rx=\"58\" ry=\"24\" fill=\"#486071\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<ellipse cx=\"700\" cy=\"443\" rx=\"45\" ry=\"16\" fill=\"#667583\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"676\" y=\"205\" width=\"48\" height=\"132\" rx=\"3\" fill=\"#667583\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<path d=\"M 669 314 H 731 V 427 L 721 458 H 681 L 669 427 Z\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M 690 318 L 682 356 L 704 381 L 684 409 L 699 443\" fill=\"none\" stroke=\"#5c7896\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M 725 316 L 714 345 L 728 368 L 712 401 L 728 427\" fill=\"none\" stroke=\"#5c7896\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M 668 319 l 10 7.48 l -10 9.520000000000001\" fill=\"none\" stroke=\"#34495d\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M 668 336 l 10 7.48 l -10 9.520000000000001\" fill=\"none\" stroke=\"#34495d\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M 668 353 l 10 7.48 l -10 9.520000000000001\" fill=\"none\" stroke=\"#34495d\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M 668 370 l 10 7.48 l -10 9.520000000000001\" fill=\"none\" stroke=\"#34495d\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M 668 387 l 10 7.48 l -10 9.520000000000001\" fill=\"none\" stroke=\"#34495d\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M 668 404 l 10 7.48 l -10 9.520000000000001\" fill=\"none\" stroke=\"#34495d\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M 668 421 l 10 7.48 l -10 9.520000000000001\" fill=\"none\" stroke=\"#34495d\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<line x1=\"789\" y1=\"252\" x2=\"789\" y2=\"361\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"789,361 797,343 781,343\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"2\"/>",
+        "<path d=\"M 629 264 C 610 236 638 214 664 217\" fill=\"none\" stroke=\"#5c7896\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Fluted cutting tap",
+          "x": 350,
+          "y": 263,
+          "tx": 690,
+          "ty": 358
+        },
+        {
+          "text": "Prepared hole",
+          "x": 935,
+          "y": 396,
+          "tx": 749,
+          "ty": 430
+        },
+        {
+          "text": "Workpiece",
+          "x": 928,
+          "y": 518,
+          "tx": 835,
+          "ty": 491
+        }
+      ]
+    }
+  },
+  {
+    "name": "Thread Cutting",
+    "slug": "thread-cutting",
+    "family": "Subtractive Manufacturing",
+    "group": "Mechanical Reduction",
+    "overview": "Single-point thread cutting produces a helical screw thread by synchronizing a tool’s axial travel with workpiece rotation. The drawing shows external threads on a cylindrical part.",
+    "steps": [
+      "A blank turns about its axis.",
+      "A shaped tool advances along the axis in step with that rotation.",
+      "The repeated path develops the thread profile; the travel per revolution establishes pitch for a single-start thread."
+    ],
+    "materials": [
+      "Steel",
+      "Stainless steel",
+      "Aluminum",
+      "Brass"
+    ],
+    "uses": [
+      "External fastener threads",
+      "Threaded shafts",
+      "Screw connections"
+    ],
+    "diagram": {
+      "shapes": [
+        "<polygon points=\"342,558 430,516 1072,516 984,558\" fill=\"#dce4eb\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"984,558 1072,516 1072,555 984,597\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"342\" y=\"558\" width=\"642\" height=\"39\" rx=\"0\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<path d=\"M 380 340 H 497 V 508 H 380 A 19 84 0 0 1 380 340 Z\" fill=\"#667583\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"497\" cy=\"424\" rx=\"19\" ry=\"84\" fill=\"#667583\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<ellipse cx=\"497\" cy=\"424\" rx=\"7\" ry=\"30.24\" fill=\"#486071\" stroke=\"#34495d\" stroke-width=\"2\"/>",
+        "<path d=\"M 497 372 H 937 V 476 H 497 A 19 52 0 0 1 497 372 Z\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"937\" cy=\"424\" rx=\"19\" ry=\"52\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<ellipse cx=\"937\" cy=\"424\" rx=\"7\" ry=\"18.72\" fill=\"#486071\" stroke=\"#34495d\" stroke-width=\"2\"/>",
+        "<path d=\"M 576 378 Q 602 416 585 470\" fill=\"none\" stroke=\"#34495d\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M 600 378 Q 626 416 609 470\" fill=\"none\" stroke=\"#34495d\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M 624 378 Q 650 416 633 470\" fill=\"none\" stroke=\"#34495d\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M 648 378 Q 674 416 657 470\" fill=\"none\" stroke=\"#34495d\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M 672 378 Q 698 416 681 470\" fill=\"none\" stroke=\"#34495d\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M 696 378 Q 722 416 705 470\" fill=\"none\" stroke=\"#34495d\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M 720 378 Q 746 416 729 470\" fill=\"none\" stroke=\"#34495d\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M 744 378 Q 770 416 753 470\" fill=\"none\" stroke=\"#34495d\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M 768 378 Q 794 416 777 470\" fill=\"none\" stroke=\"#34495d\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M 792 378 Q 818 416 801 470\" fill=\"none\" stroke=\"#34495d\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M 816 378 Q 842 416 825 470\" fill=\"none\" stroke=\"#34495d\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M 840 378 Q 866 416 849 470\" fill=\"none\" stroke=\"#34495d\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"772,510 847,547 872,514 796,473 775,457 758,481\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"758,481 756,466 775,457 785,475\" fill=\"#667583\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<line x1=\"721\" y1=\"531\" x2=\"623\" y2=\"531\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"623,531 641,539 641,523\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"2\"/>",
+        "<path d=\"M 929 337 Q 1006 367 986 450\" fill=\"none\" stroke=\"#5c7896\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Rotating cylindrical stock",
+          "x": 327,
+          "y": 276,
+          "tx": 490,
+          "ty": 410
+        },
+        {
+          "text": "Helical thread",
+          "x": 955,
+          "y": 301,
+          "tx": 798,
+          "ty": 397
+        },
+        {
+          "text": "Single-point cutter",
+          "x": 1090,
+          "y": 621,
+          "tx": 815,
+          "ty": 497
+        },
+        {
+          "text": "Axial tool travel",
+          "x": 499,
+          "y": 634,
+          "tx": 659,
+          "ty": 533
+        }
+      ]
+    }
+  },
+  {
+    "name": "Thread Milling",
+    "slug": "thread-milling",
+    "family": "Subtractive Manufacturing",
+    "group": "Mechanical Reduction",
+    "overview": "Thread milling produces a helical groove with a rotating milling cutter. In a CNC version the tool center moves around the feature and changes height at the same time. The drawing shows an internal thread.",
+    "steps": [
+      "The opening provides room for a cutter smaller than the finished thread diameter.",
+      "The cutter spins while its center moves in a helical path along the inside wall.",
+      "The cut follows the tool path, producing the internal thread profile."
+    ],
+    "materials": [
+      "Steel",
+      "Aluminum",
+      "Cast iron"
+    ],
+    "uses": [
+      "Threaded bores",
+      "Large screw ports",
+      "Threaded machine housings"
+    ],
+    "diagram": {
+      "shapes": [
+        "<polygon points=\"348,564 436,522 1069,522 981,564\" fill=\"#dce4eb\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"981,564 1069,522 1069,561 981,603\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"348\" y=\"564\" width=\"633\" height=\"39\" rx=\"0\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"443,453 518,417 999,417 924,453\" fill=\"#dce4eb\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"924,453 999,417 999,514 924,550\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"443\" y=\"453\" width=\"481\" height=\"97\" rx=\"0\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<ellipse cx=\"693\" cy=\"441\" rx=\"129\" ry=\"46\" fill=\"#486071\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<path d=\"M 585 445 Q 695 522 801 445 V 488 Q 694 553 585 488 Z\" fill=\"#667583\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M 591 454 Q 693 515 794 454 M 591 471 Q 693 532 794 471\" fill=\"none\" stroke=\"#cdd7e1\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<rect x=\"643\" y=\"209\" width=\"48\" height=\"132\" rx=\"3\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<path d=\"M 633 333 H 703 L 709 350 L 703 368 L 709 387 L 703 406 L 709 424 L 701 448 H 636 L 630 429 L 636 410 L 630 389 L 636 370 L 630 351 Z\" fill=\"#dce4eb\" stroke=\"#34495d\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M 565 423 C 522 358 620 356 690 365 C 801 375 840 428 778 449\" fill=\"none\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"773,448 792,433 793,447\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"3\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Rotating thread mill",
+          "x": 323,
+          "y": 229,
+          "tx": 668,
+          "ty": 329
+        },
+        {
+          "text": "Helical tool-center path",
+          "x": 914,
+          "y": 319,
+          "tx": 789,
+          "ty": 400
+        },
+        {
+          "text": "Internal thread",
+          "x": 1030,
+          "y": 502,
+          "tx": 773,
+          "ty": 473
+        }
+      ]
+    }
+  },
+  {
+    "name": "Vertical Boring",
+    "slug": "vertical-boring",
+    "family": "Subtractive Manufacturing",
+    "group": "Mechanical Reduction",
+    "overview": "Vertical boring enlarges or finishes a bore while the workpiece rotates on a horizontal table. The vertical spindle axis helps support large, heavy round parts.",
+    "steps": [
+      "The workpiece is centered on a rotating table beneath the tool.",
+      "A boring tool reaches the internal wall while the part turns.",
+      "Tool position and feed establish the finished diameter and length of the bore."
+    ],
+    "materials": [
+      "Cast iron",
+      "Steel",
+      "Bronze"
+    ],
+    "uses": [
+      "Large rings",
+      "Pump housings",
+      "Large-diameter internal surfaces"
+    ],
+    "diagram": {
+      "shapes": [
+        "<path d=\"M 390 510 V 555 A 270 72 0 0 0 930 555 V 510 Z\" fill=\"#667583\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"660\" cy=\"510\" rx=\"270\" ry=\"75\" fill=\"#dce4eb\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<path d=\"M 472 421 V 499 A 190 56 0 0 0 852 499 V 421 Z\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"662\" cy=\"421\" rx=\"190\" ry=\"58\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<ellipse cx=\"662\" cy=\"421\" rx=\"111\" ry=\"34\" fill=\"#486071\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<path d=\"M 553 424 Q 660 469 771 424 V 460 Q 664 510 553 460 Z\" fill=\"#667583\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<rect x=\"685\" y=\"218\" width=\"55\" height=\"115\" rx=\"3\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<path d=\"M 697 333 H 732 V 446 L 765 462 L 750 481 L 697 473 Z\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M 389 494 Q 335 528 395 572\" fill=\"none\" stroke=\"#5c7896\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<line x1=\"779\" y1=\"294\" x2=\"779\" y2=\"389\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"779,389 787,371 771,371\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"2\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Vertical boring tool",
+          "x": 362,
+          "y": 236,
+          "tx": 718,
+          "ty": 358
+        },
+        {
+          "text": "Bore wall",
+          "x": 972,
+          "y": 384,
+          "tx": 749,
+          "ty": 470
+        },
+        {
+          "text": "Large rotating workpiece",
+          "x": 941,
+          "y": 529,
+          "tx": 820,
+          "ty": 480
+        },
+        {
+          "text": "Horizontal table",
+          "x": 321,
+          "y": 620,
+          "tx": 438,
+          "ty": 559
+        }
+      ]
+    }
+  },
+  {
+    "name": "Vibratory Finishing",
+    "slug": "vibratory-finishing",
+    "family": "Subtractive Manufacturing",
+    "group": "Mechanical Reduction",
+    "overview": "Vibratory finishing uses moving loose media to soften burrs or change surface texture. Small parts circulate with the media in a vibrating tub or bowl rather than being held against one fixed tool.",
+    "steps": [
+      "The bowl contains workpieces and loose finishing media.",
+      "Vibration circulates the mixture and makes repeated small contacts on exposed surfaces.",
+      "The parts are separated from the media after reaching the intended finish."
+    ],
+    "materials": [
+      "Steel",
+      "Aluminum",
+      "Brass",
+      "Zinc castings"
+    ],
+    "uses": [
+      "Edge deburring",
+      "Cosmetic surface blending",
+      "Small hardware finishing"
+    ],
+    "diagram": {
+      "shapes": [
+        "<ellipse cx=\"697\" cy=\"565\" rx=\"300\" ry=\"58\" fill=\"#dce4eb\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<path d=\"M 414 403 C 402 454 427 535 496 561 Q 693 628 900 556 C 956 522 979 462 979 403 Z\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"698\" cy=\"405\" rx=\"282\" ry=\"107\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<ellipse cx=\"697\" cy=\"405\" rx=\"231\" ry=\"74\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<ellipse cx=\"696\" cy=\"402\" rx=\"76\" ry=\"31\" fill=\"#667583\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"493,389 508,381 525,397 513,410 496,402\" fill=\"#dce4eb\" stroke=\"#34495d\" stroke-width=\"2\"/>",
+        "<polygon points=\"531,428 546,420 563,436 551,449 534,441\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"2\"/>",
+        "<polygon points=\"548,447 563,439 580,455 568,468 551,460\" fill=\"#dce4eb\" stroke=\"#34495d\" stroke-width=\"2\"/>",
+        "<polygon points=\"570,364 585,356 602,372 590,385 573,377\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"2\"/>",
+        "<polygon points=\"599,414 614,406 631,422 619,435 602,427\" fill=\"#dce4eb\" stroke=\"#34495d\" stroke-width=\"2\"/>",
+        "<polygon points=\"619,453 634,445 651,461 639,474 622,466\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"2\"/>",
+        "<polygon points=\"728,448 743,440 760,456 748,469 731,461\" fill=\"#dce4eb\" stroke=\"#34495d\" stroke-width=\"2\"/>",
+        "<polygon points=\"769,432 784,424 801,440 789,453 772,445\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"2\"/>",
+        "<polygon points=\"809,456 824,448 841,464 829,477 812,469\" fill=\"#dce4eb\" stroke=\"#34495d\" stroke-width=\"2\"/>",
+        "<polygon points=\"834,377 849,369 866,385 854,398 837,390\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"2\"/>",
+        "<polygon points=\"882,410 897,402 914,418 902,431 885,423\" fill=\"#dce4eb\" stroke=\"#34495d\" stroke-width=\"2\"/>",
+        "<polygon points=\"898,390 913,382 930,398 918,411 901,403\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"2\"/>",
+        "<ellipse cx=\"623\" cy=\"369\" rx=\"27\" ry=\"12\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<ellipse cx=\"623\" cy=\"369\" rx=\"10\" ry=\"5\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"774\" y=\"378\" width=\"45\" height=\"21\" rx=\"3\" fill=\"#486071\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<path d=\"M 464 357 C 516 318 654 290 765 321\" fill=\"none\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"782,326 757,313 759,328\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"3\"/>",
+        "<line x1=\"390\" y1=\"527\" x2=\"365\" y2=\"496\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"365,496 370,515 383,505\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"2\"/>",
+        "<line x1=\"968\" y1=\"524\" x2=\"994\" y2=\"493\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"994,493 976,502 989,512\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"2\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Loose finishing media",
+          "x": 300,
+          "y": 281,
+          "tx": 567,
+          "ty": 380
+        },
+        {
+          "text": "Small workpieces",
+          "x": 980,
+          "y": 282,
+          "tx": 795,
+          "ty": 385
+        },
+        {
+          "text": "Vibrating bowl",
+          "x": 992,
+          "y": 554,
+          "tx": 902,
+          "ty": 523
+        }
+      ]
+    }
+  },
+  {
+    "name": "Cavity Type Electrical Discharge Machining (EDM)",
+    "slug": "cavity-type-edm",
+    "family": "Subtractive Manufacturing",
+    "group": "Thermal Reducing",
+    "overview": "Cavity-type EDM, also called sinker EDM, removes material from an electrically conductive workpiece by repeated small electrical discharges across a fluid-filled gap. A shaped electrode forms a corresponding recess without ordinary cutting-tool contact.",
+    "steps": [
+      "A shaped electrode is positioned opposite a conductive workpiece.",
+      "Discharges cross the gap and remove tiny regions of workpiece material.",
+      "Dielectric circulation carries debris away, and the electrode advances as the cavity develops."
+    ],
+    "materials": [
+      "Tool steel",
+      "Electrically conductive carbide",
+      "Conductive alloys"
+    ],
+    "uses": [
+      "Injection mold cavities",
+      "Die details",
+      "Recesses with difficult cutter access"
+    ],
+    "diagram": {
+      "shapes": [
+        "<polygon points=\"330,434 410,408.4 1079,408.4 1001,434\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"1001,434 1079,408.4 1079,522 1001,550\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"330,434 1001,434 1001,550 330,550\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"358,452 438,418 1043,418 983,452\" fill=\"#b8cbdc\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"466,449 513,424 884,424 837,449\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<path d=\"M 467 447 H 605 V 488 H 730 V 448 H 837 V 513 H 467 Z\" fill=\"#667583\" stroke=\"#34495d\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<rect x=\"670\" y=\"215\" width=\"67\" height=\"75\" rx=\"3\" fill=\"#667583\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<path d=\"M 585 292 H 788 V 363 H 720 V 462 H 617 V 363 H 585 Z\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M 624 473 l 9 4.8 l -9 3.75 l 9 6.45\" fill=\"none\" stroke=\"#5c7896\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M 658 469 l 12 5.44 l -12 4.25 l 12 7.31\" fill=\"none\" stroke=\"#5c7896\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M 695 470 l 10 5.44 l -10 4.25 l 10 7.31\" fill=\"none\" stroke=\"#5c7896\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<line x1=\"819\" y1=\"300\" x2=\"819\" y2=\"387\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"819,387 827,369 811,369\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"2\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Shaped electrode",
+          "x": 344,
+          "y": 268,
+          "tx": 619,
+          "ty": 330
+        },
+        {
+          "text": "Discharge gap",
+          "x": 933,
+          "y": 334,
+          "tx": 683,
+          "ty": 470
+        },
+        {
+          "text": "Workpiece recess",
+          "x": 1090,
+          "y": 556,
+          "tx": 742,
+          "ty": 484
+        },
+        {
+          "text": "Dielectric",
+          "x": 329,
+          "y": 539,
+          "tx": 424,
+          "ty": 453
+        }
+      ]
+    }
+  },
+  {
+    "name": "EDM Grinding",
+    "slug": "edm-grinding",
+    "family": "Subtractive Manufacturing",
+    "group": "Thermal Reducing",
+    "overview": "Electrical discharge grinding uses a rotating conducting wheel as the EDM tool. Material is eroded by sparks across a small gap, not by an ordinary abrasive wheel scraping the surface.",
+    "steps": [
+      "A conductive wheel and conductive workpiece face one another across a dielectric gap.",
+      "The wheel turns while discharges remove material from the nearby surface.",
+      "Relative movement extends the machined area or transfers the wheel’s contour."
+    ],
+    "materials": [
+      "Conductive carbide",
+      "Tool steel",
+      "Conductive hard alloys"
+    ],
+    "uses": [
+      "Precision edges",
+      "Hard conductive surfaces",
+      "Tool and die details"
+    ],
+    "diagram": {
+      "shapes": [
+        "<polygon points=\"328,434 408,408.4 1087,408.4 1009,434\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"1009,434 1087,408.4 1087,522 1009,550\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"328,434 1009,434 1009,550 328,550\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"356,452 436,418 1051,418 991,452\" fill=\"#b8cbdc\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"550\" y=\"291\" width=\"474\" height=\"40\" rx=\"3\" fill=\"#667583\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<ellipse cx=\"688\" cy=\"321\" rx=\"123\" ry=\"108\" fill=\"#486071\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<ellipse cx=\"658\" cy=\"333\" rx=\"123\" ry=\"108\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<ellipse cx=\"658\" cy=\"333\" rx=\"30\" ry=\"26\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"520,459 593,432 894,432 822,460\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"520\" y=\"460\" width=\"302\" height=\"55\" rx=\"3\" fill=\"#667583\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<path d=\"M 627 440 l 8 4.48 l -8 3.5 l 8 6.02\" fill=\"none\" stroke=\"#5c7896\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M 658 441 l 11 4.8 l -11 3.75 l 11 6.45\" fill=\"none\" stroke=\"#5c7896\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M 690 441 l 8 4.48 l -8 3.5 l 8 6.02\" fill=\"none\" stroke=\"#5c7896\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M 564 236 C 595 197 688 193 723 220\" fill=\"none\" stroke=\"#5c7896\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<line x1=\"548\" y1=\"557\" x2=\"675\" y2=\"557\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"675,557 657,549 657,565\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"2\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Conductive wheel",
+          "x": 337,
+          "y": 228,
+          "tx": 585,
+          "ty": 269
+        },
+        {
+          "text": "Noncontact spark gap",
+          "x": 1005,
+          "y": 352,
+          "tx": 676,
+          "ty": 451
+        },
+        {
+          "text": "Workpiece",
+          "x": 1103,
+          "y": 510,
+          "tx": 797,
+          "ty": 477
+        },
+        {
+          "text": "Dielectric",
+          "x": 313,
+          "y": 541,
+          "tx": 421,
+          "ty": 450
+        }
+      ]
+    }
+  },
+  {
+    "name": "Electrical Discharge Machining Wire Cutting (Wire EDM)",
+    "slug": "wire-edm",
+    "family": "Subtractive Manufacturing",
+    "group": "Thermal Reducing",
+    "overview": "Wire EDM cuts electrically conductive material with a continuously supplied wire electrode. Tiny discharges remove material across a narrow gap as the wire and workpiece follow a programmed contour.",
+    "steps": [
+      "Guides hold a moving wire through the cutting region.",
+      "Electrical discharges erode the workpiece without the wire acting as a mechanical saw.",
+      "Relative motion traces the programmed cut; an enclosed path normally needs access for wire threading."
+    ],
+    "materials": [
+      "Tool steel",
+      "Conductive alloys",
+      "Electrically conductive carbide"
+    ],
+    "uses": [
+      "Die openings",
+      "Extrusion profiles",
+      "Precision cut contours"
+    ],
+    "diagram": {
+      "shapes": [
+        "<polygon points=\"312,457 392,431.4 1086,431.4 1008,457\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"1008,457 1086,431.4 1086,545 1008,573\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"312,457 1008,457 1008,573 312,573\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"340,475 420,441 1050,441 990,475\" fill=\"#b8cbdc\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"460,455 523,407 911,407 846,455\" fill=\"#dce4eb\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"460\" y=\"455\" width=\"388\" height=\"43\" rx=\"3\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<path d=\"M 522 445 H 644 L 732 417 H 835\" fill=\"none\" stroke=\"#34495d\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<rect x=\"674\" y=\"214\" width=\"123\" height=\"57\" rx=\"3\" fill=\"#667583\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"689\" y=\"536\" width=\"112\" height=\"42\" rx=\"3\" fill=\"#667583\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<ellipse cx=\"734\" cy=\"269\" rx=\"39\" ry=\"13\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<ellipse cx=\"744\" cy=\"536\" rx=\"37\" ry=\"12\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<line x1=\"734\" y1=\"268\" x2=\"742\" y2=\"547\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<path d=\"M 734 414 l 12 6.72 l -12 5.25 l 12 9.03\" fill=\"none\" stroke=\"#5c7896\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M 742 430 l 11 5.76 l -11 4.5 l 11 7.74\" fill=\"none\" stroke=\"#5c7896\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<line x1=\"815\" y1=\"265\" x2=\"816\" y2=\"360\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"816,360 824,342 808,342\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"2\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Upper wire guide",
+          "x": 352,
+          "y": 245,
+          "tx": 704,
+          "ty": 251
+        },
+        {
+          "text": "Traveling wire electrode",
+          "x": 923,
+          "y": 272,
+          "tx": 737,
+          "ty": 361
+        },
+        {
+          "text": "Cut path",
+          "x": 358,
+          "y": 458,
+          "tx": 598,
+          "ty": 445
+        },
+        {
+          "text": "Lower guide",
+          "x": 1044,
+          "y": 614,
+          "tx": 783,
+          "ty": 551
+        }
+      ]
+    }
+  },
+  {
+    "name": "Gas/Flame Cutting",
+    "slug": "gas-flame-cutting",
+    "family": "Subtractive Manufacturing",
+    "group": "Thermal Reducing",
+    "overview": "Oxy-fuel cutting separates suitable steels by an oxidation reaction at a torch. The preheating flame brings the cut zone to ignition; a separate oxygen jet drives the reaction and clears reaction products from the kerf.",
+    "steps": [
+      "A torch preheats a narrow zone of the steel plate.",
+      "A focused oxygen stream sustains oxidation and clears the cut channel.",
+      "Movement of the torch extends the separation along the intended profile."
+    ],
+    "materials": [
+      "Low-carbon steel plate",
+      "Selected low-alloy steels"
+    ],
+    "uses": [
+      "Structural steel profiles",
+      "Plate blanks",
+      "Heavy fabrication"
+    ],
+    "diagram": {
+      "shapes": [
+        "<polygon points=\"337,564 425,522 1072,522 984,564\" fill=\"#dce4eb\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"984,564 1072,522 1072,561 984,603\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"337\" y=\"564\" width=\"647\" height=\"39\" rx=\"0\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"416,442 504,400 695,400 611,442\" fill=\"#dce4eb\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"416\" y=\"442\" width=\"196\" height=\"48\" rx=\"3\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"634,442 719,400 915,400 830,442\" fill=\"#dce4eb\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"633\" y=\"442\" width=\"196\" height=\"48\" rx=\"3\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"654\" y=\"210\" width=\"118\" height=\"104\" rx=\"3\" fill=\"#667583\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"662,313 761,313 748,365 675,365\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<path d=\"M 687 367 Q 674 410 667 425 M 726 367 Q 716 397 695 418 M 743 367 Q 737 390 725 408\" fill=\"none\" stroke=\"#a9b4bf\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M 707 365 L 682 429 L 624 492 L 598 536\" fill=\"none\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M 611 509 l -29 17 M 623 513 l -25 28 M 627 518 l -9 24\" fill=\"none\" stroke=\"#667583\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<line x1=\"797\" y1=\"337\" x2=\"882\" y2=\"337\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"882,337 864,329 864,345\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"2\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Oxy-fuel torch",
+          "x": 343,
+          "y": 238,
+          "tx": 698,
+          "ty": 262
+        },
+        {
+          "text": "Preheating zone",
+          "x": 925,
+          "y": 283,
+          "tx": 722,
+          "ty": 389
+        },
+        {
+          "text": "Cutting jet",
+          "x": 924,
+          "y": 384,
+          "tx": 656,
+          "ty": 456
+        },
+        {
+          "text": "Steel plate",
+          "x": 306,
+          "y": 475,
+          "tx": 440,
+          "ty": 458
+        }
+      ]
+    }
+  },
+  {
+    "name": "Plasma Arc Cutting",
+    "slug": "plasma-arc-cutting",
+    "family": "Subtractive Manufacturing",
+    "group": "Thermal Reducing",
+    "overview": "Plasma arc cutting uses a constricted electric arc and fast-moving ionized gas to melt and clear a narrow opening in conductive material. Unlike oxy-fuel cutting, it does not depend on the metal sustaining an oxidation reaction.",
+    "steps": [
+      "A torch directs the arc and ionized gas at the conductive workpiece.",
+      "The hot jet melts material locally and sweeps it from the opening.",
+      "Motion along the plate extends the cut; supported sections remain on either side."
+    ],
+    "materials": [
+      "Mild steel",
+      "Stainless steel",
+      "Aluminum"
+    ],
+    "uses": [
+      "Sheet profiles",
+      "Fabrication blanks",
+      "Plate trimming"
+    ],
+    "diagram": {
+      "shapes": [
+        "<polygon points=\"359,480 473,410 954,410 848,480\" fill=\"#dce4eb\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"359,480 848,480 848,504 359,504\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<path d=\"M 424 477 H 601 Q 641 475 654 455 L 685 421\" fill=\"none\" stroke=\"#34495d\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<rect x=\"650\" y=\"213\" width=\"140\" height=\"119\" rx=\"3\" fill=\"#667583\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<path d=\"M 663 332 H 777 L 756 379 H 681 Z\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M 702 378 H 738 Q 729 410 703 453 L 681 492 Z\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M 711 383 H 727 L 691 464 Z\" fill=\"#ffffff\" stroke=\"#5c7896\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M 694 485 l -18 36 M 692 496 l 17 31 M 683 502 l -30 20\" fill=\"none\" stroke=\"#5c7896\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"410,514 466,484 466,562 410,599\" fill=\"#667583\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"531,514 587,484 587,562 531,599\" fill=\"#667583\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"691,514 747,484 747,562 691,599\" fill=\"#667583\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"812,514 868,484 868,562 812,599\" fill=\"#667583\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<line x1=\"824\" y1=\"362\" x2=\"907\" y2=\"362\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"907,362 889,354 889,370\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"2\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Plasma torch nozzle",
+          "x": 352,
+          "y": 245,
+          "tx": 700,
+          "ty": 348
+        },
+        {
+          "text": "Constricted plasma jet",
+          "x": 932,
+          "y": 288,
+          "tx": 722,
+          "ty": 395
+        },
+        {
+          "text": "Kerf behind the torch",
+          "x": 904,
+          "y": 484,
+          "tx": 614,
+          "ty": 472
+        },
+        {
+          "text": "Slatted support",
+          "x": 987,
+          "y": 552,
+          "tx": 858,
+          "ty": 537
+        }
+      ]
+    }
+  },
+  {
+    "name": "ECM Grinding (ECG)",
+    "slug": "electrochemical-grinding",
+    "family": "Subtractive Manufacturing",
+    "group": "Chemical Reducing",
+    "overview": "Electrochemical grinding combines anodic dissolution with light abrasive action. A conductive, abrasive wheel faces the workpiece in an electrolyte; the abrasive helps maintain the gap and clears reaction films.",
+    "steps": [
+      "The rotating wheel is placed next to an electrically conductive workpiece.",
+      "Electrolyte occupies the contact region, where electrical current removes much of the metal by dissolution.",
+      "The abrasive clears the surface layer while the wheel and work move across the desired region."
+    ],
+    "materials": [
+      "Stainless steel",
+      "Nickel alloys",
+      "Conductive hard alloys"
+    ],
+    "uses": [
+      "Burr-sensitive edges",
+      "Thin conductive parts",
+      "Difficult-to-grind metals"
+    ],
+    "diagram": {
+      "shapes": [
+        "<polygon points=\"362,557 450,515 1072,515 984,557\" fill=\"#dce4eb\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"984,557 1072,515 1072,554 984,596\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"362\" y=\"557\" width=\"622\" height=\"39\" rx=\"0\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"509,485 598,442 942,442 853,485\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"853,485 942,442 942,486 853,529\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"509\" y=\"485\" width=\"344\" height=\"44\" rx=\"0\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"635\" y=\"266\" width=\"315\" height=\"32\" rx=\"3\" fill=\"#667583\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<ellipse cx=\"690\" cy=\"304\" rx=\"128\" ry=\"113\" fill=\"#486071\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<ellipse cx=\"665\" cy=\"316\" rx=\"128\" ry=\"113\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<ellipse cx=\"665\" cy=\"316\" rx=\"31\" ry=\"27\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<path d=\"M 751 391 L 837 348 L 878 369 L 780 427 Z\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M 782 417 C 755 426 737 450 709 457 M 773 425 C 755 441 747 454 717 465\" fill=\"none\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M 576 430 Q 665 468 746 430\" fill=\"none\" stroke=\"#667583\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"579\" cy=\"410\" rx=\"5\" ry=\"5\" fill=\"#ffffff\" stroke=\"#34495d\" stroke-width=\"2\"/>",
+        "<ellipse cx=\"597\" cy=\"414\" rx=\"5\" ry=\"5\" fill=\"#ffffff\" stroke=\"#34495d\" stroke-width=\"2\"/>",
+        "<ellipse cx=\"615\" cy=\"418\" rx=\"5\" ry=\"5\" fill=\"#ffffff\" stroke=\"#34495d\" stroke-width=\"2\"/>",
+        "<ellipse cx=\"633\" cy=\"422\" rx=\"5\" ry=\"5\" fill=\"#ffffff\" stroke=\"#34495d\" stroke-width=\"2\"/>",
+        "<ellipse cx=\"651\" cy=\"426\" rx=\"5\" ry=\"5\" fill=\"#ffffff\" stroke=\"#34495d\" stroke-width=\"2\"/>",
+        "<ellipse cx=\"669\" cy=\"428\" rx=\"5\" ry=\"5\" fill=\"#ffffff\" stroke=\"#34495d\" stroke-width=\"2\"/>",
+        "<ellipse cx=\"687\" cy=\"424\" rx=\"5\" ry=\"5\" fill=\"#ffffff\" stroke=\"#34495d\" stroke-width=\"2\"/>",
+        "<ellipse cx=\"705\" cy=\"420\" rx=\"5\" ry=\"5\" fill=\"#ffffff\" stroke=\"#34495d\" stroke-width=\"2\"/>",
+        "<ellipse cx=\"723\" cy=\"416\" rx=\"5\" ry=\"5\" fill=\"#ffffff\" stroke=\"#34495d\" stroke-width=\"2\"/>",
+        "<ellipse cx=\"741\" cy=\"412\" rx=\"5\" ry=\"5\" fill=\"#ffffff\" stroke=\"#34495d\" stroke-width=\"2\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Conductive abrasive wheel",
+          "x": 322,
+          "y": 236,
+          "tx": 556,
+          "ty": 285
+        },
+        {
+          "text": "Electrolyte stream",
+          "x": 921,
+          "y": 279,
+          "tx": 768,
+          "ty": 435
+        },
+        {
+          "text": "Workpiece",
+          "x": 961,
+          "y": 492,
+          "tx": 823,
+          "ty": 505
+        },
+        {
+          "text": "Reaction zone",
+          "x": 353,
+          "y": 506,
+          "tx": 663,
+          "ty": 432
+        }
+      ]
+    }
+  },
+  {
+    "name": "Electrochemical Machining (Cavity Type ECM)",
+    "slug": "cavity-type-ecm",
+    "family": "Subtractive Manufacturing",
+    "group": "Chemical Reducing",
+    "overview": "Cavity-type electrochemical machining forms a recess by dissolving conductive material from the workpiece. A shaped tool and flowing electrolyte define the machining region; there are no EDM sparks or abrasive teeth.",
+    "steps": [
+      "A shaped tool is positioned close to the conductive part without direct contact.",
+      "Electrolyte moves through the gap while the workpiece surface dissolves selectively.",
+      "Tool motion and the evolving gap shape the cavity."
+    ],
+    "materials": [
+      "Stainless steel",
+      "Nickel alloys",
+      "Conductive steel alloys"
+    ],
+    "uses": [
+      "Contoured recesses",
+      "Complex internal surfaces",
+      "Tooling details"
+    ],
+    "diagram": {
+      "shapes": [
+        "<polygon points=\"318,434 398,408.4 1067,408.4 989,434\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"989,434 1067,408.4 1067,522 989,550\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"318,434 989,434 989,550 318,550\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"346,452 426,418 1031,418 971,452\" fill=\"#b8cbdc\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<path d=\"M 477 454 H 587 Q 684 548 781 453 H 858 V 519 H 477 Z\" fill=\"#667583\" stroke=\"#34495d\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<rect x=\"658\" y=\"224\" width=\"70\" height=\"86\" rx=\"3\" fill=\"#667583\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<path d=\"M 575 305 H 810 V 359 Q 702 532 575 362 Z\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M 597 367 Q 650 442 685 440 Q 748 424 789 367\" fill=\"none\" stroke=\"#cdd7e1\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M 607 387 Q 679 483 762 410\" fill=\"none\" stroke=\"#5c7896\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<line x1=\"922\" y1=\"404\" x2=\"811\" y2=\"427\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"811,427 830,431 827,416\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"2\"/>",
+        "<line x1=\"470\" y1=\"420\" x2=\"554\" y2=\"445\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"554,445 539,432 534,448\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"2\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Shaped tool electrode",
+          "x": 326,
+          "y": 245,
+          "tx": 639,
+          "ty": 331
+        },
+        {
+          "text": "Electrolyte flow",
+          "x": 967,
+          "y": 331,
+          "tx": 827,
+          "ty": 424
+        },
+        {
+          "text": "Shaped cavity",
+          "x": 1099,
+          "y": 562,
+          "tx": 740,
+          "ty": 477
+        },
+        {
+          "text": "Conductive workpiece",
+          "x": 319,
+          "y": 544,
+          "tx": 484,
+          "ty": 495
+        }
+      ]
+    }
+  },
+  {
+    "name": "Immersion Chemical Milling/Blanking",
+    "slug": "immersion-chemical-milling-blanking",
+    "family": "Subtractive Manufacturing",
+    "group": "Chemical Reducing",
+    "overview": "Immersion chemical milling removes metal only where a masking layer leaves it exposed. A shallow exposure can create a recess, while removal through the sheet thickness can separate a blank.",
+    "steps": [
+      "A mask protects the parts of the workpiece that should stay intact.",
+      "The workpiece is immersed so that exposed regions react while the protected regions remain.",
+      "The result is inspected as either a selectively thinned region or a through-profile."
+    ],
+    "materials": [
+      "Aluminum sheet",
+      "Selected steel sheet",
+      "Copper alloys"
+    ],
+    "uses": [
+      "Weight-relief pockets",
+      "Thin sheet profiles",
+      "Selective thickness reduction"
+    ],
+    "diagram": {
+      "shapes": [
+        "<polygon points=\"297,434 377,408.4 1116,408.4 1038,434\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"1038,434 1116,408.4 1116,522 1038,550\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"297,434 1038,434 1038,550 297,550\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"325,452 405,418 1080,418 1020,452\" fill=\"#b8cbdc\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"479,382 537,349 913,349 854,382\" fill=\"#dce4eb\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<path d=\"M 479 381 H 605 V 425 Q 697 448 778 424 V 381 H 854 V 495 H 479 Z\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M 484 382 H 608 M 779 381 H 851\" fill=\"none\" stroke=\"#5c7896\" stroke-width=\"13\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M 606 402 Q 694 428 779 400\" fill=\"none\" stroke=\"#cdd7e1\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<line x1=\"539\" y1=\"347\" x2=\"539\" y2=\"252\" stroke=\"#667583\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<line x1=\"860\" y1=\"349\" x2=\"860\" y2=\"252\" stroke=\"#667583\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<line x1=\"539\" y1=\"252\" x2=\"860\" y2=\"252\" stroke=\"#667583\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<line x1=\"696\" y1=\"327\" x2=\"696\" y2=\"393\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"696,393 704,375 688,375\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"2\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Suspended workpiece",
+          "x": 345,
+          "y": 252,
+          "tx": 539,
+          "ty": 346
+        },
+        {
+          "text": "Protective mask",
+          "x": 968,
+          "y": 284,
+          "tx": 829,
+          "ty": 381
+        },
+        {
+          "text": "Exposed recess",
+          "x": 1002,
+          "y": 393,
+          "tx": 710,
+          "ty": 436
+        },
+        {
+          "text": "Immersion bath",
+          "x": 315,
+          "y": 563,
+          "tx": 406,
+          "ty": 474
+        }
+      ]
+    }
+  },
+  {
+    "name": "Photo Etching",
+    "slug": "photo-etching",
+    "family": "Subtractive Manufacturing",
+    "group": "Chemical Reducing",
+    "overview": "Photo etching transfers a pattern into a light-sensitive coating on metal sheet. The developed coating acts as a mask, allowing exposed metal to dissolve into openings or recessed details during chemical etching.",
+    "steps": [
+      "Patterned light defines which areas of the light-sensitive resist will protect the sheet.",
+      "Development leaves protected and exposed regions.",
+      "Exposed metal is removed and the remaining temporary mask is subsequently stripped."
+    ],
+    "materials": [
+      "Stainless steel sheet",
+      "Copper alloy sheet",
+      "Nickel alloy sheet"
+    ],
+    "uses": [
+      "Precision screens",
+      "Electrical contacts",
+      "Thin shims"
+    ],
+    "diagram": {
+      "shapes": [
+        "<polygon points=\"390,284 479,237 974,237 885,284\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<ellipse cx=\"594\" cy=\"258\" rx=\"41\" ry=\"12\" fill=\"#ffffff\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<ellipse cx=\"759\" cy=\"258\" rx=\"41\" ry=\"12\" fill=\"#ffffff\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<ellipse cx=\"845\" cy=\"258\" rx=\"33\" ry=\"12\" fill=\"#ffffff\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"426,396 514,346 982,346 895,396\" fill=\"#486071\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<ellipse cx=\"616\" cy=\"371\" rx=\"41\" ry=\"13\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<ellipse cx=\"779\" cy=\"371\" rx=\"41\" ry=\"13\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<ellipse cx=\"865\" cy=\"371\" rx=\"33\" ry=\"12\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"443,504 534,452 1000,452 911,504\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"443,504 911,504 911,531 443,531\" fill=\"#667583\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<ellipse cx=\"625\" cy=\"481\" rx=\"41\" ry=\"13\" fill=\"#ffffff\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<ellipse cx=\"792\" cy=\"481\" rx=\"41\" ry=\"13\" fill=\"#ffffff\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<ellipse cx=\"878\" cy=\"481\" rx=\"33\" ry=\"12\" fill=\"#ffffff\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<line x1=\"717\" y1=\"297\" x2=\"717\" y2=\"337\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"717,337 725,319 709,319\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"2\"/>",
+        "<line x1=\"747\" y1=\"407\" x2=\"747\" y2=\"447\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"747,447 755,429 739,429\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"2\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Patterned phototool",
+          "x": 302,
+          "y": 229,
+          "tx": 449,
+          "ty": 268
+        },
+        {
+          "text": "Developed resist",
+          "x": 1008,
+          "y": 332,
+          "tx": 923,
+          "ty": 375
+        },
+        {
+          "text": "Features etched through",
+          "x": 991,
+          "y": 564,
+          "tx": 860,
+          "ty": 484
+        },
+        {
+          "text": "Metal sheet",
+          "x": 332,
+          "y": 531,
+          "tx": 489,
+          "ty": 514
+        }
+      ]
+    }
+  }
+]

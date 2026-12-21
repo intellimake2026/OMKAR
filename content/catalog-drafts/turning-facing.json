@@ -1,0 +1,96 @@
+[
+  {
+    "name": "Turning / Facing",
+    "slug": "turning",
+    "family": "Subtractive Manufacturing",
+    "group": "Mechanical Reduction",
+    "overview": "On a lathe, a workpiece rotates past a single-point cutting tool. In straight turning the tool travels parallel to the spindle axis, reducing the outside diameter along the length. In facing it travels across the end, perpendicular to the axis, to produce a flat end surface. Either operation can be performed in the same setup, but the travel direction determines the surface created.",
+    "steps": [
+      "Secure the workpiece so its intended axis runs with the spindle.",
+      "For straight turning, traverse the tool axially along the outside surface; for facing, feed across the end radially toward the center.",
+      "Inspect the finished outside diameter or the flatness and perpendicularity of the faced end, as required."
+    ],
+    "materials": [
+      "Steel",
+      "Aluminum",
+      "Brass",
+      "Machinable plastics"
+    ],
+    "uses": [
+      "Straight cylindrical surfaces",
+      "Locating shoulders",
+      "Flat end datums"
+    ],
+    "diagram": {
+      "shapes": [
+        "<path d=\"M234 554 L276 531 H641 L599 554 Z\" fill=\"#cdd7e1\" stroke=\"#233546\" stroke-width=\"3\"/>",
+        "<rect x=\"234\" y=\"554\" width=\"365\" height=\"58\" fill=\"#a9b4bf\" stroke=\"#233546\" stroke-width=\"3\"/>",
+        "<path d=\"M599 554 L641 531 V589 L599 612 Z\" fill=\"#5c7896\" stroke=\"#233546\" stroke-width=\"3\"/>",
+        "<path d=\"M762 554 L804 531 H1169 L1127 554 Z\" fill=\"#cdd7e1\" stroke=\"#233546\" stroke-width=\"3\"/>",
+        "<rect x=\"762\" y=\"554\" width=\"365\" height=\"58\" fill=\"#a9b4bf\" stroke=\"#233546\" stroke-width=\"3\"/>",
+        "<path d=\"M1127 554 L1169 531 V589 L1127 612 Z\" fill=\"#5c7896\" stroke=\"#233546\" stroke-width=\"3\"/>",
+        "<rect x=\"274\" y=\"320\" width=\"64\" height=\"209\" fill=\"#5c7896\" stroke=\"#233546\" stroke-width=\"3\"/>",
+        "<rect x=\"800\" y=\"320\" width=\"64\" height=\"209\" fill=\"#5c7896\" stroke=\"#233546\" stroke-width=\"3\"/>",
+        "<path d=\"M294 328 H407 A34.96 92 0 0 1 407 512 H294 Z\" fill=\"#34495d\" stroke=\"#233546\" stroke-width=\"3\"/>",
+        "<ellipse cx=\"407\" cy=\"420\" rx=\"34.96\" ry=\"92\" fill=\"#cdd7e1\" stroke=\"#233546\" stroke-width=\"3\"/>",
+        "<path d=\"M402 354 H588 A25.080000000000002 66 0 0 1 588 486 H402 Z\" fill=\"#a9b4bf\" stroke=\"#233546\" stroke-width=\"3\"/>",
+        "<ellipse cx=\"588\" cy=\"420\" rx=\"25.080000000000002\" ry=\"66\" fill=\"#cdd7e1\" stroke=\"#233546\" stroke-width=\"3\"/>",
+        "<path d=\"M820 328 H933 A34.96 92 0 0 1 933 512 H820 Z\" fill=\"#34495d\" stroke=\"#233546\" stroke-width=\"3\"/>",
+        "<ellipse cx=\"933\" cy=\"420\" rx=\"34.96\" ry=\"92\" fill=\"#cdd7e1\" stroke=\"#233546\" stroke-width=\"3\"/>",
+        "<path d=\"M928 354 H1118 A25.080000000000002 66 0 0 1 1118 486 H928 Z\" fill=\"#a9b4bf\" stroke=\"#233546\" stroke-width=\"3\"/>",
+        "<ellipse cx=\"1118\" cy=\"420\" rx=\"25.080000000000002\" ry=\"66\" fill=\"#cdd7e1\" stroke=\"#233546\" stroke-width=\"3\"/>",
+        "<line x1=\"281\" y1=\"420\" x2=\"640\" y2=\"420\" stroke=\"#5c7896\" stroke-width=\"2\" stroke-dasharray=\"9 7\"/>",
+        "<line x1=\"807\" y1=\"420\" x2=\"1168\" y2=\"420\" stroke=\"#5c7896\" stroke-width=\"2\" stroke-dasharray=\"9 7\"/>",
+        "<rect x=\"489\" y=\"275\" width=\"52\" height=\"67\" fill=\"#5c7896\" stroke=\"#233546\" stroke-width=\"3\"/>",
+        "<path d=\"M489 341 H541 L528 360 L509 360 Z\" fill=\"#34495d\" stroke=\"#233546\" stroke-width=\"3\"/>",
+        "<rect x=\"1145\" y=\"340\" width=\"51\" height=\"35\" fill=\"#5c7896\" stroke=\"#233546\" stroke-width=\"3\"/>",
+        "<path d=\"M1146 340 V375 L1119 371 L1110 350 Z\" fill=\"#34495d\" stroke=\"#233546\" stroke-width=\"3\"/>",
+        "<path d=\"M570 290 H449\" fill=\"none\" stroke=\"#233546\" stroke-width=\"6\"/>",
+        "<path d=\"M449 290 L470 279 L470 301 Z\" fill=\"#34495d\" stroke=\"#233546\" stroke-width=\"3\"/>",
+        "<path d=\"M1184 370 V418\" fill=\"none\" stroke=\"#233546\" stroke-width=\"6\"/>",
+        "<path d=\"M1184 418 L1173 397 H1195 Z\" fill=\"#34495d\" stroke=\"#233546\" stroke-width=\"3\"/>",
+        "<path d=\"M409 342 Q436 348 440 370\" fill=\"none\" stroke=\"#233546\" stroke-width=\"4\"/>",
+        "<path d=\"M440 370 L430 359 L444 358 Z\" fill=\"#34495d\" stroke=\"#233546\" stroke-width=\"3\"/>",
+        "<path d=\"M935 342 Q962 348 966 370\" fill=\"none\" stroke=\"#233546\" stroke-width=\"4\"/>",
+        "<path d=\"M966 370 L956 359 L970 358 Z\" fill=\"#34495d\" stroke=\"#233546\" stroke-width=\"3\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Turning: feed parallel to axis",
+          "x": 186,
+          "y": 222,
+          "tx": 478,
+          "ty": 290
+        },
+        {
+          "text": "Tool cuts along outer surface",
+          "x": 150,
+          "y": 505,
+          "tx": 513,
+          "ty": 357
+        },
+        {
+          "text": "Facing: feed toward center",
+          "x": 968,
+          "y": 229,
+          "tx": 1184,
+          "ty": 397
+        },
+        {
+          "text": "Tool cuts across end surface",
+          "x": 976,
+          "y": 543,
+          "tx": 1117,
+          "ty": 358
+        },
+        {
+          "text": "Spindle axis",
+          "x": 653,
+          "y": 453,
+          "tx": 821,
+          "ty": 420
+        }
+      ]
+    }
+  }
+]

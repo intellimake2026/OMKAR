@@ -1,0 +1,998 @@
+[
+  {
+    "name": "Thread Rolling",
+    "slug": "thread-rolling",
+    "family": "Forming",
+    "group": "Deformation",
+    "overview": "Thread rolling forms an external thread by pressing shaped dies into a ductile blank. The ridges form from displaced material rather than from cutting chips.",
+    "steps": [
+      "A blank is positioned between matching threaded dies.",
+      "The dies press the pattern into the blank as it turns or travels through the die set.",
+      "The finished blank leaves with a raised helical thread."
+    ],
+    "materials": [
+      "Low-carbon steel",
+      "Alloy steel",
+      "Suitable aluminum alloys"
+    ],
+    "uses": [
+      "Bolts",
+      "Studs"
+    ],
+    "diagram": {
+      "shapes": [
+        "<polygon points=\"380,300 445,267.5 925,267.5 860,300\" fill=\"#dbe3eb\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"860,300 925,267.5 925,341.5 860,374\" fill=\"#85919c\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<rect x=\"380\" y=\"300\" width=\"480\" height=\"74\" rx=\"4\" fill=\"#a9b4bf\" stroke=\"#293f53\" stroke-width=\"3\"/>",
+        "<polygon points=\"380,489 445,456.5 925,456.5 860,489\" fill=\"#dbe3eb\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"860,489 925,456.5 925,530.5 860,563\" fill=\"#85919c\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<rect x=\"380\" y=\"489\" width=\"480\" height=\"74\" rx=\"4\" fill=\"#a9b4bf\" stroke=\"#293f53\" stroke-width=\"3\"/>",
+        "<path d=\"M385 420 H875\" fill=\"none\" stroke=\"#5c7896\" stroke-width=\"34\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+        "<line x1=\"485\" y1=\"404\" x2=\"499\" y2=\"438\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linecap=\"round\"/>",
+        "<line x1=\"510\" y1=\"404\" x2=\"524\" y2=\"438\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linecap=\"round\"/>",
+        "<line x1=\"535\" y1=\"404\" x2=\"549\" y2=\"438\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linecap=\"round\"/>",
+        "<line x1=\"560\" y1=\"404\" x2=\"574\" y2=\"438\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linecap=\"round\"/>",
+        "<line x1=\"585\" y1=\"404\" x2=\"599\" y2=\"438\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linecap=\"round\"/>",
+        "<line x1=\"610\" y1=\"404\" x2=\"624\" y2=\"438\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linecap=\"round\"/>",
+        "<line x1=\"635\" y1=\"404\" x2=\"649\" y2=\"438\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linecap=\"round\"/>",
+        "<line x1=\"660\" y1=\"404\" x2=\"674\" y2=\"438\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linecap=\"round\"/>",
+        "<line x1=\"685\" y1=\"404\" x2=\"699\" y2=\"438\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linecap=\"round\"/>",
+        "<line x1=\"710\" y1=\"404\" x2=\"724\" y2=\"438\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linecap=\"round\"/>",
+        "<line x1=\"735\" y1=\"404\" x2=\"749\" y2=\"438\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linecap=\"round\"/>",
+        "<line x1=\"760\" y1=\"404\" x2=\"774\" y2=\"438\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linecap=\"round\"/>",
+        "<line x1=\"420\" y1=\"360\" x2=\"433\" y2=\"373\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linecap=\"round\"/>",
+        "<line x1=\"454\" y1=\"360\" x2=\"467\" y2=\"373\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linecap=\"round\"/>",
+        "<line x1=\"488\" y1=\"360\" x2=\"501\" y2=\"373\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linecap=\"round\"/>",
+        "<line x1=\"522\" y1=\"360\" x2=\"535\" y2=\"373\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linecap=\"round\"/>",
+        "<line x1=\"556\" y1=\"360\" x2=\"569\" y2=\"373\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linecap=\"round\"/>",
+        "<line x1=\"590\" y1=\"360\" x2=\"603\" y2=\"373\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linecap=\"round\"/>",
+        "<line x1=\"624\" y1=\"360\" x2=\"637\" y2=\"373\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linecap=\"round\"/>",
+        "<line x1=\"658\" y1=\"360\" x2=\"671\" y2=\"373\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linecap=\"round\"/>",
+        "<line x1=\"692\" y1=\"360\" x2=\"705\" y2=\"373\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linecap=\"round\"/>",
+        "<line x1=\"726\" y1=\"360\" x2=\"739\" y2=\"373\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linecap=\"round\"/>",
+        "<line x1=\"440\" y1=\"490\" x2=\"455\" y2=\"505\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linecap=\"round\"/>",
+        "<line x1=\"474\" y1=\"490\" x2=\"489\" y2=\"505\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linecap=\"round\"/>",
+        "<line x1=\"508\" y1=\"490\" x2=\"523\" y2=\"505\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linecap=\"round\"/>",
+        "<line x1=\"542\" y1=\"490\" x2=\"557\" y2=\"505\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linecap=\"round\"/>",
+        "<line x1=\"576\" y1=\"490\" x2=\"591\" y2=\"505\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linecap=\"round\"/>",
+        "<line x1=\"610\" y1=\"490\" x2=\"625\" y2=\"505\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linecap=\"round\"/>",
+        "<line x1=\"644\" y1=\"490\" x2=\"659\" y2=\"505\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linecap=\"round\"/>",
+        "<line x1=\"678\" y1=\"490\" x2=\"693\" y2=\"505\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linecap=\"round\"/>",
+        "<line x1=\"712\" y1=\"490\" x2=\"727\" y2=\"505\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linecap=\"round\"/>",
+        "<line x1=\"746\" y1=\"490\" x2=\"761\" y2=\"505\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linecap=\"round\"/>",
+        "<line x1=\"305\" y1=\"461\" x2=\"410\" y2=\"461\" stroke=\"#5c7896\" stroke-width=\"4\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"410,461 393.80203408086936,470.93105734968253 393.80203408086936,451.06894265031747\" fill=\"#5c7896\" stroke=\"#293f53\" stroke-width=\"1\" stroke-linejoin=\"round\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Upper thread die",
+          "x": 160,
+          "y": 245,
+          "tx": 448,
+          "ty": 299
+        },
+        {
+          "text": "Formed thread ridges",
+          "x": 945,
+          "y": 365,
+          "tx": 735,
+          "ty": 417
+        },
+        {
+          "text": "Lower thread die",
+          "x": 952,
+          "y": 552,
+          "tx": 838,
+          "ty": 517
+        },
+        {
+          "text": "Blank travel",
+          "x": 160,
+          "y": 556,
+          "tx": 362,
+          "ty": 462
+        }
+      ]
+    }
+  },
+  {
+    "name": "Tube Bending",
+    "slug": "tube-bending",
+    "family": "Forming",
+    "group": "Deformation",
+    "overview": "Tube bending reshapes hollow stock along a curved centerline while retaining a passage through it. A bend die shapes the radius, and support limits flattening or wrinkling.",
+    "steps": [
+      "A straight tube is held against the bend die.",
+      "The moving clamp carries the tube around the die contour.",
+      "The formed tube is released and its bend and cross-section are checked."
+    ],
+    "materials": [
+      "Steel tubing",
+      "Aluminum tubing",
+      "Copper tubing"
+    ],
+    "uses": [
+      "Handrails",
+      "Fluid lines"
+    ],
+    "diagram": {
+      "shapes": [
+        "<path d=\"M 540 410 V 454 A 180 142 0 0 0 900 454 V 410 Z\" fill=\"#a9b4bf\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+        "<ellipse cx=\"720\" cy=\"410\" rx=\"180\" ry=\"142\" fill=\"#dbe3eb\" stroke=\"#293f53\" stroke-width=\"3\"/>",
+        "<path d=\"M 325 530 H 660 C 870 530 985 430 985 246\" fill=\"none\" stroke=\"#5c7896\" stroke-width=\"47\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+        "<path d=\"M 325 530 H 660 C 870 530 985 430 985 246\" fill=\"none\" stroke=\"#789bb9\" stroke-width=\"29\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+        "<ellipse cx=\"985\" cy=\"246\" rx=\"23\" ry=\"13\" fill=\"#34495d\" stroke=\"#293f53\" stroke-width=\"4\"/>",
+        "<polygon points=\"423,461 467,439 614,439 570,461\" fill=\"#dbe3eb\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"570,461 614,439 614,511 570,533\" fill=\"#85919c\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<rect x=\"423\" y=\"461\" width=\"147\" height=\"72\" rx=\"4\" fill=\"#85919c\" stroke=\"#293f53\" stroke-width=\"3\"/>",
+        "<line x1=\"1050\" y1=\"430\" x2=\"1050\" y2=\"329\" stroke=\"#5c7896\" stroke-width=\"4\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"1050,329 1059.9310573496825,345.19796591913064 1040.0689426503175,345.19796591913064\" fill=\"#5c7896\" stroke=\"#293f53\" stroke-width=\"1\" stroke-linejoin=\"round\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Incoming hollow tube",
+          "x": 110,
+          "y": 402,
+          "tx": 348,
+          "ty": 527
+        },
+        {
+          "text": "Radius die",
+          "x": 625,
+          "y": 195,
+          "tx": 716,
+          "ty": 382
+        },
+        {
+          "text": "Clamp block",
+          "x": 188,
+          "y": 621,
+          "tx": 485,
+          "ty": 489
+        },
+        {
+          "text": "Formed bend",
+          "x": 1030,
+          "y": 220,
+          "tx": 972,
+          "ty": 373
+        }
+      ]
+    }
+  },
+  {
+    "name": "Tube Drawing",
+    "slug": "tube-drawing",
+    "family": "Forming",
+    "group": "Deformation",
+    "overview": "Tube drawing pulls hollow stock through a die to reduce its outside diameter. An internal plug can support the bore and set the wall geometry in plug drawing.",
+    "steps": [
+      "Hollow stock enters the die from the larger side.",
+      "The die changes the outer section; the illustrated plug supports the bore.",
+      "The smaller tube exits, pulled along its centerline."
+    ],
+    "materials": [
+      "Steel tubing",
+      "Copper tubing",
+      "Aluminum tubing"
+    ],
+    "uses": [
+      "Precision tubing",
+      "Heat exchanger tubes"
+    ],
+    "diagram": {
+      "shapes": [
+        "<polygon points=\"602,272 681,232.5 870,232.5 791,272\" fill=\"#dbe3eb\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"791,272 870,232.5 870,511.5 791,551\" fill=\"#85919c\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<rect x=\"602\" y=\"272\" width=\"189\" height=\"279\" rx=\"4\" fill=\"#a9b4bf\" stroke=\"#293f53\" stroke-width=\"3\"/>",
+        "<path d=\"M 391 355 L 637 355 L 749 393 H 990 V 437 H 749 L 637 473 H 391 Z\" fill=\"#789bb9\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+        "<path d=\"M 391 385 H 632 L 742 407 H 990 V 423 H 742 L 632 443 H 391 Z\" fill=\"#eef3f7\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+        "<ellipse cx=\"392\" cy=\"414\" rx=\"35\" ry=\"60\" fill=\"#5c7896\" stroke=\"#293f53\" stroke-width=\"3\"/>",
+        "<ellipse cx=\"392\" cy=\"414\" rx=\"23\" ry=\"36\" fill=\"#eef3f7\" stroke=\"#293f53\" stroke-width=\"3\"/>",
+        "<ellipse cx=\"992\" cy=\"415\" rx=\"15\" ry=\"22\" fill=\"#5c7896\" stroke=\"#293f53\" stroke-width=\"3\"/>",
+        "<ellipse cx=\"992\" cy=\"415\" rx=\"9\" ry=\"12\" fill=\"#eef3f7\" stroke=\"#293f53\" stroke-width=\"3\"/>",
+        "<path d=\"M 516 414 H 693 L 737 407 H 762 V 423 H 737 L 693 418 H 516 Z\" fill=\"#85919c\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+        "<line x1=\"874\" y1=\"552\" x2=\"1008\" y2=\"552\" stroke=\"#5c7896\" stroke-width=\"4\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"1008,552 991.8020340808694,561.9310573496825 991.8020340808694,542.0689426503175\" fill=\"#5c7896\" stroke=\"#293f53\" stroke-width=\"1\" stroke-linejoin=\"round\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Larger inlet tube",
+          "x": 146,
+          "y": 289,
+          "tx": 393,
+          "ty": 375
+        },
+        {
+          "text": "Drawing die",
+          "x": 675,
+          "y": 213,
+          "tx": 711,
+          "ty": 287
+        },
+        {
+          "text": "Internal plug",
+          "x": 465,
+          "y": 596,
+          "tx": 741,
+          "ty": 415
+        },
+        {
+          "text": "Smaller outlet tube",
+          "x": 1016,
+          "y": 343,
+          "tx": 971,
+          "ty": 399
+        },
+        {
+          "text": "Pull direction",
+          "x": 910,
+          "y": 621,
+          "tx": 970,
+          "ty": 552
+        }
+      ]
+    }
+  },
+  {
+    "name": "Upset Forging",
+    "slug": "upset-forging",
+    "family": "Forming",
+    "group": "Deformation",
+    "overview": "Upset forging compresses part of a blank along its length so that the material spreads outward. The illustrated head-forming example uses dies to guide that spread.",
+    "steps": [
+      "The blank is gripped with a portion protruding from the holding die.",
+      "A punch compresses the protruding end along the axis.",
+      "The enlarged end takes the shape of the heading cavity."
+    ],
+    "materials": [
+      "Ductile steel",
+      "Suitable aluminum alloys",
+      "Suitable copper alloys"
+    ],
+    "uses": [
+      "Fastener heads",
+      "Shouldered blanks"
+    ],
+    "diagram": {
+      "shapes": [
+        "<polygon points=\"355,385 420,352.5 662,352.5 597,385\" fill=\"#dbe3eb\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"597,385 662,352.5 662,498.5 597,531\" fill=\"#85919c\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<rect x=\"355\" y=\"385\" width=\"242\" height=\"146\" rx=\"4\" fill=\"#a9b4bf\" stroke=\"#293f53\" stroke-width=\"3\"/>",
+        "<path d=\"M 410 438 H 680 Q 694 439 700 417 H 744 V 506 H 701 Q 693 486 680 486 H 410 Z\" fill=\"#5c7896\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"748,402 813,369.5 1058,369.5 993,402\" fill=\"#dbe3eb\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"993,402 1058,369.5 1058,483.5 993,516\" fill=\"#85919c\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<rect x=\"748\" y=\"402\" width=\"245\" height=\"114\" rx=\"4\" fill=\"#a9b4bf\" stroke=\"#293f53\" stroke-width=\"3\"/>",
+        "<rect x=\"690\" y=\"420\" width=\"68\" height=\"84\" rx=\"4\" fill=\"#dbe3eb\" stroke=\"#293f53\" stroke-width=\"3\"/>",
+        "<line x1=\"989\" y1=\"357\" x2=\"814\" y2=\"357\" stroke=\"#5c7896\" stroke-width=\"4\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"814,357 830.1979659191306,347.06894265031747 830.1979659191306,366.93105734968253\" fill=\"#5c7896\" stroke=\"#293f53\" stroke-width=\"1\" stroke-linejoin=\"round\"/>",
+        "<line x1=\"395\" y1=\"462\" x2=\"675\" y2=\"462\" stroke=\"#dbe3eb\" stroke-width=\"2\" stroke-linecap=\"round\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Holding die",
+          "x": 160,
+          "y": 350,
+          "tx": 440,
+          "ty": 410
+        },
+        {
+          "text": "Original shank",
+          "x": 208,
+          "y": 606,
+          "tx": 594,
+          "ty": 461
+        },
+        {
+          "text": "Upset head",
+          "x": 657,
+          "y": 261,
+          "tx": 713,
+          "ty": 452
+        },
+        {
+          "text": "Heading punch",
+          "x": 967,
+          "y": 267,
+          "tx": 870,
+          "ty": 419
+        }
+      ]
+    }
+  },
+  {
+    "name": "Injection Molding",
+    "slug": "injection-molding",
+    "family": "Casting",
+    "group": "Consolidation",
+    "overview": "Injection molding fills a closed mold with a flowable material. In thermoplastic molding, a screw feeds and injects softened polymer; the molded part stiffens as it cools.",
+    "steps": [
+      "Polymer pellets are fed into a screw barrel.",
+      "The screw delivers softened polymer into a closed cavity.",
+      "The mold opens after the part can retain its shape."
+    ],
+    "materials": [
+      "Polypropylene",
+      "ABS",
+      "Polyamide"
+    ],
+    "uses": [
+      "Housings",
+      "Connectors"
+    ],
+    "diagram": {
+      "shapes": [
+        "<polygon points=\"854,302 908,275 1090,275 1036,302\" fill=\"#dbe3eb\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"1036,302 1090,275 1090,501 1036,528\" fill=\"#85919c\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<rect x=\"854\" y=\"302\" width=\"182\" height=\"226\" rx=\"4\" fill=\"#a9b4bf\" stroke=\"#293f53\" stroke-width=\"3\"/>",
+        "<rect x=\"837\" y=\"386\" width=\"103\" height=\"43\" rx=\"4\" fill=\"#dbe3eb\" stroke=\"#293f53\" stroke-width=\"3\"/>",
+        "<path d=\"M 930 372 H 962 Q 993 384 993 413 Q 991 452 949 460 H 927 Z\" fill=\"#5c7896\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+        "<rect x=\"393\" y=\"376\" width=\"465\" height=\"59\" rx=\"4\" fill=\"#a9b4bf\" stroke=\"#293f53\" stroke-width=\"3\"/>",
+        "<path d=\"M 424 404 H 794\" fill=\"none\" stroke=\"#293f53\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+        "<line x1=\"451\" y1=\"389\" x2=\"466\" y2=\"424\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linecap=\"round\"/>",
+        "<line x1=\"480\" y1=\"389\" x2=\"495\" y2=\"424\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linecap=\"round\"/>",
+        "<line x1=\"509\" y1=\"389\" x2=\"524\" y2=\"424\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linecap=\"round\"/>",
+        "<line x1=\"538\" y1=\"389\" x2=\"553\" y2=\"424\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linecap=\"round\"/>",
+        "<line x1=\"567\" y1=\"389\" x2=\"582\" y2=\"424\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linecap=\"round\"/>",
+        "<line x1=\"596\" y1=\"389\" x2=\"611\" y2=\"424\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linecap=\"round\"/>",
+        "<line x1=\"625\" y1=\"389\" x2=\"640\" y2=\"424\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linecap=\"round\"/>",
+        "<line x1=\"654\" y1=\"389\" x2=\"669\" y2=\"424\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linecap=\"round\"/>",
+        "<line x1=\"683\" y1=\"389\" x2=\"698\" y2=\"424\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linecap=\"round\"/>",
+        "<line x1=\"712\" y1=\"389\" x2=\"727\" y2=\"424\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linecap=\"round\"/>",
+        "<line x1=\"741\" y1=\"389\" x2=\"756\" y2=\"424\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"477,256 573,256 549,336 521,375 500,335\" fill=\"#85919c\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<ellipse cx=\"524\" cy=\"260\" rx=\"44\" ry=\"9\" fill=\"#dbe3eb\" stroke=\"#293f53\" stroke-width=\"3\"/>",
+        "<line x1=\"660\" y1=\"475\" x2=\"801\" y2=\"475\" stroke=\"#5c7896\" stroke-width=\"4\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"801,475 784.8020340808694,484.93105734968253 784.8020340808694,465.06894265031747\" fill=\"#5c7896\" stroke=\"#293f53\" stroke-width=\"1\" stroke-linejoin=\"round\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Pellet hopper",
+          "x": 289,
+          "y": 232,
+          "tx": 504,
+          "ty": 274
+        },
+        {
+          "text": "Reciprocating screw",
+          "x": 170,
+          "y": 540,
+          "tx": 559,
+          "ty": 404
+        },
+        {
+          "text": "Nozzle and gate",
+          "x": 931,
+          "y": 224,
+          "tx": 838,
+          "ty": 402
+        },
+        {
+          "text": "Closed mold cavity",
+          "x": 1021,
+          "y": 595,
+          "tx": 958,
+          "ty": 409
+        }
+      ]
+    }
+  },
+  {
+    "name": "Investment Casting",
+    "slug": "investment-casting",
+    "family": "Casting",
+    "group": "Consolidation",
+    "overview": "Investment casting replaces a disposable pattern with metal. A refractory shell assembled around the pattern preserves the shape after the pattern is removed.",
+    "steps": [
+      "Disposable patterns are arranged and coated with refractory layers.",
+      "The disposable pattern is removed, leaving a hollow shell.",
+      "The shell is filled, then removed after the casting solidifies."
+    ],
+    "materials": [
+      "Steel alloys",
+      "Aluminum alloys",
+      "Copper alloys"
+    ],
+    "uses": [
+      "Detailed brackets",
+      "Pump impellers"
+    ],
+    "diagram": {
+      "shapes": [
+        "<path d=\"M 605 252 H 801 V 298 H 758 V 366 L 881 422 V 511 L 776 493 L 752 581 H 655 L 640 491 L 544 513 V 423 L 653 368 V 298 H 605 Z\" fill=\"#a9b4bf\" stroke=\"#293f53\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+        "<path d=\"M 644 278 H 759 L 727 299 V 392 L 846 448 V 473 L 746 451 L 722 546 H 687 L 670 450 L 579 474 V 447 L 683 392 V 300 Z\" fill=\"#eef3f7\" stroke=\"#293f53\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+        "<path d=\"M 693 314 H 720 V 400 L 796 437 L 733 431 L 711 527 H 700 L 690 432 L 619 449 L 693 400 Z\" fill=\"#789bb9\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+        "<line x1=\"705\" y1=\"182\" x2=\"705\" y2=\"266\" stroke=\"#5c7896\" stroke-width=\"4\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"705,266 695.0689426503175,249.8020340808694 714.9310573496825,249.8020340808694\" fill=\"#5c7896\" stroke=\"#293f53\" stroke-width=\"1\" stroke-linejoin=\"round\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Pouring opening",
+          "x": 862,
+          "y": 243,
+          "tx": 760,
+          "ty": 269
+        },
+        {
+          "text": "Refractory shell",
+          "x": 206,
+          "y": 348,
+          "tx": 632,
+          "ty": 433
+        },
+        {
+          "text": "Pattern-shaped cavity",
+          "x": 886,
+          "y": 522,
+          "tx": 784,
+          "ty": 446
+        },
+        {
+          "text": "Original schematic: shell cutaway",
+          "x": 285,
+          "y": 619,
+          "tx": 666,
+          "ty": 548
+        }
+      ]
+    }
+  },
+  {
+    "name": "Isostatic Powder Compaction",
+    "slug": "isostatic-powder-compaction",
+    "family": "Forming",
+    "group": "Consolidation",
+    "overview": "Isostatic powder compaction uses a surrounding pressure medium to compress powder from multiple directions. In the illustrated cold method, a flexible enclosure contains the powder as the surrounding fluid transmits pressure.",
+    "steps": [
+      "Powder is enclosed in a flexible mold.",
+      "A pressure medium acts around the enclosure rather than through one rigid punch.",
+      "The compact is removed for subsequent handling or densification."
+    ],
+    "materials": [
+      "Metal powders",
+      "Ceramic powders"
+    ],
+    "uses": [
+      "Powder blanks",
+      "Ceramic preforms"
+    ],
+    "diagram": {
+      "shapes": [
+        "<path d=\"M 503 307 V 564 A 199 52 0 0 0 901 564 V 307 Z\" fill=\"#85919c\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+        "<ellipse cx=\"702\" cy=\"307\" rx=\"199\" ry=\"52\" fill=\"#dbe3eb\" stroke=\"#293f53\" stroke-width=\"3\"/>",
+        "<rect x=\"525\" y=\"313\" width=\"356\" height=\"212\" rx=\"4\" fill=\"#789bb9\" stroke=\"#293f53\" stroke-width=\"3\"/>",
+        "<path d=\"M 658 353 Q 700 318 745 351 L 776 390 L 767 465 Q 701 511 642 469 L 624 395 Z\" fill=\"#eef3f7\" stroke=\"#293f53\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+        "<ellipse cx=\"662\" cy=\"380\" rx=\"4\" ry=\"4\" fill=\"#a9b4bf\" stroke=\"#293f53\" stroke-width=\"1\"/>",
+        "<ellipse cx=\"682\" cy=\"380\" rx=\"4\" ry=\"4\" fill=\"#a9b4bf\" stroke=\"#293f53\" stroke-width=\"1\"/>",
+        "<ellipse cx=\"702\" cy=\"380\" rx=\"4\" ry=\"4\" fill=\"#a9b4bf\" stroke=\"#293f53\" stroke-width=\"1\"/>",
+        "<ellipse cx=\"722\" cy=\"380\" rx=\"4\" ry=\"4\" fill=\"#a9b4bf\" stroke=\"#293f53\" stroke-width=\"1\"/>",
+        "<ellipse cx=\"742\" cy=\"380\" rx=\"4\" ry=\"4\" fill=\"#a9b4bf\" stroke=\"#293f53\" stroke-width=\"1\"/>",
+        "<ellipse cx=\"662\" cy=\"402\" rx=\"4\" ry=\"4\" fill=\"#a9b4bf\" stroke=\"#293f53\" stroke-width=\"1\"/>",
+        "<ellipse cx=\"682\" cy=\"402\" rx=\"4\" ry=\"4\" fill=\"#a9b4bf\" stroke=\"#293f53\" stroke-width=\"1\"/>",
+        "<ellipse cx=\"702\" cy=\"402\" rx=\"4\" ry=\"4\" fill=\"#a9b4bf\" stroke=\"#293f53\" stroke-width=\"1\"/>",
+        "<ellipse cx=\"722\" cy=\"402\" rx=\"4\" ry=\"4\" fill=\"#a9b4bf\" stroke=\"#293f53\" stroke-width=\"1\"/>",
+        "<ellipse cx=\"742\" cy=\"402\" rx=\"4\" ry=\"4\" fill=\"#a9b4bf\" stroke=\"#293f53\" stroke-width=\"1\"/>",
+        "<ellipse cx=\"662\" cy=\"424\" rx=\"4\" ry=\"4\" fill=\"#a9b4bf\" stroke=\"#293f53\" stroke-width=\"1\"/>",
+        "<ellipse cx=\"682\" cy=\"424\" rx=\"4\" ry=\"4\" fill=\"#a9b4bf\" stroke=\"#293f53\" stroke-width=\"1\"/>",
+        "<ellipse cx=\"702\" cy=\"424\" rx=\"4\" ry=\"4\" fill=\"#a9b4bf\" stroke=\"#293f53\" stroke-width=\"1\"/>",
+        "<ellipse cx=\"722\" cy=\"424\" rx=\"4\" ry=\"4\" fill=\"#a9b4bf\" stroke=\"#293f53\" stroke-width=\"1\"/>",
+        "<ellipse cx=\"742\" cy=\"424\" rx=\"4\" ry=\"4\" fill=\"#a9b4bf\" stroke=\"#293f53\" stroke-width=\"1\"/>",
+        "<ellipse cx=\"662\" cy=\"446\" rx=\"4\" ry=\"4\" fill=\"#a9b4bf\" stroke=\"#293f53\" stroke-width=\"1\"/>",
+        "<ellipse cx=\"682\" cy=\"446\" rx=\"4\" ry=\"4\" fill=\"#a9b4bf\" stroke=\"#293f53\" stroke-width=\"1\"/>",
+        "<ellipse cx=\"702\" cy=\"446\" rx=\"4\" ry=\"4\" fill=\"#a9b4bf\" stroke=\"#293f53\" stroke-width=\"1\"/>",
+        "<ellipse cx=\"722\" cy=\"446\" rx=\"4\" ry=\"4\" fill=\"#a9b4bf\" stroke=\"#293f53\" stroke-width=\"1\"/>",
+        "<ellipse cx=\"742\" cy=\"446\" rx=\"4\" ry=\"4\" fill=\"#a9b4bf\" stroke=\"#293f53\" stroke-width=\"1\"/>",
+        "<ellipse cx=\"662\" cy=\"468\" rx=\"4\" ry=\"4\" fill=\"#a9b4bf\" stroke=\"#293f53\" stroke-width=\"1\"/>",
+        "<line x1=\"544\" y1=\"408\" x2=\"618\" y2=\"408\" stroke=\"#5c7896\" stroke-width=\"4\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"618,408 601.8020340808694,417.93105734968253 601.8020340808694,398.06894265031747\" fill=\"#5c7896\" stroke=\"#293f53\" stroke-width=\"1\" stroke-linejoin=\"round\"/>",
+        "<line x1=\"849\" y1=\"409\" x2=\"781\" y2=\"409\" stroke=\"#5c7896\" stroke-width=\"4\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"781,409 797.1979659191306,399.06894265031747 797.1979659191306,418.93105734968253\" fill=\"#5c7896\" stroke=\"#293f53\" stroke-width=\"1\" stroke-linejoin=\"round\"/>",
+        "<line x1=\"705\" y1=\"516\" x2=\"705\" y2=\"479\" stroke=\"#5c7896\" stroke-width=\"4\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"705,479 714.9310573496825,495.19796591913064 695.0689426503175,495.19796591913064\" fill=\"#5c7896\" stroke=\"#293f53\" stroke-width=\"1\" stroke-linejoin=\"round\"/>",
+        "<line x1=\"705\" y1=\"324\" x2=\"705\" y2=\"348\" stroke=\"#5c7896\" stroke-width=\"4\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"705,348 695.0689426503175,331.80203408086936 714.9310573496825,331.80203408086936\" fill=\"#5c7896\" stroke=\"#293f53\" stroke-width=\"1\" stroke-linejoin=\"round\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Vessel cutaway",
+          "x": 228,
+          "y": 249,
+          "tx": 524,
+          "ty": 320
+        },
+        {
+          "text": "Pressure medium",
+          "x": 200,
+          "y": 503,
+          "tx": 551,
+          "ty": 472
+        },
+        {
+          "text": "Flexible powder enclosure",
+          "x": 922,
+          "y": 282,
+          "tx": 759,
+          "ty": 364
+        },
+        {
+          "text": "Pressure acts around it",
+          "x": 934,
+          "y": 533,
+          "tx": 813,
+          "ty": 407
+        }
+      ]
+    }
+  },
+  {
+    "name": "No-Bake Sand Casting",
+    "slug": "no-bake-sand-casting",
+    "family": "Casting",
+    "group": "Consolidation",
+    "overview": "No-bake sand casting uses a sand mold that sets with a binder without a separate mold-baking step. The process suits castings whose geometry is formed in two mold halves or with removable cores.",
+    "steps": [
+      "Prepared molding sand is formed around a pattern and allowed to set.",
+      "The pattern is withdrawn and the mold is assembled around the cavity.",
+      "Metal fills the cavity and is released after solidification."
+    ],
+    "materials": [
+      "Cast iron alloys",
+      "Cast steel alloys",
+      "Aluminum alloys"
+    ],
+    "uses": [
+      "Pump housings",
+      "Machine bases"
+    ],
+    "diagram": {
+      "shapes": [
+        "<polygon points=\"369,363 443,326 1021,326 947,363\" fill=\"#dbe3eb\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"947,363 1021,326 1021,421 947,458\" fill=\"#85919c\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<rect x=\"369\" y=\"363\" width=\"578\" height=\"95\" rx=\"4\" fill=\"#d8d5ca\" stroke=\"#293f53\" stroke-width=\"3\"/>",
+        "<polygon points=\"369,477 443,440 1021,440 947,477\" fill=\"#dbe3eb\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"947,477 1021,440 1021,535 947,572\" fill=\"#85919c\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<rect x=\"369\" y=\"477\" width=\"578\" height=\"95\" rx=\"4\" fill=\"#d8d5ca\" stroke=\"#293f53\" stroke-width=\"3\"/>",
+        "<polygon points=\"414,437 878,437 842,501 437,501\" fill=\"#eef3f7\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<path d=\"M 577 440 H 639 L 672 460 H 746 L 790 493 H 537 Z\" fill=\"#789bb9\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+        "<path d=\"M 569 358 H 596 L 590 435 H 576 Z\" fill=\"#5c7896\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+        "<line x1=\"583\" y1=\"260\" x2=\"583\" y2=\"355\" stroke=\"#5c7896\" stroke-width=\"4\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"583,355 573.0689426503175,338.80203408086936 592.9310573496825,338.80203408086936\" fill=\"#5c7896\" stroke=\"#293f53\" stroke-width=\"1\" stroke-linejoin=\"round\"/>",
+        "<line x1=\"369\" y1=\"465\" x2=\"945\" y2=\"465\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linecap=\"round\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Set sand mold halves",
+          "x": 192,
+          "y": 312,
+          "tx": 450,
+          "ty": 399
+        },
+        {
+          "text": "Pouring channel",
+          "x": 618,
+          "y": 252,
+          "tx": 582,
+          "ty": 392
+        },
+        {
+          "text": "Pattern-shaped cavity",
+          "x": 952,
+          "y": 390,
+          "tx": 741,
+          "ty": 467
+        },
+        {
+          "text": "Parting plane",
+          "x": 997,
+          "y": 559,
+          "tx": 921,
+          "ty": 466
+        }
+      ]
+    }
+  },
+  {
+    "name": "Permanent Mold Casting",
+    "slug": "permanent-mold-casting",
+    "family": "Casting",
+    "group": "Consolidation",
+    "overview": "Permanent mold casting forms a part in a reusable mold. In the gravity-fed arrangement shown, molten metal enters through a channel into the closed cavity.",
+    "steps": [
+      "Reusable mold halves are closed.",
+      "The material enters the cavity through a feed path.",
+      "The solid casting is removed and the mold can be used again."
+    ],
+    "materials": [
+      "Aluminum casting alloys",
+      "Suitable copper alloys",
+      "Magnesium casting alloys"
+    ],
+    "uses": [
+      "Housings",
+      "Wheels"
+    ],
+    "diagram": {
+      "shapes": [
+        "<polygon points=\"419,328 488,293.5 1001,293.5 932,328\" fill=\"#dbe3eb\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"932,328 1001,293.5 1001,523.5 932,558\" fill=\"#85919c\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<rect x=\"419\" y=\"328\" width=\"513\" height=\"230\" rx=\"4\" fill=\"#a9b4bf\" stroke=\"#293f53\" stroke-width=\"3\"/>",
+        "<rect x=\"449\" y=\"352\" width=\"202\" height=\"171\" rx=\"4\" fill=\"#dbe3eb\" stroke=\"#293f53\" stroke-width=\"3\"/>",
+        "<rect x=\"669\" y=\"352\" width=\"229\" height=\"171\" rx=\"4\" fill=\"#dbe3eb\" stroke=\"#293f53\" stroke-width=\"3\"/>",
+        "<line x1=\"659\" y1=\"330\" x2=\"659\" y2=\"553\" stroke=\"#293f53\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<path d=\"M 620 338 H 649 V 406 H 688 L 784 433 L 777 473 H 649 L 618 431 Z\" fill=\"#789bb9\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+        "<line x1=\"633\" y1=\"246\" x2=\"633\" y2=\"335\" stroke=\"#5c7896\" stroke-width=\"4\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"633,335 623.0689426503175,318.80203408086936 642.9310573496825,318.80203408086936\" fill=\"#5c7896\" stroke=\"#293f53\" stroke-width=\"1\" stroke-linejoin=\"round\"/>",
+        "<path d=\"M 458 380 V 395 A 26 15 0 0 0 510 395 V 380 Z\" fill=\"#5c7896\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+        "<ellipse cx=\"484\" cy=\"380\" rx=\"26\" ry=\"15\" fill=\"#dbe3eb\" stroke=\"#293f53\" stroke-width=\"3\"/>",
+        "<path d=\"M 822 380 V 395 A 26 15 0 0 0 874 395 V 380 Z\" fill=\"#5c7896\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+        "<ellipse cx=\"848\" cy=\"380\" rx=\"26\" ry=\"15\" fill=\"#dbe3eb\" stroke=\"#293f53\" stroke-width=\"3\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Reusable metal mold",
+          "x": 171,
+          "y": 295,
+          "tx": 478,
+          "ty": 348
+        },
+        {
+          "text": "Gravity feed channel",
+          "x": 704,
+          "y": 241,
+          "tx": 640,
+          "ty": 369
+        },
+        {
+          "text": "Casting cavity",
+          "x": 926,
+          "y": 452,
+          "tx": 753,
+          "ty": 453
+        },
+        {
+          "text": "Mold parting surface",
+          "x": 704,
+          "y": 609,
+          "tx": 661,
+          "ty": 539
+        }
+      ]
+    }
+  },
+  {
+    "name": "Plaster Mold Casting",
+    "slug": "plaster-mold-casting",
+    "family": "Casting",
+    "group": "Consolidation",
+    "overview": "Plaster mold casting uses a sacrificial gypsum-based mold. Its cavity can capture small details, while the mold material limits the classes of metals normally used.",
+    "steps": [
+      "A pattern defines the cavity in the plaster mold.",
+      "The mold is prepared, closed and filled.",
+      "The plaster is broken away after the casting has solidified."
+    ],
+    "materials": [
+      "Aluminum casting alloys",
+      "Zinc casting alloys",
+      "Other suitable nonferrous alloys"
+    ],
+    "uses": [
+      "Detailed covers",
+      "Small ornamental castings"
+    ],
+    "diagram": {
+      "shapes": [
+        "<polygon points=\"387,372 461,335 979,335 905,372\" fill=\"#dbe3eb\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"905,372 979,335 979,430 905,467\" fill=\"#85919c\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<rect x=\"387\" y=\"372\" width=\"518\" height=\"95\" rx=\"4\" fill=\"#dbe3eb\" stroke=\"#293f53\" stroke-width=\"3\"/>",
+        "<polygon points=\"387,488 461,451 979,451 905,488\" fill=\"#dbe3eb\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"905,488 979,451 979,546 905,583\" fill=\"#85919c\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<rect x=\"387\" y=\"488\" width=\"518\" height=\"95\" rx=\"4\" fill=\"#dbe3eb\" stroke=\"#293f53\" stroke-width=\"3\"/>",
+        "<path d=\"M 570 394 H 600 L 597 467 L 669 476 L 727 454 L 779 473 L 770 507 L 681 509 L 612 495 L 572 500 Z\" fill=\"#789bb9\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+        "<line x1=\"416\" y1=\"547\" x2=\"426\" y2=\"533\" stroke=\"#85919c\" stroke-width=\"2\" stroke-linecap=\"round\"/>",
+        "<line x1=\"449\" y1=\"547\" x2=\"459\" y2=\"533\" stroke=\"#85919c\" stroke-width=\"2\" stroke-linecap=\"round\"/>",
+        "<line x1=\"482\" y1=\"547\" x2=\"492\" y2=\"533\" stroke=\"#85919c\" stroke-width=\"2\" stroke-linecap=\"round\"/>",
+        "<line x1=\"515\" y1=\"547\" x2=\"525\" y2=\"533\" stroke=\"#85919c\" stroke-width=\"2\" stroke-linecap=\"round\"/>",
+        "<line x1=\"548\" y1=\"547\" x2=\"558\" y2=\"533\" stroke=\"#85919c\" stroke-width=\"2\" stroke-linecap=\"round\"/>",
+        "<line x1=\"581\" y1=\"547\" x2=\"591\" y2=\"533\" stroke=\"#85919c\" stroke-width=\"2\" stroke-linecap=\"round\"/>",
+        "<line x1=\"614\" y1=\"547\" x2=\"624\" y2=\"533\" stroke=\"#85919c\" stroke-width=\"2\" stroke-linecap=\"round\"/>",
+        "<line x1=\"647\" y1=\"547\" x2=\"657\" y2=\"533\" stroke=\"#85919c\" stroke-width=\"2\" stroke-linecap=\"round\"/>",
+        "<line x1=\"680\" y1=\"547\" x2=\"690\" y2=\"533\" stroke=\"#85919c\" stroke-width=\"2\" stroke-linecap=\"round\"/>",
+        "<line x1=\"713\" y1=\"547\" x2=\"723\" y2=\"533\" stroke=\"#85919c\" stroke-width=\"2\" stroke-linecap=\"round\"/>",
+        "<line x1=\"587\" y1=\"267\" x2=\"587\" y2=\"356\" stroke=\"#5c7896\" stroke-width=\"4\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"587,356 577.0689426503175,339.80203408086936 596.9310573496825,339.80203408086936\" fill=\"#5c7896\" stroke=\"#293f53\" stroke-width=\"1\" stroke-linejoin=\"round\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Sacrificial plaster",
+          "x": 175,
+          "y": 326,
+          "tx": 473,
+          "ty": 393
+        },
+        {
+          "text": "Inlet",
+          "x": 651,
+          "y": 255,
+          "tx": 586,
+          "ty": 382
+        },
+        {
+          "text": "Fine molded features",
+          "x": 940,
+          "y": 456,
+          "tx": 724,
+          "ty": 470
+        },
+        {
+          "text": "Break-away mold",
+          "x": 945,
+          "y": 570,
+          "tx": 856,
+          "ty": 544
+        }
+      ]
+    }
+  },
+  {
+    "name": "Rotational Molding",
+    "slug": "rotational-molding",
+    "family": "Casting",
+    "group": "Consolidation",
+    "overview": "Rotational molding spreads softened polymer around the inside of a hollow mold as the mold turns about two axes. The polymer hardens as a hollow shell, commonly without a longitudinal seam.",
+    "steps": [
+      "Polymer is placed in a hollow mold.",
+      "The mold rotates about two axes while the polymer coats its inner walls.",
+      "The hollow molding is cooled and removed."
+    ],
+    "materials": [
+      "Polyethylene",
+      "Other rotomolding grades"
+    ],
+    "uses": [
+      "Storage tanks",
+      "Hollow equipment housings"
+    ],
+    "diagram": {
+      "shapes": [
+        "<polygon points=\"483,369 774,282 967,325 676,417\" fill=\"#dbe3eb\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"676,417 967,325 967,512 677,603\" fill=\"#85919c\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"483,369 676,417 677,603 483,552\" fill=\"#a9b4bf\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"518,405 646,442 646,552 518,519\" fill=\"#eef3f7\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"518,495 615,531 646,526 646,552 518,519\" fill=\"#789bb9\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<line x1=\"340\" y1=\"468\" x2=\"505\" y2=\"468\" stroke=\"#293f53\" stroke-width=\"18\" stroke-linecap=\"round\"/>",
+        "<line x1=\"966\" y1=\"431\" x2=\"1065\" y2=\"401\" stroke=\"#293f53\" stroke-width=\"16\" stroke-linecap=\"round\"/>",
+        "<path d=\"M 375 375 C 288 450 293 515 357 553\" fill=\"none\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+        "<line x1=\"325\" y1=\"525\" x2=\"361\" y2=\"559\" stroke=\"#5c7896\" stroke-width=\"4\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"361,559 342.4049680487341,555.0981047257264 356.0427634157427,540.6580861018349\" fill=\"#5c7896\" stroke=\"#293f53\" stroke-width=\"1\" stroke-linejoin=\"round\"/>",
+        "<path d=\"M 641 257 C 727 206 839 210 919 244\" fill=\"none\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+        "<line x1=\"898\" y1=\"232\" x2=\"942\" y2=\"254\" stroke=\"#5c7896\" stroke-width=\"4\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"942,254 923.0707949785718,255.63865715045543 931.9534027075074,237.8734416925842\" fill=\"#5c7896\" stroke=\"#293f53\" stroke-width=\"1\" stroke-linejoin=\"round\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Hollow mold",
+          "x": 196,
+          "y": 293,
+          "tx": 522,
+          "ty": 377
+        },
+        {
+          "text": "Polymer layer",
+          "x": 198,
+          "y": 605,
+          "tx": 580,
+          "ty": 528
+        },
+        {
+          "text": "Second rotation axis",
+          "x": 1000,
+          "y": 208,
+          "tx": 934,
+          "ty": 252
+        },
+        {
+          "text": "Support shaft",
+          "x": 1059,
+          "y": 542,
+          "tx": 1008,
+          "ty": 416
+        }
+      ]
+    }
+  },
+  {
+    "name": "Shell Mold Casting",
+    "slug": "shell-mold-casting",
+    "family": "Casting",
+    "group": "Consolidation",
+    "overview": "Shell mold casting uses thin, rigid sand shells formed against a pattern. The assembled shells define the casting surface and are discarded after the metal solidifies.",
+    "steps": [
+      "A thin sand shell is formed against the pattern surface.",
+      "Shell halves are stripped from the pattern and assembled.",
+      "Metal fills the cavity and the shell is removed after solidification."
+    ],
+    "materials": [
+      "Cast iron alloys",
+      "Steel alloys",
+      "Suitable aluminum alloys"
+    ],
+    "uses": [
+      "Precision small housings",
+      "Flanges"
+    ],
+    "diagram": {
+      "shapes": [
+        "<polygon points=\"451,347 499,313 751,328 825,384 861,500 817,538 532,525 478,462\" fill=\"#a9b4bf\" stroke=\"#293f53\" stroke-width=\"5\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"476,355 517,340 741,353 801,400 836,488 805,514 546,503 503,451\" fill=\"#eef3f7\" stroke=\"#293f53\" stroke-width=\"4\" stroke-linejoin=\"round\"/>",
+        "<path d=\"M 590 338 V 399 L 658 420 H 743 L 783 462 H 558 L 582 418 V 341 Z\" fill=\"#789bb9\" stroke=\"#293f53\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+        "<path d=\"M 502 474 L 816 489\" fill=\"none\" stroke=\"#293f53\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+        "<line x1=\"506\" y1=\"497\" x2=\"522\" y2=\"486\" stroke=\"#85919c\" stroke-width=\"2\" stroke-linecap=\"round\"/>",
+        "<line x1=\"532\" y1=\"506\" x2=\"547\" y2=\"495\" stroke=\"#85919c\" stroke-width=\"2\" stroke-linecap=\"round\"/>",
+        "<line x1=\"587\" y1=\"247\" x2=\"587\" y2=\"331\" stroke=\"#5c7896\" stroke-width=\"4\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"587,331 577.0689426503175,314.80203408086936 596.9310573496825,314.80203408086936\" fill=\"#5c7896\" stroke=\"#293f53\" stroke-width=\"1\" stroke-linejoin=\"round\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Thin sand shell",
+          "x": 144,
+          "y": 308,
+          "tx": 496,
+          "ty": 353
+        },
+        {
+          "text": "Feed channel",
+          "x": 640,
+          "y": 238,
+          "tx": 590,
+          "ty": 373
+        },
+        {
+          "text": "Casting cavity",
+          "x": 925,
+          "y": 411,
+          "tx": 713,
+          "ty": 447
+        },
+        {
+          "text": "Shell-half joint",
+          "x": 926,
+          "y": 573,
+          "tx": 779,
+          "ty": 486
+        }
+      ]
+    }
+  },
+  {
+    "name": "Thermoform Molding",
+    "slug": "thermoform-molding",
+    "family": "Forming",
+    "group": "Consolidation",
+    "overview": "Thermoform molding shapes a softened sheet against a mold. In the vacuum-forming example, air drawn from behind the sheet moves it into the contour.",
+    "steps": [
+      "A sheet is clamped and softened.",
+      "The sheet conforms to the mold through a pressure difference or mechanical assistance.",
+      "The shaped sheet cools and its edge is trimmed."
+    ],
+    "materials": [
+      "PET sheet",
+      "ABS sheet",
+      "Polystyrene sheet"
+    ],
+    "uses": [
+      "Packaging trays",
+      "Interior liners"
+    ],
+    "diagram": {
+      "shapes": [
+        "<polygon points=\"384,494 440,466 970,466 914,494\" fill=\"#dbe3eb\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"914,494 970,466 970,549 914,577\" fill=\"#85919c\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<rect x=\"384\" y=\"494\" width=\"530\" height=\"83\" rx=\"4\" fill=\"#a9b4bf\" stroke=\"#293f53\" stroke-width=\"3\"/>",
+        "<polygon points=\"496,486 553,429 723,429 793,485 681,515 572,514\" fill=\"#85919c\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<path d=\"M 364 400 H 508 L 552 466 L 718 466 L 778 400 H 931 L 931 416 H 791 L 735 483 L 540 483 L 496 416 H 364 Z\" fill=\"#789bb9\" stroke=\"#293f53\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+        "<rect x=\"343\" y=\"382\" width=\"66\" height=\"55\" rx=\"4\" fill=\"#34495d\" stroke=\"#293f53\" stroke-width=\"3\"/>",
+        "<rect x=\"886\" y=\"382\" width=\"66\" height=\"55\" rx=\"4\" fill=\"#34495d\" stroke=\"#293f53\" stroke-width=\"3\"/>",
+        "<line x1=\"560\" y1=\"308\" x2=\"560\" y2=\"385\" stroke=\"#5c7896\" stroke-width=\"4\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"560,385 550.0689426503175,368.80203408086936 569.9310573496825,368.80203408086936\" fill=\"#5c7896\" stroke=\"#293f53\" stroke-width=\"1\" stroke-linejoin=\"round\"/>",
+        "<line x1=\"625\" y1=\"308\" x2=\"625\" y2=\"385\" stroke=\"#5c7896\" stroke-width=\"4\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"625,385 615.0689426503175,368.80203408086936 634.9310573496825,368.80203408086936\" fill=\"#5c7896\" stroke=\"#293f53\" stroke-width=\"1\" stroke-linejoin=\"round\"/>",
+        "<line x1=\"690\" y1=\"308\" x2=\"690\" y2=\"385\" stroke=\"#5c7896\" stroke-width=\"4\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"690,385 680.0689426503175,368.80203408086936 699.9310573496825,368.80203408086936\" fill=\"#5c7896\" stroke=\"#293f53\" stroke-width=\"1\" stroke-linejoin=\"round\"/>",
+        "<line x1=\"640\" y1=\"525\" x2=\"640\" y2=\"575\" stroke=\"#5c7896\" stroke-width=\"4\" stroke-linecap=\"round\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Clamped sheet",
+          "x": 150,
+          "y": 356,
+          "tx": 437,
+          "ty": 404
+        },
+        {
+          "text": "Vacuum forming motion",
+          "x": 477,
+          "y": 234,
+          "tx": 627,
+          "ty": 366
+        },
+        {
+          "text": "Contoured mold",
+          "x": 977,
+          "y": 442,
+          "tx": 737,
+          "ty": 482
+        },
+        {
+          "text": "Air outlet",
+          "x": 744,
+          "y": 629,
+          "tx": 644,
+          "ty": 567
+        }
+      ]
+    }
+  },
+  {
+    "name": "Transfer Molding",
+    "slug": "transfer-molding",
+    "family": "Casting",
+    "group": "Consolidation",
+    "overview": "Transfer molding uses a plunger to move molding material from a separate chamber into a closed cavity. The arrangement can fill intricate features or surround inserts while the mold stays closed.",
+    "steps": [
+      "Material is loaded into a separate transfer chamber.",
+      "A plunger moves it through a feed path into the cavity.",
+      "The molded product is removed after the material has set."
+    ],
+    "materials": [
+      "Thermoset molding compounds",
+      "Suitable elastomers"
+    ],
+    "uses": [
+      "Insulating components",
+      "Overmolded inserts"
+    ],
+    "diagram": {
+      "shapes": [
+        "<polygon points=\"478,392 547,357.5 987,357.5 918,392\" fill=\"#dbe3eb\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<polygon points=\"918,392 987,357.5 987,530.5 918,565\" fill=\"#85919c\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<rect x=\"478\" y=\"392\" width=\"440\" height=\"173\" rx=\"4\" fill=\"#a9b4bf\" stroke=\"#293f53\" stroke-width=\"3\"/>",
+        "<rect x=\"584\" y=\"322\" width=\"180\" height=\"95\" rx=\"4\" fill=\"#dbe3eb\" stroke=\"#293f53\" stroke-width=\"3\"/>",
+        "<rect x=\"617\" y=\"278\" width=\"113\" height=\"69\" rx=\"4\" fill=\"#85919c\" stroke=\"#293f53\" stroke-width=\"3\"/>",
+        "<polygon points=\"631,345 714,345 714,407 687,430 687,459 760,464 798,493 758,525 622,524 594,491 630,461 657,458 657,428 631,408\" fill=\"#789bb9\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+        "<line x1=\"476\" y1=\"479\" x2=\"920\" y2=\"479\" stroke=\"#293f53\" stroke-width=\"3\" stroke-linecap=\"round\"/>",
+        "<line x1=\"672\" y1=\"212\" x2=\"672\" y2=\"274\" stroke=\"#5c7896\" stroke-width=\"4\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"672,274 662.0689426503175,257.80203408086936 681.9310573496825,257.80203408086936\" fill=\"#5c7896\" stroke=\"#293f53\" stroke-width=\"1\" stroke-linejoin=\"round\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Transfer plunger",
+          "x": 255,
+          "y": 246,
+          "tx": 652,
+          "ty": 297
+        },
+        {
+          "text": "Separate material chamber",
+          "x": 182,
+          "y": 374,
+          "tx": 592,
+          "ty": 361
+        },
+        {
+          "text": "Feed path into cavity",
+          "x": 873,
+          "y": 331,
+          "tx": 665,
+          "ty": 432
+        },
+        {
+          "text": "Molded part cavity",
+          "x": 955,
+          "y": 536,
+          "tx": 765,
+          "ty": 495
+        }
+      ]
+    }
+  }
+]

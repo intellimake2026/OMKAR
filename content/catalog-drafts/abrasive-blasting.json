@@ -1,0 +1,69 @@
+[
+  {
+    "name": "Sand Blasting",
+    "slug": "sand-blasting",
+    "family": "Surface Engineering & Finishing",
+    "group": "Mechanical Reduction",
+    "overview": "Sand blasting is a historical name for abrasive blasting: a gas stream carries fine abrasive particles onto a surface to remove deposits or change its texture. Modern systems may use non-sand media selected for the surface.",
+    "steps": [
+      "The part is supported inside a blast enclosure.",
+      "A nozzle directs an abrasive stream at the exposed surface.",
+      "The treated part is removed and checked for the intended surface condition."
+    ],
+    "materials": [
+      "Steel",
+      "Cast irons",
+      "Suitable aluminum alloys"
+    ],
+    "uses": [
+      "Removing surface deposits",
+      "Preparing metal surfaces for coating"
+    ],
+    "diagram": {
+      "shapes": [
+        "<polygon points=\"370,293 454,241 994,241 910,293\" class=\"steel-light\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"910,293 994,241 994,557 910,610\" class=\"steel-dark\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"370\" y=\"293\" width=\"540\" height=\"317\" rx=\"7\" class=\"steel\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"404\" y=\"325\" width=\"471\" height=\"249\" rx=\"8\" fill=\"#ffffff\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"607,500 679,458 818,479 747,521\" class=\"steel-dark\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"607,500 747,521 747,544 607,522\" class=\"steel-light\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"747,521 818,479 818,502 747,544\" class=\"steel\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<path d=\"M435 352 C475 347 487 364 514 382\" fill=\"none\" stroke=\"#34495d\" stroke-width=\"14\"/>",
+        "<polygon points=\"510,369 568,402 551,426 496,390\" class=\"blue\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<path d=\"M562 412 L711 477 M564 411 L681 453 M560 419 L686 486\" fill=\"none\" stroke=\"#5c7896\" stroke-width=\"3\" stroke-dasharray=\"4 10\"/>",
+        "<path d=\"M675 460 L706 477\" class=\"motion\" />",
+        "<line x1=\"462\" y1=\"560\" x2=\"839\" y2=\"560\" stroke=\"#34495d\" stroke-width=\"4\" />"
+      ],
+      "labels": [
+        {
+          "text": "Blast enclosure",
+          "x": 153,
+          "y": 256,
+          "tx": 424,
+          "ty": 285
+        },
+        {
+          "text": "Abrasive nozzle",
+          "x": 135,
+          "y": 398,
+          "tx": 532,
+          "ty": 385
+        },
+        {
+          "text": "Particle stream",
+          "x": 948,
+          "y": 351,
+          "tx": 632,
+          "ty": 451
+        },
+        {
+          "text": "Workpiece",
+          "x": 960,
+          "y": 596,
+          "tx": 748,
+          "ty": 503
+        }
+      ]
+    }
+  }
+]

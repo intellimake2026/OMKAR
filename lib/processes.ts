@@ -168,7 +168,9 @@ const proposedBookProcesses: Process[] = (bookCatalog as BookProcess[]).map(row 
   slug: row.slug, name: row.name, family: row.family, group: row.group,
   summary: row.summary, description: row.description,
   materials: row.materials, applications: row.applications,
-  characteristics: [], features: [], related: [],
+  characteristics: originalProcesses.find(p => p.slug === row.slug)?.characteristics ?? [],
+  features: originalProcesses.find(p => p.slug === row.slug)?.features ?? [],
+  related: originalProcesses.find(p => p.slug === row.slug)?.related ?? [],
   accent: "#7896aa", icon: row.name[0], status: "Proposed",
   bundledMarkdown: row.markdown, sourceFile: row.name + " (OMKAR original educational profile)",
   images: [{
@@ -179,5 +181,6 @@ const proposedBookProcesses: Process[] = (bookCatalog as BookProcess[]).map(row 
 
 export const processes: Process[] = [
   ...(importedCatalog as Process[]), ...proposedBookProcesses,
-  ...originalProcesses.filter(p => !importedCatalog.some(i => i.slug === p.slug)),
+  ...originalProcesses.filter(p => !importedCatalog.some(i => i.slug === p.slug)
+    && !proposedBookProcesses.some(i => i.slug === p.slug)),
 ];

@@ -1,0 +1,1148 @@
+[
+  {
+    "name": "Electron Beam Welding",
+    "slug": "electron-beam-welding",
+    "family": "Joining",
+    "group": "Thermal Joining",
+    "overview": "A concentrated electron beam supplies the heat that fuses a seam. An electron gun and its focusing system sit above the joint. In the common chamber-based arrangement, removing most of the air limits scattering along the beam path.",
+    "steps": [
+      "Components are held with the seam under the electron gun.",
+      "The focused electrons deposit energy in the seam and create a local pool of molten metal.",
+      "The pool solidifies behind the moving beam or workpiece."
+    ],
+    "materials": [
+      "Steels",
+      "Titanium alloys",
+      "Nickel alloys"
+    ],
+    "uses": [
+      "Precision instrument housings",
+      "Hermetic metal assemblies"
+    ],
+    "diagram": {
+      "shapes": [
+        "<ellipse cx=\"744\" cy=\"615\" rx=\"391\" ry=\"33\" fill=\"#dce4eb\" stroke=\"none\" stroke-width=\"2\"/>",
+        "<polygon points=\"322,544 322,195 1032,195 1100,241 1100,566 1018,610 386,610\" fill=\"#ced9e3\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<rect x=\"345\" y=\"219\" width=\"666\" height=\"346\" rx=\"0\" fill=\"#e8eef3\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<line x1=\"1011\" y1=\"219\" x2=\"1099\" y2=\"242\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<line x1=\"1011\" y1=\"565\" x2=\"1099\" y2=\"565\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<polygon points=\"421,503 488,469.5 974,469.5 907,503\" fill=\"#aab8c4\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<rect x=\"421\" y=\"503\" width=\"486\" height=\"27\" rx=\"0\" fill=\"#aab8c4\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<polygon points=\"907,503 974,469.5 974,496.5 907,530\" fill=\"#8297aa\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<polygon points=\"461,457 541,417 915,417 835,457\" fill=\"#ced9e3\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<rect x=\"461\" y=\"457\" width=\"374\" height=\"38\" rx=\"0\" fill=\"#aab8c4\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<polygon points=\"835,457 915,417 915,455 835,495\" fill=\"#8297aa\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<path d=\"M651 457 L733 417\" fill=\"#607f9d\" stroke=\"#233443\" stroke-width=\"5\"/>",
+        "<path d=\"M642 246 V341 Q695 361 748 341 V246 Z\" fill=\"#607f9d\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<ellipse cx=\"695\" cy=\"246\" rx=\"53\" ry=\"13\" fill=\"#e8eef3\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<line x1=\"695\" y1=\"341\" x2=\"695\" y2=\"434\" stroke=\"#607f9d\" stroke-width=\"8\"/>",
+        "<line x1=\"695\" y1=\"343\" x2=\"695\" y2=\"434\" stroke=\"#e8eef3\" stroke-width=\"2\"/>",
+        "<ellipse cx=\"695\" cy=\"434\" rx=\"25\" ry=\"8\" fill=\"#607f9d\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<circle cx=\"1036\" cy=\"368\" r=\"25\" fill=\"#aab8c4\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<circle cx=\"1036\" cy=\"368\" r=\"12\" fill=\"#e8eef3\" stroke=\"#354a5e\" stroke-width=\"2\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Vacuum chamber",
+          "x": 238,
+          "y": 211,
+          "tx": 345,
+          "ty": 241
+        },
+        {
+          "text": "Electron gun",
+          "x": 840,
+          "y": 193,
+          "tx": 730,
+          "ty": 260
+        },
+        {
+          "text": "Focused beam",
+          "x": 915,
+          "y": 359,
+          "tx": 697,
+          "ty": 382
+        },
+        {
+          "text": "Clamped workpiece",
+          "x": 246,
+          "y": 617,
+          "tx": 470,
+          "ty": 484
+        },
+        {
+          "text": "Weld seam",
+          "x": 916,
+          "y": 565,
+          "tx": 688,
+          "ty": 442
+        }
+      ]
+    }
+  },
+  {
+    "name": "Furnace Brazing",
+    "slug": "furnace-brazing",
+    "family": "Joining",
+    "group": "Thermal Joining",
+    "overview": "Furnace brazing heats an assembled joint as a unit. A prepared filler melts and spreads through the narrow clearance, while the pieces retain their shape and remain solid. Several joints can be brazed in the same furnace cycle.",
+    "steps": [
+      "Parts and the braze filler are supported together in the heated enclosure.",
+      "The filler becomes liquid and wets mating surfaces in the joint clearance.",
+      "The filler solidifies as the assembled pieces cool."
+    ],
+    "materials": [
+      "Stainless steels",
+      "Copper alloys",
+      "Compatible aluminum alloys"
+    ],
+    "uses": [
+      "Heat exchangers",
+      "Multi-joint metal assemblies"
+    ],
+    "diagram": {
+      "shapes": [
+        "<ellipse cx=\"744\" cy=\"615\" rx=\"391\" ry=\"33\" fill=\"#dce4eb\" stroke=\"none\" stroke-width=\"2\"/>",
+        "<polygon points=\"369,521 369,248 976,248 1065,203 1065,471 977,529\" fill=\"#8297aa\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<rect x=\"386\" y=\"265\" width=\"568\" height=\"268\" rx=\"0\" fill=\"#ced9e3\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<rect x=\"423\" y=\"287\" width=\"490\" height=\"209\" rx=\"0\" fill=\"#354a5e\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<rect x=\"443\" y=\"311\" width=\"450\" height=\"165\" rx=\"0\" fill=\"#e8eef3\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<polygon points=\"443,476 507,444 953,444 889,476\" fill=\"#aab8c4\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<rect x=\"443\" y=\"476\" width=\"446\" height=\"34\" rx=\"0\" fill=\"#aab8c4\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<polygon points=\"889,476 953,444 953,478 889,510\" fill=\"#8297aa\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<polygon points=\"482,445 548,412 888,412 822,445\" fill=\"#e8eef3\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<rect x=\"482\" y=\"445\" width=\"340\" height=\"19\" rx=\"0\" fill=\"#aab8c4\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<polygon points=\"822,445 888,412 888,431 822,464\" fill=\"#8297aa\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<path d=\"M542 349 H771 V447 H542 Z\" fill=\"#aab8c4\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<ellipse cx=\"771\" cy=\"398\" rx=\"27\" ry=\"49\" fill=\"#607f9d\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<ellipse cx=\"542\" cy=\"398\" rx=\"27\" ry=\"49\" fill=\"#ced9e3\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<ellipse cx=\"542\" cy=\"398\" rx=\"18\" ry=\"33\" fill=\"#354a5e\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<path d=\"M633 327 V386 Q667 406 701 386 V327 Z\" fill=\"#8297aa\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<ellipse cx=\"667\" cy=\"327\" rx=\"34\" ry=\"13\" fill=\"#e8eef3\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<ellipse cx=\"668\" cy=\"395\" rx=\"40\" ry=\"10\" fill=\"#607f9d\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<path d=\"M487 336 Q471 349 488 363 M840 337 Q856 350 840 367\" fill=\"none\" stroke=\"#607f9d\" stroke-width=\"4\"/>",
+        "<path d=\"M481 318 Q459 346 480 377 M849 318 Q874 347 849 379\" fill=\"none\" stroke=\"#607f9d\" stroke-width=\"3\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Furnace wall",
+          "x": 233,
+          "y": 241,
+          "tx": 381,
+          "ty": 277
+        },
+        {
+          "text": "Heat inside chamber",
+          "x": 861,
+          "y": 182,
+          "tx": 845,
+          "ty": 334
+        },
+        {
+          "text": "Preplaced filler",
+          "x": 942,
+          "y": 365,
+          "tx": 697,
+          "ty": 395
+        },
+        {
+          "text": "Assembly fixture",
+          "x": 287,
+          "y": 606,
+          "tx": 498,
+          "ty": 454
+        },
+        {
+          "text": "Tube assembly",
+          "x": 939,
+          "y": 586,
+          "tx": 745,
+          "ty": 408
+        }
+      ]
+    }
+  },
+  {
+    "name": "Gas Metal Arc Welding (MIG)",
+    "slug": "gas-metal-arc-welding",
+    "family": "Joining",
+    "group": "Thermal Joining",
+    "overview": "MIG is the inert-gas form of gas metal arc welding. The continuously fed wire both carries the arc and supplies filler metal. A surrounding nozzle delivers shielding gas to isolate the hot joint from the surrounding air.",
+    "steps": [
+      "The wire advances through the welding gun toward the seam.",
+      "An arc melts the wire tip and a small portion of the parent metal.",
+      "The combined metal forms a weld bead as it cools."
+    ],
+    "materials": [
+      "Aluminum alloys",
+      "Other metals with compatible wire and shielding"
+    ],
+    "uses": [
+      "Aluminum frames",
+      "Repeated seams in sheet or fabrications"
+    ],
+    "diagram": {
+      "shapes": [
+        "<ellipse cx=\"744\" cy=\"615\" rx=\"391\" ry=\"33\" fill=\"#dce4eb\" stroke=\"none\" stroke-width=\"2\"/>",
+        "<polygon points=\"364,538 456,492 780,492 688,538\" fill=\"#ced9e3\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<rect x=\"364\" y=\"538\" width=\"324\" height=\"53\" rx=\"0\" fill=\"#aab8c4\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<polygon points=\"688,538 780,492 780,545 688,591\" fill=\"#8297aa\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<polygon points=\"711,538 803,492 1099,492 1007,538\" fill=\"#ced9e3\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<rect x=\"711\" y=\"538\" width=\"296\" height=\"53\" rx=\"0\" fill=\"#aab8c4\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<polygon points=\"1007,538 1099,492 1099,545 1007,591\" fill=\"#8297aa\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<path d=\"M690 536 L778 493 L805 493 L711 539 Z\" fill=\"#607f9d\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<path d=\"M691 536 L711 538 L711 551 L692 548 Z\" fill=\"#8297aa\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<line x1=\"700\" y1=\"535\" x2=\"790\" y2=\"492\" stroke=\"#e8eef3\" stroke-width=\"3\"/>",
+        "<circle cx=\"486\" cy=\"286\" r=\"55\" fill=\"#aab8c4\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<circle cx=\"486\" cy=\"286\" r=\"34\" fill=\"#e8eef3\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<circle cx=\"486\" cy=\"286\" r=\"12\" fill=\"#354a5e\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<path d=\"M485 230 Q593 188 698 256\" fill=\"none\" stroke=\"#607f9d\" stroke-width=\"13\"/>",
+        "<path d=\"M656.5 260 V392 Q708 412 759.5 392 V260 Z\" fill=\"#607f9d\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<ellipse cx=\"708\" cy=\"260\" rx=\"51.5\" ry=\"13\" fill=\"#e8eef3\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<ellipse cx=\"708\" cy=\"392\" rx=\"51.5\" ry=\"13\" fill=\"#354a5e\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<rect x=\"699\" y=\"274\" width=\"18\" height=\"152\" rx=\"0\" fill=\"#ced9e3\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<line x1=\"708\" y1=\"374\" x2=\"708\" y2=\"477\" stroke=\"#233443\" stroke-width=\"6\"/>",
+        "<path d=\"M665 403 L625 489 L793 489 L750 403 Z\" fill=\"#e8eef3\" stroke=\"#607f9d\" stroke-width=\"2\"/>",
+        "<line x1=\"708\" y1=\"402\" x2=\"708\" y2=\"474\" stroke=\"#233443\" stroke-width=\"4\"/>",
+        "<path d=\"M703 459 Q684 474 713 475 Q722 481 705 492\" fill=\"#e8eef3\" stroke=\"#607f9d\" stroke-width=\"4\"/>",
+        "<ellipse cx=\"715\" cy=\"493\" rx=\"25\" ry=\"6\" fill=\"#607f9d\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<path d=\"M752 512 Q781 507 799 497\" fill=\"none\" stroke=\"#e8eef3\" stroke-width=\"5\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Wire spool",
+          "x": 258,
+          "y": 287,
+          "tx": 448,
+          "ty": 282
+        },
+        {
+          "text": "Gas nozzle",
+          "x": 840,
+          "y": 275,
+          "tx": 750,
+          "ty": 381
+        },
+        {
+          "text": "Continuously fed wire",
+          "x": 844,
+          "y": 370,
+          "tx": 709,
+          "ty": 422
+        },
+        {
+          "text": "Shielding envelope",
+          "x": 252,
+          "y": 438,
+          "tx": 652,
+          "ty": 455
+        },
+        {
+          "text": "Weld bead",
+          "x": 938,
+          "y": 622,
+          "tx": 768,
+          "ty": 512
+        }
+      ]
+    }
+  },
+  {
+    "name": "Gas Torch Braze Welding",
+    "slug": "gas-torch-braze-welding",
+    "family": "Joining",
+    "group": "Thermal Joining",
+    "overview": "A gas torch supplies local heat and a separate filler rod contributes the joint metal. In braze welding, the deposited filler can build a visible bead in an open joint. The parent metal remains solid, unlike in a fusion weld.",
+    "steps": [
+      "The torch heats the joint region rather than generating an electric arc.",
+      "The filler melts and spreads onto the prepared surfaces of the joint.",
+      "The deposited bead solidifies without a fused pool of parent metal."
+    ],
+    "materials": [
+      "Steels",
+      "Cast iron with a suitable filler system"
+    ],
+    "uses": [
+      "Selected cast-iron repairs",
+      "Fabricated metal joints with accessible seams"
+    ],
+    "diagram": {
+      "shapes": [
+        "<ellipse cx=\"744\" cy=\"615\" rx=\"391\" ry=\"33\" fill=\"#dce4eb\" stroke=\"none\" stroke-width=\"2\"/>",
+        "<polygon points=\"364,538 456,492 780,492 688,538\" fill=\"#ced9e3\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<rect x=\"364\" y=\"538\" width=\"324\" height=\"53\" rx=\"0\" fill=\"#aab8c4\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<polygon points=\"688,538 780,492 780,545 688,591\" fill=\"#8297aa\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<polygon points=\"711,538 803,492 1099,492 1007,538\" fill=\"#ced9e3\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<rect x=\"711\" y=\"538\" width=\"296\" height=\"53\" rx=\"0\" fill=\"#aab8c4\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<polygon points=\"1007,538 1099,492 1099,545 1007,591\" fill=\"#8297aa\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<path d=\"M690 536 L778 493 L805 493 L711 539 Z\" fill=\"#607f9d\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<path d=\"M691 536 L711 538 L711 551 L692 548 Z\" fill=\"#8297aa\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<line x1=\"700\" y1=\"535\" x2=\"790\" y2=\"492\" stroke=\"#e8eef3\" stroke-width=\"3\"/>",
+        "<path d=\"M460 332 L520 281 L648 386 L607 433 Z\" fill=\"#607f9d\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<path d=\"M607 433 L648 386 L686 420 L660 448 Z\" fill=\"#aab8c4\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<path d=\"M659 447 Q689 425 719 476 Q680 474 659 447 Z\" fill=\"#e8eef3\" stroke=\"#607f9d\" stroke-width=\"4\"/>",
+        "<path d=\"M671 449 Q691 439 706 467 Q683 465 671 449 Z\" fill=\"#607f9d\" stroke=\"#8297aa\" stroke-width=\"2\"/>",
+        "<line x1=\"878\" y1=\"354\" x2=\"730\" y2=\"473\" stroke=\"#354a5e\" stroke-width=\"13\"/>",
+        "<line x1=\"878\" y1=\"351\" x2=\"732\" y2=\"471\" stroke=\"#ced9e3\" stroke-width=\"4\"/>",
+        "<ellipse cx=\"728\" cy=\"485\" rx=\"34\" ry=\"9\" fill=\"#607f9d\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<path d=\"M725 490 Q753 496 790 493\" fill=\"none\" stroke=\"#e8eef3\" stroke-width=\"4\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Gas torch",
+          "x": 236,
+          "y": 304,
+          "tx": 520,
+          "ty": 326
+        },
+        {
+          "text": "Flame",
+          "x": 247,
+          "y": 403,
+          "tx": 690,
+          "ty": 452
+        },
+        {
+          "text": "Separate filler rod",
+          "x": 925,
+          "y": 338,
+          "tx": 818,
+          "ty": 396
+        },
+        {
+          "text": "Deposited braze bead",
+          "x": 904,
+          "y": 598,
+          "tx": 757,
+          "ty": 494
+        },
+        {
+          "text": "Solid parent metal",
+          "x": 293,
+          "y": 633,
+          "tx": 492,
+          "ty": 550
+        }
+      ]
+    }
+  },
+  {
+    "name": "Gas Tungsten Arc Welding (TIG)",
+    "slug": "gas-tungsten-arc-welding",
+    "family": "Joining",
+    "group": "Thermal Joining",
+    "overview": "TIG strikes an arc from a tungsten electrode that is not intended to become filler metal. Inert gas protects the joint. Some joints use a separate filler rod; other joints fuse without added filler.",
+    "steps": [
+      "The tungsten electrode creates an arc near the joint.",
+      "The arc makes a local molten pool within the gas shield.",
+      "When used, a separate rod contributes metal; the pool then solidifies into the seam."
+    ],
+    "materials": [
+      "Stainless steels",
+      "Aluminum alloys",
+      "Titanium alloys"
+    ],
+    "uses": [
+      "Thin sheet seams",
+      "Precision tubing and instrument fabrication"
+    ],
+    "diagram": {
+      "shapes": [
+        "<ellipse cx=\"744\" cy=\"615\" rx=\"391\" ry=\"33\" fill=\"#dce4eb\" stroke=\"none\" stroke-width=\"2\"/>",
+        "<polygon points=\"364,538 456,492 780,492 688,538\" fill=\"#ced9e3\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<rect x=\"364\" y=\"538\" width=\"324\" height=\"53\" rx=\"0\" fill=\"#aab8c4\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<polygon points=\"688,538 780,492 780,545 688,591\" fill=\"#8297aa\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<polygon points=\"711,538 803,492 1099,492 1007,538\" fill=\"#ced9e3\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<rect x=\"711\" y=\"538\" width=\"296\" height=\"53\" rx=\"0\" fill=\"#aab8c4\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<polygon points=\"1007,538 1099,492 1099,545 1007,591\" fill=\"#8297aa\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<path d=\"M690 536 L778 493 L805 493 L711 539 Z\" fill=\"#607f9d\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<path d=\"M691 536 L711 538 L711 551 L692 548 Z\" fill=\"#8297aa\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<line x1=\"700\" y1=\"535\" x2=\"790\" y2=\"492\" stroke=\"#e8eef3\" stroke-width=\"3\"/>",
+        "<path d=\"M663.5 253 V374 Q716 394 768.5 374 V253 Z\" fill=\"#607f9d\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<ellipse cx=\"716\" cy=\"253\" rx=\"52.5\" ry=\"13\" fill=\"#e8eef3\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<ellipse cx=\"716\" cy=\"374\" rx=\"52.5\" ry=\"13\" fill=\"#354a5e\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<rect x=\"707\" y=\"267\" width=\"18\" height=\"141\" rx=\"0\" fill=\"#ced9e3\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<path d=\"M663 379 L643 479 L788 479 L770 379 Z\" fill=\"#e8eef3\" stroke=\"#607f9d\" stroke-width=\"2\"/>",
+        "<line x1=\"716\" y1=\"369\" x2=\"716\" y2=\"467\" stroke=\"#233443\" stroke-width=\"11\"/>",
+        "<polygon points=\"710,464 722,464 716,478\" fill=\"#354a5e\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<path d=\"M712 463 Q693 478 722 479 Q731 485 714 496\" fill=\"#e8eef3\" stroke=\"#607f9d\" stroke-width=\"4\"/>",
+        "<ellipse cx=\"724\" cy=\"497\" rx=\"25\" ry=\"6\" fill=\"#607f9d\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<line x1=\"910\" y1=\"369\" x2=\"743\" y2=\"477\" stroke=\"#aab8c4\" stroke-width=\"13\"/>",
+        "<line x1=\"908\" y1=\"366\" x2=\"743\" y2=\"475\" stroke=\"#354a5e\" stroke-width=\"3\"/>",
+        "<ellipse cx=\"730\" cy=\"504\" rx=\"34\" ry=\"8\" fill=\"#607f9d\" stroke=\"#354a5e\" stroke-width=\"2\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Tungsten electrode",
+          "x": 352,
+          "y": 290,
+          "tx": 714,
+          "ty": 423
+        },
+        {
+          "text": "Gas cup",
+          "x": 858,
+          "y": 273,
+          "tx": 752,
+          "ty": 358
+        },
+        {
+          "text": "Separate filler rod",
+          "x": 879,
+          "y": 410,
+          "tx": 826,
+          "ty": 422
+        },
+        {
+          "text": "Gas shield",
+          "x": 276,
+          "y": 443,
+          "tx": 669,
+          "ty": 456
+        },
+        {
+          "text": "Molten weld pool",
+          "x": 873,
+          "y": 607,
+          "tx": 733,
+          "ty": 503
+        }
+      ]
+    }
+  },
+  {
+    "name": "Laser Beam Welding",
+    "slug": "laser-beam-welding",
+    "family": "Joining",
+    "group": "Thermal Joining",
+    "overview": "A focused laser delivers energy to a narrow seam between the parts. The heated material melts and flows across the meeting edges. This concentrated, noncontact heat source is suited to joints where the seam position is accurately controlled.",
+    "steps": [
+      "A focusing head directs the laser toward the joint.",
+      "Absorbed energy creates a small molten zone along the seam.",
+      "The zone solidifies as the head or workpiece travels along the joint."
+    ],
+    "materials": [
+      "Steels",
+      "Nickel alloys",
+      "Suitable thermoplastics with compatible optical properties"
+    ],
+    "uses": [
+      "Thin metal enclosures",
+      "Precision seams in automated production"
+    ],
+    "diagram": {
+      "shapes": [
+        "<ellipse cx=\"744\" cy=\"615\" rx=\"391\" ry=\"33\" fill=\"#dce4eb\" stroke=\"none\" stroke-width=\"2\"/>",
+        "<polygon points=\"364,538 456,492 780,492 688,538\" fill=\"#ced9e3\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<rect x=\"364\" y=\"538\" width=\"324\" height=\"53\" rx=\"0\" fill=\"#aab8c4\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<polygon points=\"688,538 780,492 780,545 688,591\" fill=\"#8297aa\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<polygon points=\"711,538 803,492 1099,492 1007,538\" fill=\"#ced9e3\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<rect x=\"711\" y=\"538\" width=\"296\" height=\"53\" rx=\"0\" fill=\"#aab8c4\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<polygon points=\"1007,538 1099,492 1099,545 1007,591\" fill=\"#8297aa\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<path d=\"M690 536 L778 493 L805 493 L711 539 Z\" fill=\"#607f9d\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<path d=\"M691 536 L711 538 L711 551 L692 548 Z\" fill=\"#8297aa\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<line x1=\"700\" y1=\"535\" x2=\"790\" y2=\"492\" stroke=\"#e8eef3\" stroke-width=\"3\"/>",
+        "<polygon points=\"570,282 646,244 898,244 822,282\" fill=\"#ced9e3\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<rect x=\"570\" y=\"282\" width=\"252\" height=\"109\" rx=\"0\" fill=\"#aab8c4\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<polygon points=\"822,282 898,244 898,353 822,391\" fill=\"#8297aa\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<path d=\"M669 390 V426 Q707 446 745 426 V390 Z\" fill=\"#607f9d\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<ellipse cx=\"707\" cy=\"390\" rx=\"38\" ry=\"13\" fill=\"#e8eef3\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<ellipse cx=\"707\" cy=\"429\" rx=\"21\" ry=\"8\" fill=\"#e8eef3\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<polygon points=\"685,429 731,429 708,500\" fill=\"#e8eef3\" stroke=\"#607f9d\" stroke-width=\"2\"/>",
+        "<line x1=\"707\" y1=\"430\" x2=\"708\" y2=\"500\" stroke=\"#607f9d\" stroke-width=\"5\"/>",
+        "<ellipse cx=\"708\" cy=\"505\" rx=\"28\" ry=\"8\" fill=\"#607f9d\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<path d=\"M706 504 L750 482\" fill=\"none\" stroke=\"#e8eef3\" stroke-width=\"4\"/>",
+        "<polygon points=\"942,290 980,271 1052,271 1014,290\" fill=\"#8297aa\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<rect x=\"942\" y=\"290\" width=\"72\" height=\"73\" rx=\"0\" fill=\"#aab8c4\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<polygon points=\"1014,290 1052,271 1052,344 1014,363\" fill=\"#8297aa\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<line x1=\"979\" y1=\"290\" x2=\"805\" y2=\"242\" stroke=\"#607f9d\" stroke-width=\"12\"/>",
+        "<line x1=\"979\" y1=\"289\" x2=\"805\" y2=\"241\" stroke=\"#e8eef3\" stroke-width=\"2\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Optical delivery",
+          "x": 924,
+          "y": 232,
+          "tx": 882,
+          "ty": 265
+        },
+        {
+          "text": "Focusing head",
+          "x": 285,
+          "y": 273,
+          "tx": 597,
+          "ty": 315
+        },
+        {
+          "text": "Focused light beam",
+          "x": 875,
+          "y": 422,
+          "tx": 706,
+          "ty": 460
+        },
+        {
+          "text": "Narrow fused seam",
+          "x": 876,
+          "y": 613,
+          "tx": 733,
+          "ty": 495
+        },
+        {
+          "text": "Part faces",
+          "x": 320,
+          "y": 584,
+          "tx": 494,
+          "ty": 544
+        }
+      ]
+    }
+  },
+  {
+    "name": "Metal Bath Dip Soldering",
+    "slug": "metal-bath-dip-soldering",
+    "family": "Joining",
+    "group": "Thermal Joining",
+    "overview": "Dip soldering brings the selected underside of an assembly into direct contact with a bath of liquid solder. The solder wets exposed metal surfaces and leaves conductive joints when the assembly is withdrawn. It is a discrete dipping action, not transport over a flowing solder wave.",
+    "steps": [
+      "The assembly is supported over the open solder bath.",
+      "The exposed contacts touch the relatively still liquid surface and become wetted.",
+      "Withdrawal leaves solder at the joints as the assembly cools."
+    ],
+    "materials": [
+      "Copper conductors",
+      "Tin-based solder alloys",
+      "Heat-tolerant circuit board assemblies"
+    ],
+    "uses": [
+      "Terminal and connector assemblies",
+      "Selected through-hole boards"
+    ],
+    "diagram": {
+      "shapes": [
+        "<ellipse cx=\"731\" cy=\"613\" rx=\"388\" ry=\"33\" fill=\"#dce4eb\" stroke=\"none\" stroke-width=\"2\"/>",
+        "<polygon points=\"427,535 518,489.5 1038,489.5 947,535\" fill=\"#aab8c4\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<rect x=\"427\" y=\"535\" width=\"520\" height=\"76\" rx=\"0\" fill=\"#aab8c4\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<polygon points=\"947,535 1038,489.5 1038,565.5 947,611\" fill=\"#8297aa\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<polygon points=\"456,525 537,485 1013,485 928,525\" fill=\"#e8eef3\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<polygon points=\"487,520 562,490 966,490 900,520\" fill=\"#607f9d\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<line x1=\"550\" y1=\"510\" x2=\"888\" y2=\"510\" stroke=\"#ced9e3\" stroke-width=\"2\"/>",
+        "<polygon points=\"489,461 567,422 947,422 869,461\" fill=\"#ced9e3\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<rect x=\"489\" y=\"461\" width=\"380\" height=\"28\" rx=\"0\" fill=\"#aab8c4\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<polygon points=\"869,461 947,422 947,450 869,489\" fill=\"#8297aa\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<rect x=\"579\" y=\"413\" width=\"65\" height=\"27\" rx=\"0\" fill=\"#354a5e\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<rect x=\"682\" y=\"402\" width=\"86\" height=\"37\" rx=\"0\" fill=\"#607f9d\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<line x1=\"594\" y1=\"440\" x2=\"594\" y2=\"501\" stroke=\"#233443\" stroke-width=\"6\"/>",
+        "<line x1=\"629\" y1=\"440\" x2=\"629\" y2=\"501\" stroke=\"#233443\" stroke-width=\"6\"/>",
+        "<line x1=\"703\" y1=\"439\" x2=\"703\" y2=\"501\" stroke=\"#233443\" stroke-width=\"6\"/>",
+        "<line x1=\"739\" y1=\"439\" x2=\"739\" y2=\"501\" stroke=\"#233443\" stroke-width=\"6\"/>",
+        "<path d=\"M505 301 H548 V432 H505 Z\" fill=\"#aab8c4\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<path d=\"M505 424 H583 V443 H505 Z\" fill=\"#607f9d\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<path d=\"M863 302 H906 V421 H863 Z\" fill=\"#aab8c4\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<path d=\"M830 420 H907 V439 H830 Z\" fill=\"#607f9d\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<line x1=\"526\" y1=\"282\" x2=\"885\" y2=\"282\" stroke=\"#8297aa\" stroke-width=\"17\"/>",
+        "<line x1=\"527\" y1=\"285\" x2=\"886\" y2=\"285\" stroke=\"#e8eef3\" stroke-width=\"2\"/>",
+        "<path d=\"M1029 385 V468 L1016 450 M1029 468 L1042 450\" fill=\"none\" stroke=\"#354a5e\" stroke-width=\"4\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Dipping fixture",
+          "x": 246,
+          "y": 272,
+          "tx": 529,
+          "ty": 348
+        },
+        {
+          "text": "Exposed contacts",
+          "x": 889,
+          "y": 393,
+          "tx": 738,
+          "ty": 502
+        },
+        {
+          "text": "Relatively still bath",
+          "x": 885,
+          "y": 575,
+          "tx": 842,
+          "ty": 520
+        },
+        {
+          "text": "Solder pot",
+          "x": 261,
+          "y": 625,
+          "tx": 503,
+          "ty": 573
+        }
+      ]
+    }
+  },
+  {
+    "name": "Plasma Arc Welding",
+    "slug": "plasma-arc-welding",
+    "family": "Joining",
+    "group": "Thermal Joining",
+    "overview": "An arc from a recessed tungsten electrode passes through a narrow nozzle opening. The opening constricts the plasma into a more concentrated heat source than an unconstricted tungsten arc. The resulting molten zone joins the adjacent parts.",
+    "steps": [
+      "The electrode establishes an arc inside the torch arrangement.",
+      "The constricting nozzle shapes the plasma before it reaches the joint.",
+      "The heated edges form a weld pool that solidifies along the seam."
+    ],
+    "materials": [
+      "Stainless steels",
+      "Nickel alloys",
+      "Suitable titanium alloys"
+    ],
+    "uses": [
+      "Thin precision tubing",
+      "Automated metal seam welding"
+    ],
+    "diagram": {
+      "shapes": [
+        "<ellipse cx=\"744\" cy=\"615\" rx=\"391\" ry=\"33\" fill=\"#dce4eb\" stroke=\"none\" stroke-width=\"2\"/>",
+        "<polygon points=\"364,538 456,492 780,492 688,538\" fill=\"#ced9e3\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<rect x=\"364\" y=\"538\" width=\"324\" height=\"53\" rx=\"0\" fill=\"#aab8c4\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<polygon points=\"688,538 780,492 780,545 688,591\" fill=\"#8297aa\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<polygon points=\"711,538 803,492 1099,492 1007,538\" fill=\"#ced9e3\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<rect x=\"711\" y=\"538\" width=\"296\" height=\"53\" rx=\"0\" fill=\"#aab8c4\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<polygon points=\"1007,538 1099,492 1099,545 1007,591\" fill=\"#8297aa\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<path d=\"M690 536 L778 493 L805 493 L711 539 Z\" fill=\"#607f9d\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<path d=\"M691 536 L711 538 L711 551 L692 548 Z\" fill=\"#8297aa\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<line x1=\"700\" y1=\"535\" x2=\"790\" y2=\"492\" stroke=\"#e8eef3\" stroke-width=\"3\"/>",
+        "<polygon points=\"604,270 649,247.5 793,247.5 748,270\" fill=\"#ced9e3\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<rect x=\"604\" y=\"270\" width=\"144\" height=\"89\" rx=\"0\" fill=\"#aab8c4\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<polygon points=\"748,270 793,247.5 793,336.5 748,359\" fill=\"#8297aa\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<path d=\"M628 355 H756 L740 421 H645 Z\" fill=\"#607f9d\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<path d=\"M654 364 H730 L718 407 H668 Z\" fill=\"#e8eef3\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<line x1=\"691\" y1=\"345\" x2=\"691\" y2=\"398\" stroke=\"#233443\" stroke-width=\"8\"/>",
+        "<polygon points=\"646,421 680,421 684,437 698,437 702,421 741,421 731,449 656,449\" fill=\"#354a5e\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<line x1=\"692\" y1=\"437\" x2=\"704\" y2=\"496\" stroke=\"#607f9d\" stroke-width=\"13\"/>",
+        "<line x1=\"692\" y1=\"437\" x2=\"704\" y2=\"496\" stroke=\"#e8eef3\" stroke-width=\"4\"/>",
+        "<ellipse cx=\"704\" cy=\"500\" rx=\"24\" ry=\"8\" fill=\"#607f9d\" stroke=\"#354a5e\" stroke-width=\"2\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Recessed electrode",
+          "x": 327,
+          "y": 262,
+          "tx": 692,
+          "ty": 385
+        },
+        {
+          "text": "Constricting nozzle",
+          "x": 867,
+          "y": 341,
+          "tx": 719,
+          "ty": 428
+        },
+        {
+          "text": "Narrow plasma column",
+          "x": 853,
+          "y": 431,
+          "tx": 697,
+          "ty": 470
+        },
+        {
+          "text": "Weld pool",
+          "x": 868,
+          "y": 599,
+          "tx": 708,
+          "ty": 503
+        },
+        {
+          "text": "Parent metal",
+          "x": 285,
+          "y": 592,
+          "tx": 565,
+          "ty": 548
+        }
+      ]
+    }
+  },
+  {
+    "name": "Projection Welding",
+    "slug": "projection-welding",
+    "family": "Joining",
+    "group": "Thermal Joining",
+    "overview": "Formed bumps or raised points define where a resistance weld develops. Opposing electrodes apply force and carry current. Contact starts at the raised locations, which concentrate the heating before collapsing into the joint.",
+    "steps": [
+      "The shaped workpiece contacts the mating part at the projections.",
+      "Broad electrode faces press the parts together and carry current through the contacts.",
+      "Local heating and projection collapse leave one or more welds at the selected positions."
+    ],
+    "materials": [
+      "Steels suited to resistance welding",
+      "Compatible stamped or formed steel components"
+    ],
+    "uses": [
+      "Weld nuts on stamped brackets",
+      "Cross-wire and multiple-contact assemblies"
+    ],
+    "diagram": {
+      "shapes": [
+        "<ellipse cx=\"744\" cy=\"615\" rx=\"391\" ry=\"33\" fill=\"#dce4eb\" stroke=\"none\" stroke-width=\"2\"/>",
+        "<polygon points=\"455,555 539,513 1015,513 931,555\" fill=\"#607f9d\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<rect x=\"455\" y=\"555\" width=\"476\" height=\"48\" rx=\"0\" fill=\"#aab8c4\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<polygon points=\"931,555 1015,513 1015,561 931,603\" fill=\"#8297aa\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<polygon points=\"490,506 553,474.5 948,474.5 885,506\" fill=\"#e8eef3\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<rect x=\"490\" y=\"506\" width=\"395\" height=\"31\" rx=\"0\" fill=\"#aab8c4\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<polygon points=\"885,506 948,474.5 948,505.5 885,537\" fill=\"#8297aa\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<polygon points=\"571,470 611,450 636,473 597,493\" fill=\"#8297aa\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<polygon points=\"733,470 774,450 798,473 759,493\" fill=\"#8297aa\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<polygon points=\"490,472 553,440.5 948,440.5 885,472\" fill=\"#ced9e3\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<rect x=\"490\" y=\"472\" width=\"395\" height=\"27\" rx=\"0\" fill=\"#aab8c4\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<polygon points=\"885,472 948,440.5 948,467.5 885,499\" fill=\"#8297aa\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<polygon points=\"553,309 900,309 950,284 605,284\" fill=\"#e8eef3\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<rect x=\"553\" y=\"309\" width=\"347\" height=\"52\" rx=\"0\" fill=\"#607f9d\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<polygon points=\"900,309 950,284 950,337 900,361\" fill=\"#8297aa\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<polygon points=\"587,405 645,376 916,376 858,405\" fill=\"#aab8c4\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<rect x=\"587\" y=\"405\" width=\"271\" height=\"42\" rx=\"0\" fill=\"#aab8c4\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<polygon points=\"858,405 916,376 916,418 858,447\" fill=\"#8297aa\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<polygon points=\"600,447 617,469 636,470 655,447\" fill=\"#607f9d\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<polygon points=\"724,447 744,470 763,469 783,447\" fill=\"#607f9d\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<ellipse cx=\"628\" cy=\"474\" rx=\"18\" ry=\"5\" fill=\"#e8eef3\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<ellipse cx=\"754\" cy=\"474\" rx=\"18\" ry=\"5\" fill=\"#e8eef3\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<line x1=\"720\" y1=\"365\" x2=\"720\" y2=\"398\" stroke=\"#233443\" stroke-width=\"5\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Flat upper electrode",
+          "x": 257,
+          "y": 319,
+          "tx": 570,
+          "ty": 335
+        },
+        {
+          "text": "Formed projections",
+          "x": 881,
+          "y": 389,
+          "tx": 755,
+          "ty": 469
+        },
+        {
+          "text": "Selected weld sites",
+          "x": 960,
+          "y": 488,
+          "tx": 770,
+          "ty": 475
+        },
+        {
+          "text": "Lower electrode",
+          "x": 301,
+          "y": 625,
+          "tx": 474,
+          "ty": 564
+        }
+      ]
+    }
+  },
+  {
+    "name": "Shielded Metal Arc Welding",
+    "slug": "shielded-metal-arc-welding",
+    "family": "Joining",
+    "group": "Thermal Joining",
+    "overview": "A consumable stick electrode has a metal core and a flux coating. The core supplies filler as the arc melts it. The coating breaks down to form a gas shield and a slag layer over the weld.",
+    "steps": [
+      "The coated electrode carries an arc to the nearby metal surface.",
+      "The core and a small part of the workpiece melt into a shared pool.",
+      "The bead solidifies beneath slag formed from the coating."
+    ],
+    "materials": [
+      "Carbon steels",
+      "Low-alloy steels",
+      "Selected stainless steels"
+    ],
+    "uses": [
+      "General steel fabrication",
+      "Repairs where portable equipment is useful"
+    ],
+    "diagram": {
+      "shapes": [
+        "<ellipse cx=\"744\" cy=\"615\" rx=\"391\" ry=\"33\" fill=\"#dce4eb\" stroke=\"none\" stroke-width=\"2\"/>",
+        "<polygon points=\"364,538 456,492 780,492 688,538\" fill=\"#ced9e3\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<rect x=\"364\" y=\"538\" width=\"324\" height=\"53\" rx=\"0\" fill=\"#aab8c4\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<polygon points=\"688,538 780,492 780,545 688,591\" fill=\"#8297aa\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<polygon points=\"711,538 803,492 1099,492 1007,538\" fill=\"#ced9e3\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<rect x=\"711\" y=\"538\" width=\"296\" height=\"53\" rx=\"0\" fill=\"#aab8c4\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<polygon points=\"1007,538 1099,492 1099,545 1007,591\" fill=\"#8297aa\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<path d=\"M690 536 L778 493 L805 493 L711 539 Z\" fill=\"#607f9d\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<path d=\"M691 536 L711 538 L711 551 L692 548 Z\" fill=\"#8297aa\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<line x1=\"700\" y1=\"535\" x2=\"790\" y2=\"492\" stroke=\"#e8eef3\" stroke-width=\"3\"/>",
+        "<path d=\"M444 285 L493 239 L578 311 L535 362 Z\" fill=\"#607f9d\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<line x1=\"550\" y1=\"335\" x2=\"687\" y2=\"477\" stroke=\"#354a5e\" stroke-width=\"33\"/>",
+        "<line x1=\"551\" y1=\"335\" x2=\"685\" y2=\"473\" stroke=\"#aab8c4\" stroke-width=\"25\"/>",
+        "<line x1=\"566\" y1=\"353\" x2=\"695\" y2=\"484\" stroke=\"#233443\" stroke-width=\"8\"/>",
+        "<path d=\"M691 464 Q672 479 701 480 Q710 486 693 497\" fill=\"#e8eef3\" stroke=\"#607f9d\" stroke-width=\"4\"/>",
+        "<ellipse cx=\"703\" cy=\"498\" rx=\"25\" ry=\"6\" fill=\"#607f9d\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<path d=\"M714 521 Q755 509 805 492 L810 501 Q761 525 722 528 Z\" fill=\"#354a5e\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<path d=\"M712 521 Q746 520 790 500\" fill=\"none\" stroke=\"#e8eef3\" stroke-width=\"3\"/>",
+        "<path d=\"M639 454 Q622 435 639 416 M656 449 Q648 430 662 413\" fill=\"none\" stroke=\"#607f9d\" stroke-width=\"3\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Electrode holder",
+          "x": 244,
+          "y": 265,
+          "tx": 481,
+          "ty": 278
+        },
+        {
+          "text": "Flux-coated stick",
+          "x": 298,
+          "y": 383,
+          "tx": 593,
+          "ty": 392
+        },
+        {
+          "text": "Arc",
+          "x": 862,
+          "y": 415,
+          "tx": 695,
+          "ty": 486
+        },
+        {
+          "text": "Slag over bead",
+          "x": 896,
+          "y": 574,
+          "tx": 771,
+          "ty": 509
+        },
+        {
+          "text": "Metal core",
+          "x": 845,
+          "y": 305,
+          "tx": 671,
+          "ty": 461
+        }
+      ]
+    }
+  },
+  {
+    "name": "Spot Welding",
+    "slug": "spot-welding",
+    "family": "Joining",
+    "group": "Thermal Joining",
+    "overview": "Spot welding joins overlapping sheets at discrete locations using heat produced by electrical resistance. Two opposing electrode tips press the sheets together. A small fused nugget forms at the interface beneath the tips.",
+    "steps": [
+      "Overlapping sheets are clamped between opposing electrodes.",
+      "Current heats the sheet interface beneath the opposed tips.",
+      "The localized fused region solidifies as a spot weld."
+    ],
+    "materials": [
+      "Low-carbon sheet steels",
+      "Some coated steels and aluminum alloys with suitable controls"
+    ],
+    "uses": [
+      "Sheet-metal enclosures",
+      "Vehicle body and bracket assemblies"
+    ],
+    "diagram": {
+      "shapes": [
+        "<ellipse cx=\"744\" cy=\"615\" rx=\"391\" ry=\"33\" fill=\"#dce4eb\" stroke=\"none\" stroke-width=\"2\"/>",
+        "<polygon points=\"397,506 477,466 1078,466 998,506\" fill=\"#ced9e3\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<rect x=\"397\" y=\"506\" width=\"601\" height=\"33\" rx=\"0\" fill=\"#aab8c4\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<polygon points=\"998,506 1078,466 1078,499 998,539\" fill=\"#8297aa\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<polygon points=\"498,473 578,433 918,433 838,473\" fill=\"#e8eef3\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<rect x=\"498\" y=\"473\" width=\"340\" height=\"33\" rx=\"0\" fill=\"#aab8c4\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<polygon points=\"838,473 918,433 918,466 838,506\" fill=\"#8297aa\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<path d=\"M655 234 V376 Q708 396 761 376 V234 Z\" fill=\"#607f9d\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<ellipse cx=\"708\" cy=\"234\" rx=\"53\" ry=\"13\" fill=\"#e8eef3\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<path d=\"M655 375 H761 L732 452 H684 Z\" fill=\"#aab8c4\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<ellipse cx=\"708\" cy=\"452\" rx=\"24\" ry=\"8\" fill=\"#607f9d\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<path d=\"M655 566 V619 Q708 639 761 619 V566 Z\" fill=\"#607f9d\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<ellipse cx=\"708\" cy=\"566\" rx=\"53\" ry=\"13\" fill=\"#e8eef3\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<path d=\"M684 542 H732 L760 577 H655 Z\" fill=\"#aab8c4\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<ellipse cx=\"709\" cy=\"510\" rx=\"33\" ry=\"11\" fill=\"#607f9d\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<path d=\"M682 510 Q710 491 739 510 Q712 530 682 510 Z\" fill=\"#e8eef3\" stroke=\"#607f9d\" stroke-width=\"3\"/>",
+        "<line x1=\"710\" y1=\"462\" x2=\"710\" y2=\"496\" stroke=\"#233443\" stroke-width=\"3\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Upper electrode tip",
+          "x": 267,
+          "y": 305,
+          "tx": 699,
+          "ty": 437
+        },
+        {
+          "text": "Overlapping sheets",
+          "x": 936,
+          "y": 408,
+          "tx": 816,
+          "ty": 478
+        },
+        {
+          "text": "Fused nugget",
+          "x": 903,
+          "y": 536,
+          "tx": 730,
+          "ty": 508
+        },
+        {
+          "text": "Opposing electrode",
+          "x": 278,
+          "y": 625,
+          "tx": 681,
+          "ty": 577
+        }
+      ]
+    }
+  },
+  {
+    "name": "Submerged Arc Welding",
+    "slug": "submerged-arc-welding",
+    "family": "Joining",
+    "group": "Thermal Joining",
+    "overview": "The arc from a fed wire is buried beneath a mound of granular flux. Part of the flux melts into slag while unused granules remain above the joint. This arrangement shields the arc and supports a continuous weld seam.",
+    "steps": [
+      "A wire electrode enters the granular flux covering the seam.",
+      "The buried arc melts wire and parent metal under the flux blanket.",
+      "The weld solidifies behind it with a slag layer on the surface."
+    ],
+    "materials": [
+      "Carbon steels",
+      "Low-alloy steels",
+      "Suitable stainless alloys"
+    ],
+    "uses": [
+      "Long seams on heavy steel plates",
+      "Large fabricated steel assemblies"
+    ],
+    "diagram": {
+      "shapes": [
+        "<ellipse cx=\"744\" cy=\"615\" rx=\"391\" ry=\"33\" fill=\"#dce4eb\" stroke=\"none\" stroke-width=\"2\"/>",
+        "<polygon points=\"364,538 456,492 780,492 688,538\" fill=\"#ced9e3\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<rect x=\"364\" y=\"538\" width=\"324\" height=\"53\" rx=\"0\" fill=\"#aab8c4\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<polygon points=\"688,538 780,492 780,545 688,591\" fill=\"#8297aa\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<polygon points=\"711,538 803,492 1099,492 1007,538\" fill=\"#ced9e3\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<rect x=\"711\" y=\"538\" width=\"296\" height=\"53\" rx=\"0\" fill=\"#aab8c4\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<polygon points=\"1007,538 1099,492 1099,545 1007,591\" fill=\"#8297aa\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<path d=\"M690 536 L778 493 L805 493 L711 539 Z\" fill=\"#607f9d\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<path d=\"M691 536 L711 538 L711 551 L692 548 Z\" fill=\"#8297aa\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<line x1=\"700\" y1=\"535\" x2=\"790\" y2=\"492\" stroke=\"#e8eef3\" stroke-width=\"3\"/>",
+        "<path d=\"M513 262 H646 L620 341 L576 370 L548 341 Z\" fill=\"#aab8c4\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<rect x=\"580\" y=\"361\" width=\"27\" height=\"44\" rx=\"0\" fill=\"#607f9d\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<path d=\"M589 403 L603 455 M596 403 L622 470\" fill=\"none\" stroke=\"#8297aa\" stroke-width=\"5\"/>",
+        "<path d=\"M677.5 238 V396 Q716 416 754.5 396 V238 Z\" fill=\"#607f9d\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<ellipse cx=\"716\" cy=\"238\" rx=\"38.5\" ry=\"13\" fill=\"#e8eef3\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<ellipse cx=\"716\" cy=\"396\" rx=\"38.5\" ry=\"13\" fill=\"#354a5e\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<rect x=\"707\" y=\"252\" width=\"18\" height=\"178\" rx=\"0\" fill=\"#ced9e3\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<line x1=\"716\" y1=\"384\" x2=\"716\" y2=\"475\" stroke=\"#233443\" stroke-width=\"8\"/>",
+        "<path d=\"M594 501 Q606 471 635 475 Q664 438 706 461 Q745 444 776 464 Q814 465 828 494 L824 518 L601 520 Z\" fill=\"#aab8c4\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<circle cx=\"624\" cy=\"480\" r=\"4\" fill=\"#607f9d\" stroke=\"none\" stroke-width=\"2\"/>",
+        "<circle cx=\"639\" cy=\"482\" r=\"4\" fill=\"#e8eef3\" stroke=\"none\" stroke-width=\"2\"/>",
+        "<circle cx=\"654\" cy=\"484\" r=\"4\" fill=\"#607f9d\" stroke=\"none\" stroke-width=\"2\"/>",
+        "<circle cx=\"669\" cy=\"480\" r=\"4\" fill=\"#e8eef3\" stroke=\"none\" stroke-width=\"2\"/>",
+        "<circle cx=\"684\" cy=\"482\" r=\"4\" fill=\"#607f9d\" stroke=\"none\" stroke-width=\"2\"/>",
+        "<circle cx=\"699\" cy=\"484\" r=\"4\" fill=\"#e8eef3\" stroke=\"none\" stroke-width=\"2\"/>",
+        "<circle cx=\"714\" cy=\"480\" r=\"4\" fill=\"#607f9d\" stroke=\"none\" stroke-width=\"2\"/>",
+        "<circle cx=\"729\" cy=\"482\" r=\"4\" fill=\"#e8eef3\" stroke=\"none\" stroke-width=\"2\"/>",
+        "<circle cx=\"744\" cy=\"484\" r=\"4\" fill=\"#607f9d\" stroke=\"none\" stroke-width=\"2\"/>",
+        "<circle cx=\"759\" cy=\"480\" r=\"4\" fill=\"#e8eef3\" stroke=\"none\" stroke-width=\"2\"/>",
+        "<circle cx=\"774\" cy=\"482\" r=\"4\" fill=\"#607f9d\" stroke=\"none\" stroke-width=\"2\"/>",
+        "<circle cx=\"624\" cy=\"502\" r=\"4\" fill=\"#e8eef3\" stroke=\"none\" stroke-width=\"2\"/>",
+        "<circle cx=\"639\" cy=\"498\" r=\"4\" fill=\"#607f9d\" stroke=\"none\" stroke-width=\"2\"/>",
+        "<circle cx=\"654\" cy=\"500\" r=\"4\" fill=\"#e8eef3\" stroke=\"none\" stroke-width=\"2\"/>",
+        "<circle cx=\"669\" cy=\"502\" r=\"4\" fill=\"#607f9d\" stroke=\"none\" stroke-width=\"2\"/>",
+        "<circle cx=\"684\" cy=\"498\" r=\"4\" fill=\"#e8eef3\" stroke=\"none\" stroke-width=\"2\"/>",
+        "<circle cx=\"699\" cy=\"500\" r=\"4\" fill=\"#607f9d\" stroke=\"none\" stroke-width=\"2\"/>",
+        "<circle cx=\"714\" cy=\"502\" r=\"4\" fill=\"#e8eef3\" stroke=\"none\" stroke-width=\"2\"/>",
+        "<circle cx=\"729\" cy=\"498\" r=\"4\" fill=\"#607f9d\" stroke=\"none\" stroke-width=\"2\"/>",
+        "<circle cx=\"744\" cy=\"500\" r=\"4\" fill=\"#e8eef3\" stroke=\"none\" stroke-width=\"2\"/>",
+        "<circle cx=\"759\" cy=\"502\" r=\"4\" fill=\"#607f9d\" stroke=\"none\" stroke-width=\"2\"/>",
+        "<circle cx=\"774\" cy=\"498\" r=\"4\" fill=\"#e8eef3\" stroke=\"none\" stroke-width=\"2\"/>",
+        "<path d=\"M702 503 Q714 475 733 482 Q753 496 748 515 H695 Z\" fill=\"#e8eef3\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<line x1=\"717\" y1=\"467\" x2=\"717\" y2=\"488\" stroke=\"#233443\" stroke-width=\"5\"/>",
+        "<path d=\"M713 473 Q694 488 723 489 Q732 495 715 506\" fill=\"#e8eef3\" stroke=\"#607f9d\" stroke-width=\"4\"/>",
+        "<ellipse cx=\"725\" cy=\"507\" rx=\"25\" ry=\"6\" fill=\"#607f9d\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<path d=\"M756 516 L822 497\" fill=\"none\" stroke=\"#354a5e\" stroke-width=\"6\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Flux hopper",
+          "x": 242,
+          "y": 269,
+          "tx": 561,
+          "ty": 296
+        },
+        {
+          "text": "Wire feed",
+          "x": 860,
+          "y": 255,
+          "tx": 717,
+          "ty": 367
+        },
+        {
+          "text": "Granular flux blanket",
+          "x": 243,
+          "y": 443,
+          "tx": 644,
+          "ty": 483
+        },
+        {
+          "text": "Buried arc (cutaway)",
+          "x": 851,
+          "y": 428,
+          "tx": 725,
+          "ty": 498
+        },
+        {
+          "text": "Slag over the seam",
+          "x": 876,
+          "y": 595,
+          "tx": 800,
+          "ty": 510
+        }
+      ]
+    }
+  },
+  {
+    "name": "Wave Soldering",
+    "slug": "wave-soldering",
+    "family": "Joining",
+    "group": "Thermal Joining",
+    "overview": "A conveyor moves a circuit board over a raised wave of liquid solder. Where the wave touches the underside, solder wets the exposed pads and component leads. The moving wave is what distinguishes this process from simple bath dipping.",
+    "steps": [
+      "The board moves above a reservoir with its solder side facing the wave.",
+      "The raised solder briefly contacts the underside of the moving board.",
+      "As the board leaves the wave, solder remains on wetted joints and solidifies."
+    ],
+    "materials": [
+      "Copper circuit pads",
+      "Tin-based solder alloys",
+      "Through-hole components"
+    ],
+    "uses": [
+      "Printed circuit assembly",
+      "Boards with compatible solder-side component layouts"
+    ],
+    "diagram": {
+      "shapes": [
+        "<ellipse cx=\"744\" cy=\"615\" rx=\"391\" ry=\"33\" fill=\"#dce4eb\" stroke=\"none\" stroke-width=\"2\"/>",
+        "<polygon points=\"449,565 541,519 1020,519 928,565\" fill=\"#aab8c4\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<rect x=\"449\" y=\"565\" width=\"479\" height=\"63\" rx=\"0\" fill=\"#aab8c4\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<polygon points=\"928,565 1020,519 1020,582 928,628\" fill=\"#8297aa\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<polygon points=\"473,553 552,515 1001,515 919,553\" fill=\"#607f9d\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<path d=\"M509 548 Q573 534 622 548 Q669 533 685 486 Q713 448 752 471 Q786 493 801 526 Q846 548 925 544 V561 H509 Z\" fill=\"#607f9d\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<path d=\"M577 545 Q666 547 686 497 Q714 459 751 484 Q772 492 799 527\" fill=\"none\" stroke=\"#e8eef3\" stroke-width=\"5\"/>",
+        "<polygon points=\"447,456 525,417 951,417 873,456\" fill=\"#ced9e3\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<rect x=\"447\" y=\"456\" width=\"426\" height=\"28\" rx=\"0\" fill=\"#aab8c4\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<polygon points=\"873,456 951,417 951,445 873,484\" fill=\"#8297aa\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<rect x=\"537\" y=\"408\" width=\"65\" height=\"27\" rx=\"0\" fill=\"#354a5e\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<rect x=\"640\" y=\"397\" width=\"86\" height=\"37\" rx=\"0\" fill=\"#607f9d\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<line x1=\"552\" y1=\"435\" x2=\"552\" y2=\"496\" stroke=\"#233443\" stroke-width=\"6\"/>",
+        "<line x1=\"587\" y1=\"435\" x2=\"587\" y2=\"496\" stroke=\"#233443\" stroke-width=\"6\"/>",
+        "<line x1=\"661\" y1=\"434\" x2=\"661\" y2=\"496\" stroke=\"#233443\" stroke-width=\"6\"/>",
+        "<line x1=\"697\" y1=\"434\" x2=\"697\" y2=\"496\" stroke=\"#233443\" stroke-width=\"6\"/>",
+        "<line x1=\"411\" y1=\"414\" x2=\"933\" y2=\"414\" stroke=\"#8297aa\" stroke-width=\"8\"/>",
+        "<line x1=\"451\" y1=\"443\" x2=\"984\" y2=\"443\" stroke=\"#354a5e\" stroke-width=\"5\"/>",
+        "<path d=\"M828 359 H995 L975 348 M995 359 L975 370\" fill=\"none\" stroke=\"#354a5e\" stroke-width=\"5\"/>"
+      ],
+      "labels": [
+        {
+          "text": "Board travel",
+          "x": 889,
+          "y": 318,
+          "tx": 977,
+          "ty": 359
+        },
+        {
+          "text": "Circuit board",
+          "x": 234,
+          "y": 395,
+          "tx": 532,
+          "ty": 454
+        },
+        {
+          "text": "Component leads",
+          "x": 940,
+          "y": 461,
+          "tx": 698,
+          "ty": 496
+        },
+        {
+          "text": "Raised solder wave",
+          "x": 245,
+          "y": 517,
+          "tx": 688,
+          "ty": 501
+        },
+        {
+          "text": "Solder reservoir",
+          "x": 879,
+          "y": 645,
+          "tx": 864,
+          "ty": 566
+        }
+      ]
+    }
+  },
+  {
+    "name": "Adhesive Bonding",
+    "slug": "adhesive-bonding",
+    "family": "Joining",
+    "group": "Chemical Joining",
+    "overview": "Adhesive bonding joins surfaces with a layer of material between them. The layer develops strength as it sets or cures. A broad bonded area can transfer loads between parts without melting the parts or adding mechanical fasteners.",
+    "steps": [
+      "The adhesive contacts both surfaces over the joint area.",
+      "The parts hold their relative position while the bond layer develops strength.",
+      "The set layer transfers loads across the joined area."
+    ],
+    "materials": [
+      "Metals",
+      "Polymers",
+      "Fiber composites",
+      "Wood"
+    ],
+    "uses": [
+      "Composite skins and panels",
+      "Laminated panels and mixed-material housings"
+    ],
+    "diagram": {
+      "shapes": [
+        "<ellipse cx=\"744\" cy=\"615\" rx=\"391\" ry=\"33\" fill=\"#dce4eb\" stroke=\"none\" stroke-width=\"2\"/>",
+        "<polygon points=\"383,544 477,497 1067,497 973,544\" fill=\"#aab8c4\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<rect x=\"383\" y=\"544\" width=\"590\" height=\"49\" rx=\"0\" fill=\"#aab8c4\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<polygon points=\"973,544 1067,497 1067,546 973,593\" fill=\"#8297aa\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<polygon points=\"542,518 912,518 1006,470 636,470\" fill=\"#607f9d\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<polygon points=\"542,518 912,518 912,534 542,534\" fill=\"#607f9d\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<polygon points=\"912,518 1006,470 1006,486 912,534\" fill=\"#8297aa\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<polygon points=\"542,512 636,465 1006,465 912,512\" fill=\"#e8eef3\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<rect x=\"542\" y=\"512\" width=\"370\" height=\"46\" rx=\"0\" fill=\"#aab8c4\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<polygon points=\"912,512 1006,465 1006,511 912,558\" fill=\"#8297aa\" stroke=\"#354a5e\" stroke-width=\"2\"/>",
+        "<path d=\"M543 512 H914 M914 512 L1006 465\" fill=\"none\" stroke=\"#354a5e\" stroke-width=\"4\"/>",
+        "<path d=\"M545 555 H913 L1007 508\" fill=\"none\" stroke=\"#607f9d\" stroke-width=\"7\"/>",
+        "<path d=\"M605 333 V424 L594 406 M605 424 L616 406 M844 333 V424 L833 406 M844 424 L855 406\" fill=\"none\" stroke=\"#354a5e\" stroke-width=\"4\"/>",
+        "<ellipse cx=\"690\" cy=\"552\" rx=\"29\" ry=\"5\" fill=\"#607f9d\" stroke=\"none\" stroke-width=\"2\"/>"
+      ],
+      "labels": [
+        {
+          "text": "First adherend",
+          "x": 282,
+          "y": 402,
+          "tx": 600,
+          "ty": 498
+        },
+        {
+          "text": "Second adherend",
+          "x": 285,
+          "y": 607,
+          "tx": 489,
+          "ty": 574
+        },
+        {
+          "text": "Adhesive bond line",
+          "x": 921,
+          "y": 587,
+          "tx": 865,
+          "ty": 555
+        },
+        {
+          "text": "Parts held in contact",
+          "x": 877,
+          "y": 315,
+          "tx": 845,
+          "ty": 400
+        }
+      ]
+    }
+  }
+]
