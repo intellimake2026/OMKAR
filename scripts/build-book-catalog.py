@@ -274,7 +274,10 @@ def markdown(row):
         f"### 2. Process Steps\n\n{steps(row['steps'])}\n\n"
         f"### 3. Typical Materials\n\n{bullets(row['materials'])}\n\n"
         f"### 4. Applications\n\n{bullets(row['uses'])}\n\n"
-        f"### 5. Evidence\n\nThis process is listed under **{row['group']}** in "
+        f"### 5. Inputs and Outputs\n\n**Typical starting materials:** {', '.join(row['materials'])}.\n\n"
+        f"**Result shown in the process sequence:** {row['steps'][-1]}\n\n"
+        f"### 6. Diagram Callouts\n\n{bullets([item['text'] for item in row['diagram']['labels']])}\n\n"
+        f"### 7. Evidence\n\nThis process is listed under **{row['group']}** in "
         f"[Todd, Allen and Alting, {BOOK}, Industrial Press]({BOOK_URL}), ISBN 9780831130497. "
         "The introductory explanation and schematic are original to OMKAR and proposed for review. "
         "They are not copies of the book, engineering specifications, or operating instructions.\n"
@@ -289,6 +292,8 @@ def record(row, svg, alt):
     return {
         **values, "summary": summary, "description": overview,
         "applications": row["uses"], "markdown": markdown(row), "alt": alt,
+        "diagramLabels": [label["text"] for label in row["diagram"]["labels"]],
+        "diagramSteps": row["steps"],
         "diagram": f"/process-diagrams/{slug}.jpeg",
         "diagramSourceSha256": digest(svg.encode()),
     }
