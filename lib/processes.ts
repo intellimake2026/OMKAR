@@ -1,9 +1,11 @@
 import importedCatalog from "./generated/drive-catalog.json";
 import bookCatalog from "./generated/book-catalog.json";
 import { wireDrawingMarkdown } from "./wire-drawing-profile";
+import { applyProcessDiagramCatalog } from "./process-diagram-catalog";
 export type ProcessImage = {
   key: string; title: string; source: string; localSrc?: string; alt?: string;
-  details?: { labels?: string[]; steps?: string[]; notes?: string };
+  mediaIndex?: number;
+  details?: { labels?: string[]; steps?: string[]; notes?: string; reference?: string };
 };
 export type Process = {
   slug: string;
@@ -189,4 +191,4 @@ export const processes: Process[] = [
   ...(importedCatalog as Process[]), ...proposedBookProcesses,
   ...originalProcesses.filter(p => !importedCatalog.some(i => i.slug === p.slug)
     && !proposedBookProcesses.some(i => i.slug === p.slug)),
-];
+].map(applyProcessDiagramCatalog);

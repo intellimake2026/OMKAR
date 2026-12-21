@@ -434,3 +434,5 @@ button:disabled { opacity:.55; cursor:wait; }
 .diagram-guide .diagram-caveat { color:#465d6d; font-size:.88rem; }
 .diagram-labels { display:flex; flex-wrap:wrap; padding:0; margin:0 0 .8rem; gap:.35rem; list-style:none; }
 .diagram-labels li { border:1px solid #acbfce; background:#fff; border-radius:.35rem; padding:.15rem .4rem; }
+
+.diagram-image-unavailable{margin:0;padding:1.25rem;background:#f4f7fa;color:#24394d;border-bottom:1px solid #d5e0ea;}

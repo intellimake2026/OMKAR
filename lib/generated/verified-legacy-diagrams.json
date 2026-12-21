@@ -1,0 +1,56 @@
+{
+  "arbor-milling": {
+    "figures": {
+      "0": {
+        "alt": "Multiple milling cutters on a horizontal arbor above a clamped workpiece, with the arbor supported outboard.",
+        "labels": ["Arbor", "Multiple Milling Cutters", "Overarm", "Arbor Support (Outboard Bearing)", "Workpiece", "Workpiece Feed", "Spindle Rotation"],
+        "notes": "The arbor carries the cutters horizontally. The overarm and outboard bearing support the arbor as the table feeds the workpiece past the cutters."
+      }
+    }
+  },
+  "broaching": {
+    "figures": {
+      "0": {
+        "alt": "A pull broach moves across a workpiece, with roughing, semi-finishing and finishing teeth shown in sequence.",
+        "labels": ["Rise per Tooth (RPT)", "Roughing Teeth", "Semi-Finishing Teeth", "Finishing Teeth", "Workpiece", "Finished Surface", "Chip Formation"],
+        "notes": "Successive teeth take progressively deeper cuts before the finishing teeth leave the final shape. Separate examples show internal and external broaching."
+      }
+    }
+  },
+  "centerless-grinding": {
+    "visible": [1],
+    "figures": {
+      "1": {
+        "alt": "A workpiece rests on a blade between the grinding and regulating wheels; separate views show through-feed, in-feed and end-feed grinding.",
+        "labels": ["Grinding Wheel", "Workpiece (Hardened Steel Bar)", "Work-Rest Blade", "Regulating Wheel", "Thru-Feed Grinding", "In-Feed (Plunge) Grinding", "End-Feed Grinding"],
+        "notes": "The work-rest blade supports the part between the two wheels. The lower views compare a continuous pass, a radial plunge, and an axial feed against a stop."
+      }
+    }
+  },
+  "die-threading": {
+    "figures": {
+      "0": {
+        "alt": "A lathe chuck holds the rod with a round die and holder aligned to cut external threads.",
+        "labels": ["Chuck Jaws", "Workpiece (Steel Rod)", "Solid Round Die", "Die Holder", "Cutting Teeth", "Newly Cut Thread", "Workpiece Rotation"],
+        "notes": "The cutting teeth are inside the round die. Relative rotation and axial advance form the external thread along the rod."
+      }
+    }
+  },
+  "gear-shaping": {
+    "figures": {
+      "0": {
+        "alt": "A pinion-shaped cutter strokes along its axis while the cutter and gear blank rotate together to generate teeth.",
+        "labels": ["Cutter Spindle", "Pinion-Shaped Cutter", "Reciprocating Cutting Motion", "Workpiece Blank", "Workpiece Rotary Feed Motion (Synchronized with Cutter)", "Generated Gear Profile", "Chip Formation"],
+        "notes": "The pinion cutter makes repeated axial strokes, unlike a continuously rotating hob. Synchronized rotation generates the tooth geometry around the blank."
+      }
+    }
+  },
+  "wire-drawing": {
+    "figures": {
+      "0": {
+        "labels": ["Incoming rod", "Drawing die", "Drawn wire", "Pull direction", "Die holder"],
+        "notes": "The cutaway shows one pass. The wire leaves the die with a smaller diameter; the die compresses the material rather than removing chips."
+      }
+    }
+  }
+}

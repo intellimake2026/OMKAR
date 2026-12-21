@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2816" height="1536" viewBox="0 0 1408 768" font-family="Helvetica, Arial, sans-serif" fill="#1d2832">
+<defs><marker id="leader" markerWidth="9" markerHeight="7" refX="7" refY="3.5" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L8 3.5 L0 7 Z" fill="#1d2832"/></marker><marker id="motion" markerWidth="9" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L9 4 L0 8 L2 4 Z" fill="#1d2832"/></marker><pattern id="section" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><rect width="10" height="10" fill="#cbd8e2"/><path d="M0 0V10" stroke="#64829c" stroke-width="2"/></pattern></defs>
+<rect width="1408" height="768" fill="#fff"/><text x="52" y="104" font-size="67" font-weight="900" letter-spacing=".3">CASTING</text><path d="M53 120H1355" fill="none" stroke="#dce5ed" stroke-width="2"/><text x="54" y="732" font-size="16" letter-spacing="1.1" fill="#526576">GRAVITY-FED METAL CASTING EXAMPLE • CONCEPT DIAGRAM • NOT TO SCALE</text>
+<g stroke-linecap="round" stroke-linejoin="round"><ellipse cx="725" cy="638" rx="431" ry="29" fill="#dce5ed" stroke="none" stroke-width="2.2"/>
+<polygon points="362,528 443,490.74 1030,490.74 949,528" fill="#cbd8e2" stroke="#1d2832" stroke-width="2.2"/>
+<rect x="362" y="528" width="587" height="79" rx="0" fill="#aabac7" stroke="#1d2832" stroke-width="2.2"/>
+<polygon points="949,528 1030,490.74 1030,569.74 949,607" fill="#64829c" stroke="#1d2832" stroke-width="2.2"/>
+<polygon points="410,440 466,413 935,413 1009,442 947,473 414,473" fill="#ebf1f5" stroke="#1d2832" stroke-width="2.2"/>
+<rect x="410" y="441" width="540" height="87" rx="0" fill="#aabac7" stroke="#1d2832" stroke-width="2.2"/>
+<polygon points="950,440 1009,414 1009,500 950,528" fill="#64829c" stroke="#1d2832" stroke-width="2.2"/>
+<polygon points="488,441 543,416 897,416 841,441 841,582 488,582" fill="url(#section)" stroke="#354c61" stroke-width="2"/>
+<path d="M586 414 H659 L642 443 V520 H725 L745 488 H868 Q890 492 896 514 L888 555 H777 L735 542 H625 Q613 542 613 528 V443 Z" fill="#354c61" stroke="#1d2832" stroke-width="3" />
+<path d="M608 430 H644 L632 449 V525 H730 L749 498 H866 Q881 497 885 515 L879 546 H780 L736 534 H632 V449 Z" fill="#64829c" stroke="#354c61" stroke-width="2" />
+<path d="M768 500 L803 483 L853 483 L868 497 L849 516 L795 516 Z" fill="#aabac7" stroke="#354c61" stroke-width="2" />
+<path d="M574 319 Q530 313 509 281 L476 238 L509 221 L548 253 L597 266 L618 302 Z" fill="#aabac7" stroke="#354c61" stroke-width="2" />
+<ellipse cx="529" cy="249" rx="44" ry="15" fill="#cbd8e2" stroke="#354c61" stroke-width="2"/>
+<line x1="478" y1="239" x2="425" y2="221" stroke="#354c61" stroke-width="13" />
+<path d="M594 275 Q618 284 624 312 Q628 342 629 414 L616 414 Q617 353 609 329 Q600 311 587 305 Z" fill="#64829c" stroke="#354c61" stroke-width="2" />
+<path d="M664 461 V505 Q669 516 697 515" fill="none" stroke="#1d2832" stroke-width="4" marker-end="url(#motion)"/>
+<path d="M754 565 H830" fill="none" stroke="#1d2832" stroke-width="4" marker-end="url(#motion)"/></g><g stroke-linecap="round" stroke-linejoin="round"><path d="M278,259 H355.5 L385.5,240 L512,250" fill="none" stroke="#1d2832" stroke-width="2.5" marker-end="url(#leader)"/>
+<text x="278" y="252" font-size="22" font-weight="800" text-anchor="start" paint-order="stroke" stroke="#fff" stroke-width="3">LADLE</text>
+<path d="M340,355 H505 L535,336 L616,331" fill="none" stroke="#1d2832" stroke-width="2.5" marker-end="url(#leader)"/>
+<text x="340" y="348" font-size="22" font-weight="800" text-anchor="start" paint-order="stroke" stroke="#fff" stroke-width="3">MOLTEN METAL</text>
+<path d="M281,434 H421 L451,415 L606,421" fill="none" stroke="#1d2832" stroke-width="2.5" marker-end="url(#leader)"/>
+<text x="281" y="427" font-size="22" font-weight="800" text-anchor="start" paint-order="stroke" stroke="#fff" stroke-width="3">MOLD INLET</text>
+<path d="M172,564 H349.5 L379.5,545 L414,525" fill="none" stroke="#1d2832" stroke-width="2.5" marker-end="url(#leader)"/>
+<text x="172" y="557" font-size="22" font-weight="800" text-anchor="start" paint-order="stroke" stroke="#fff" stroke-width="3">TWO-PART MOLD</text>
+<path d="M1275,397 H1122.5 L1092.5,416 L877,517" fill="none" stroke="#1d2832" stroke-width="2.5" marker-end="url(#leader)"/>
+<text x="1275" y="390" font-size="22" font-weight="800" text-anchor="end" paint-order="stroke" stroke="#fff" stroke-width="3">MOLD CAVITY</text>
+<path d="M1349,488 H984 L954,507 L823,496" fill="none" stroke="#1d2832" stroke-width="2.5" marker-end="url(#leader)"/>
+<text x="1349" y="481" font-size="22" font-weight="800" text-anchor="end" paint-order="stroke" stroke="#fff" stroke-width="3">CORE SHAPES AN INTERNAL VOID</text>
+<path d="M1319,634 H966.5 L936.5,615 L796,565" fill="none" stroke="#1d2832" stroke-width="2.5" marker-end="url(#leader)"/>
+<text x="1319" y="627" font-size="22" font-weight="800" text-anchor="end" paint-order="stroke" stroke="#fff" stroke-width="3">METAL FLOWS INTO THE CAVITY</text></g></svg>

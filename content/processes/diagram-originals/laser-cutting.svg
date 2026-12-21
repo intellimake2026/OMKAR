@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2816" height="1536" viewBox="0 0 1408 768" font-family="Helvetica, Arial, sans-serif" fill="#1d2832">
+<defs><marker id="leader" markerWidth="9" markerHeight="7" refX="7" refY="3.5" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L8 3.5 L0 7 Z" fill="#1d2832"/></marker><marker id="motion" markerWidth="9" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L9 4 L0 8 L2 4 Z" fill="#1d2832"/></marker><pattern id="section" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><rect width="10" height="10" fill="#cbd8e2"/><path d="M0 0V10" stroke="#64829c" stroke-width="2"/></pattern></defs>
+<rect width="1408" height="768" fill="#fff"/><text x="52" y="104" font-size="67" font-weight="900" letter-spacing=".3">LASER CUTTING</text><path d="M53 120H1355" fill="none" stroke="#dce5ed" stroke-width="2"/><text x="54" y="732" font-size="16" letter-spacing="1.1" fill="#526576">SHEET FUSION CUTTING EXAMPLE; CUTAWAY VIEW • CONCEPT DIAGRAM • NOT TO SCALE</text>
+<g stroke-linecap="round" stroke-linejoin="round"><ellipse cx="706" cy="639" rx="427" ry="30" fill="#dce5ed" stroke="none" stroke-width="2.2"/>
+<polygon points="347,563 446,517.46 1089,517.46 990,563" fill="#cbd8e2" stroke="#1d2832" stroke-width="2.2"/>
+<rect x="347" y="563" width="643" height="43" rx="0" fill="#aabac7" stroke="#1d2832" stroke-width="2.2"/>
+<polygon points="990,563 1089,517.46 1089,560.46 990,606" fill="#64829c" stroke="#1d2832" stroke-width="2.2"/>
+<polygon points="384,558 439,534 442,551 388,578" fill="#64829c" stroke="#354c61" stroke-width="1.5"/>
+<polygon points="459,558 514,534 517,551 463,578" fill="#64829c" stroke="#354c61" stroke-width="1.5"/>
+<polygon points="534,558 589,534 592,551 538,578" fill="#64829c" stroke="#354c61" stroke-width="1.5"/>
+<polygon points="609,558 664,534 667,551 613,578" fill="#64829c" stroke="#354c61" stroke-width="1.5"/>
+<polygon points="684,558 739,534 742,551 688,578" fill="#64829c" stroke="#354c61" stroke-width="1.5"/>
+<polygon points="759,558 814,534 817,551 763,578" fill="#64829c" stroke="#354c61" stroke-width="1.5"/>
+<polygon points="834,558 889,534 892,551 838,578" fill="#64829c" stroke="#354c61" stroke-width="1.5"/>
+<polygon points="909,558 964,534 967,551 913,578" fill="#64829c" stroke="#354c61" stroke-width="1.5"/>
+<polygon points="418,509 530,457.48 1041,457.48 929,509" fill="#ebf1f5" stroke="#1d2832" stroke-width="2.2"/>
+<rect x="418" y="509" width="511" height="29" rx="0" fill="#aabac7" stroke="#1d2832" stroke-width="2.2"/>
+<polygon points="929,509 1041,457.48 1041,486.48 929,538" fill="#64829c" stroke="#1d2832" stroke-width="2.2"/>
+<path d="M584 496 Q591 480 626 477 H695 Q723 477 744 465 L766 455 H836 L855 470 L796 503 H637 L620 508 H589 Z" fill="#64829c" stroke="#354c61" stroke-width="2" />
+<polygon points="721,476 737,468 844,468 854,476 799,503 678,503" fill="#cbd8e2" stroke="#354c61" stroke-width="2"/>
+<path d="M716 475 L701 484 L786 484 L824 467" fill="none" stroke="#354c61" stroke-width="5" />
+<path d="M701 484 L687 491" fill="none" stroke="#64829c" stroke-width="4" />
+<polygon points="635,242 696,213.94 859,213.94 798,242" fill="#cbd8e2" stroke="#1d2832" stroke-width="2.2"/>
+<rect x="635" y="242" width="163" height="93" rx="0" fill="#aabac7" stroke="#1d2832" stroke-width="2.2"/>
+<polygon points="798,242 859,213.94 859,306.94 798,335" fill="#64829c" stroke="#1d2832" stroke-width="2.2"/>
+<path d="M657 332 V384 Q708 420 759 384 V332 Z" fill="#64829c" stroke="#1d2832" stroke-width="2.2" />
+<ellipse cx="708" cy="332" rx="51" ry="18" fill="#ebf1f5" stroke="#1d2832" stroke-width="2.2"/>
+<path d="M658 384 H758 L733 427 H682 Z" fill="#aabac7" stroke="#354c61" stroke-width="2" />
+<ellipse cx="708" cy="426" rx="25" ry="8" fill="#354c61" stroke="#1d2832" stroke-width="2.2"/>
+<polygon points="697,431 719,431 709,482" fill="#64829c" stroke="#354c61" stroke-width="1.5"/>
+<line x1="708" y1="434" x2="709" y2="485" stroke="#ebf1f5" stroke-width="2.6" />
+<path d="M676 433 Q685 464 695 480 M741 433 Q731 464 723 480" fill="none" stroke="#64829c" stroke-width="3" />
+<path d="M705 491 L694 532 M714 494 L727 529 M711 510 V544" fill="none" stroke="#354c61" stroke-width="2.4" />
+<ellipse cx="695" cy="536" rx="3.6" ry="5" fill="#64829c" stroke="#354c61" stroke-width="1"/>
+<ellipse cx="727" cy="535" rx="4" ry="3.4" fill="#64829c" stroke="#354c61" stroke-width="1"/>
+<ellipse cx="708" cy="551" rx="3.7" ry="6" fill="#64829c" stroke="#354c61" stroke-width="1"/>
+<path d="M802 412 L858 385" fill="none" stroke="#1d2832" stroke-width="4" marker-end="url(#motion)"/>
+<path d="M888 515 H957" fill="none" stroke="#1d2832" stroke-width="4" marker-end="url(#motion)"/></g><g stroke-linecap="round" stroke-linejoin="round"><path d="M308,245 H573 L603,264 L665,282" fill="none" stroke="#1d2832" stroke-width="2.5" marker-end="url(#leader)"/>
+<text x="308" y="238" font-size="22" font-weight="800" text-anchor="start" paint-order="stroke" stroke="#fff" stroke-width="3">OPTICAL CUTTING HEAD</text>
+<path d="M247,371 H487 L517,390 L709,452" fill="none" stroke="#1d2832" stroke-width="2.5" marker-end="url(#leader)"/>
+<text x="247" y="364" font-size="22" font-weight="800" text-anchor="start" paint-order="stroke" stroke="#fff" stroke-width="3">FOCUSED LASER BEAM</text>
+<path d="M290,449 H430 L460,468 L682,464" fill="none" stroke="#1d2832" stroke-width="2.5" marker-end="url(#leader)"/>
+<text x="290" y="442" font-size="22" font-weight="800" text-anchor="start" paint-order="stroke" stroke="#fff" stroke-width="3">ASSIST GAS</text>
+<path d="M220,558 H422.5 L452.5,539 L442,520" fill="none" stroke="#1d2832" stroke-width="2.5" marker-end="url(#leader)"/>
+<text x="220" y="551" font-size="22" font-weight="800" text-anchor="start" paint-order="stroke" stroke="#fff" stroke-width="3">SHEET WORKPIECE</text>
+<path d="M1227,371 H1074.5 L1044.5,390 L852,388" fill="none" stroke="#1d2832" stroke-width="2.5" marker-end="url(#leader)"/>
+<text x="1227" y="364" font-size="22" font-weight="800" text-anchor="end" paint-order="stroke" stroke="#fff" stroke-width="3">HEAD TRAVEL</text>
+<path d="M1225,476 H1110 L1080,495 L809,475" fill="none" stroke="#1d2832" stroke-width="2.5" marker-end="url(#leader)"/>
+<text x="1225" y="469" font-size="22" font-weight="800" text-anchor="end" paint-order="stroke" stroke="#fff" stroke-width="3">CUT KERF</text>
+<path d="M1243,571 H1065.5 L1035.5,552 L956,542" fill="none" stroke="#1d2832" stroke-width="2.5" marker-end="url(#leader)"/>
+<text x="1243" y="564" font-size="22" font-weight="800" text-anchor="end" paint-order="stroke" stroke="#fff" stroke-width="3">SUPPORT SLATS</text>
+<path d="M1222,632 H1044.5 L1014.5,613 L711,534" fill="none" stroke="#1d2832" stroke-width="2.5" marker-end="url(#leader)"/>
+<text x="1222" y="625" font-size="22" font-weight="800" text-anchor="end" paint-order="stroke" stroke="#fff" stroke-width="3">EXPELLED MELT</text></g></svg>

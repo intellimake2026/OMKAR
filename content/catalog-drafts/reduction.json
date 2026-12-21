@@ -21,43 +21,68 @@
     ],
     "diagram": {
       "shapes": [
-        "<polygon points=\"320,540 408,498 1068,498 980,540\" fill=\"#dce4eb\" stroke=\"#34495d\" stroke-width=\"3\"/>",
-        "<polygon points=\"980,540 1068,498 1068,537 980,579\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
-        "<rect x=\"320\" y=\"540\" width=\"660\" height=\"39\" rx=\"0\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
-        "<polygon points=\"440,475 514,439 939,439 865,475\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\"/>",
-        "<polygon points=\"865,475 939,439 939,479 865,515\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
-        "<rect x=\"440\" y=\"475\" width=\"425\" height=\"40\" rx=\"0\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
-        "<rect x=\"630\" y=\"232\" width=\"80\" height=\"115\" rx=\"3\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
-        "<polygon points=\"650,348 708,348 697,462 674,477 661,433\" fill=\"#667583\" stroke=\"#34495d\" stroke-width=\"3\"/>",
-        "<line x1=\"508\" y1=\"482\" x2=\"632\" y2=\"482\" stroke=\"#5c7896\" stroke-width=\"4\" stroke-linecap=\"round\"/>",
-        "<line x1=\"527\" y1=\"491\" x2=\"626\" y2=\"491\" stroke=\"#5c7896\" stroke-width=\"3\" stroke-linecap=\"round\"/>",
-        "<line x1=\"548\" y1=\"301\" x2=\"466\" y2=\"301\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
-        "<polygon points=\"466,301 484,309 484,293\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"2\"/>",
-        "<line x1=\"740\" y1=\"301\" x2=\"828\" y2=\"301\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
-        "<polygon points=\"828,301 810,293 810,309\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"2\"/>",
-        "<path d=\"M 666 476 q -21 -22 -44 -12\" fill=\"none\" stroke=\"#5c7896\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>"
+        "<polygon points=\"145,551 233,509 677,509 589,551\" fill=\"#dce4eb\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"589,551 677,509 677,548 589,590\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"145\" y=\"551\" width=\"444\" height=\"39\" rx=\"0\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"242,463 300,435 592,435 534,463\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"534,463 592,435 592,489 534,517\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"242\" y=\"463\" width=\"292\" height=\"54\" rx=\"0\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"257,441 304,418 560,418 513,441\" fill=\"#dce4eb\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"513,441 560,418 560,443 513,466\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"257\" y=\"441\" width=\"256\" height=\"25\" rx=\"0\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"367\" y=\"250\" width=\"56\" height=\"90\" rx=\"3\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"379,337 417,337 408,427 389,443 378,408\" fill=\"#667583\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<line x1=\"278\" y1=\"450\" x2=\"354\" y2=\"450\" stroke=\"#5c7896\" stroke-width=\"4\" stroke-linecap=\"round\"/>",
+        "<rect x=\"941\" y=\"248\" width=\"63\" height=\"94\" rx=\"3\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"951,342 992,342 985,429 964,444 954,419\" fill=\"#667583\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"731,552 819,510 1274,510 1186,552\" fill=\"#dce4eb\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"1186,552 1274,510 1274,549 1186,591\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"731\" y=\"552\" width=\"455\" height=\"39\" rx=\"0\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"804,463 862,435 1166,435 1108,463\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"1108,463 1166,435 1166,488 1108,516\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"804\" y=\"463\" width=\"304\" height=\"53\" rx=\"0\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"819,441 866,418 1134,418 1087,441\" fill=\"#dce4eb\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"1087,441 1134,418 1134,443 1087,466\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"819\" y=\"441\" width=\"268\" height=\"25\" rx=\"0\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<line x1=\"866\" y1=\"450\" x2=\"937\" y2=\"450\" stroke=\"#5c7896\" stroke-width=\"4\" stroke-linecap=\"round\"/>",
+        "<line x1=\"697\" y1=\"240\" x2=\"697\" y2=\"621\" stroke=\"#cdd7e1\" stroke-width=\"3\" stroke-linecap=\"round\"/>",
+        "<line x1=\"334\" y1=\"309\" x2=\"268\" y2=\"309\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"268,309 286,317 286,301\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"2\"/>",
+        "<line x1=\"448\" y1=\"310\" x2=\"520\" y2=\"310\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"520,310 502,302 502,318\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"2\"/>",
+        "<line x1=\"917\" y1=\"527\" x2=\"830\" y2=\"527\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"830,527 848,535 848,519\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"2\"/>",
+        "<line x1=\"1015\" y1=\"527\" x2=\"1110\" y2=\"527\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"1110,527 1092,519 1092,535\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"2\"/>"
       ],
       "labels": [
         {
-          "text": "Reciprocating motion",
-          "x": 345,
-          "y": 246,
-          "tx": 511,
-          "ty": 302
+          "text": "Shaper: moving tool",
+          "x": 155,
+          "y": 223,
+          "tx": 360,
+          "ty": 308
         },
         {
-          "text": "Single-point tool",
-          "x": 895,
-          "y": 285,
-          "tx": 686,
-          "ty": 415
+          "text": "Shaper: fixed work",
+          "x": 145,
+          "y": 631,
+          "tx": 271,
+          "ty": 482
         },
         {
-          "text": "Workpiece face",
-          "x": 953,
-          "y": 482,
-          "tx": 841,
-          "ty": 470
+          "text": "Planer: fixed tool",
+          "x": 844,
+          "y": 217,
+          "tx": 983,
+          "ty": 292
+        },
+        {
+          "text": "Planer: moving table",
+          "x": 884,
+          "y": 646,
+          "tx": 1071,
+          "ty": 528
         }
       ]
     }
@@ -154,48 +179,56 @@
     ],
     "diagram": {
       "shapes": [
-        "<polygon points=\"318,470 420,410 905,410 809,470\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\"/>",
-        "<polygon points=\"750,415 1000,415 1080,369 830,369\" fill=\"#dce4eb\" stroke=\"#34495d\" stroke-width=\"3\"/>",
-        "<polygon points=\"703,443 952,443 1032,398 779,398\" fill=\"#dce4eb\" stroke=\"#34495d\" stroke-width=\"3\"/>",
-        "<polygon points=\"650,473 900,473 981,428 729,428\" fill=\"#dce4eb\" stroke=\"#34495d\" stroke-width=\"3\"/>",
-        "<path d=\"M 430 311 H 892 V 345 H 430 A 19 17 0 0 1 430 311 Z\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
-        "<ellipse cx=\"892\" cy=\"328\" rx=\"19\" ry=\"17\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\"/>",
-        "<ellipse cx=\"892\" cy=\"328\" rx=\"7\" ry=\"6.12\" fill=\"#486071\" stroke=\"#34495d\" stroke-width=\"2\"/>",
-        "<path d=\"M 391 465 H 839 V 499 H 391 A 19 17 0 0 1 391 465 Z\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
-        "<ellipse cx=\"839\" cy=\"482\" rx=\"19\" ry=\"17\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\"/>",
-        "<ellipse cx=\"839\" cy=\"482\" rx=\"7\" ry=\"6.12\" fill=\"#486071\" stroke=\"#34495d\" stroke-width=\"2\"/>",
-        "<ellipse cx=\"550\" cy=\"339\" rx=\"36\" ry=\"84\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
-        "<ellipse cx=\"681\" cy=\"339\" rx=\"36\" ry=\"84\" fill=\"#667583\" stroke=\"#34495d\" stroke-width=\"3\"/>",
-        "<ellipse cx=\"812\" cy=\"339\" rx=\"36\" ry=\"84\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
-        "<ellipse cx=\"521\" cy=\"482\" rx=\"32\" ry=\"69\" fill=\"#667583\" stroke=\"#34495d\" stroke-width=\"3\"/>",
-        "<ellipse cx=\"652\" cy=\"482\" rx=\"32\" ry=\"69\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
-        "<ellipse cx=\"783\" cy=\"482\" rx=\"32\" ry=\"69\" fill=\"#667583\" stroke=\"#34495d\" stroke-width=\"3\"/>",
-        "<line x1=\"340\" y1=\"520\" x2=\"450\" y2=\"520\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
-        "<polygon points=\"450,520 432,512 432,528\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"2\"/>",
-        "<line x1=\"981\" y1=\"512\" x2=\"1100\" y2=\"512\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
-        "<polygon points=\"1100,512 1082,504 1082,520\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"2\"/>"
+        "<polygon points=\"337,493 459,394 1023,394 901,493\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"459,394 568,306 710,306 601,394\" fill=\"#dce4eb\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"605,394 714,306 854,306 745,394\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"750,394 859,306 998,306 889,394\" fill=\"#dce4eb\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<polygon points=\"896,394 1005,306 1132,306 1023,394\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<path d=\"M 366 312 H 1007 V 344 H 366 A 19 16 0 0 1 366 312 Z\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"1007\" cy=\"328\" rx=\"19\" ry=\"16\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<ellipse cx=\"1007\" cy=\"328\" rx=\"7\" ry=\"5.76\" fill=\"#486071\" stroke=\"#34495d\" stroke-width=\"2\"/>",
+        "<path d=\"M 357 450 H 991 V 482 H 357 A 19 16 0 0 1 357 450 Z\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<ellipse cx=\"991\" cy=\"466\" rx=\"19\" ry=\"16\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<ellipse cx=\"991\" cy=\"466\" rx=\"7\" ry=\"5.76\" fill=\"#486071\" stroke=\"#34495d\" stroke-width=\"2\"/>",
+        "<ellipse cx=\"577\" cy=\"342\" rx=\"30\" ry=\"72\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<ellipse cx=\"722\" cy=\"342\" rx=\"30\" ry=\"72\" fill=\"#667583\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<ellipse cx=\"867\" cy=\"342\" rx=\"30\" ry=\"72\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<ellipse cx=\"560\" cy=\"462\" rx=\"28\" ry=\"66\" fill=\"#667583\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<ellipse cx=\"705\" cy=\"462\" rx=\"28\" ry=\"66\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<ellipse cx=\"850\" cy=\"462\" rx=\"28\" ry=\"66\" fill=\"#667583\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<line x1=\"318\" y1=\"497\" x2=\"416\" y2=\"419\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"416,419 397,424 407,436\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"2\"/>",
+        "<line x1=\"1030\" y1=\"373\" x2=\"1139\" y2=\"283\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+        "<polygon points=\"1139,283 1120,288 1130,301\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"2\"/>"
       ],
       "labels": [
         {
-          "text": "Circular knife stack",
-          "x": 307,
-          "y": 221,
-          "tx": 550,
-          "ty": 272
+          "text": "Opposed rotary knives",
+          "x": 169,
+          "y": 224,
+          "tx": 566,
+          "ty": 397
         },
         {
-          "text": "Upper arbor",
-          "x": 986,
-          "y": 272,
-          "tx": 875,
-          "ty": 329
+          "text": "Arbor across the strip",
+          "x": 974,
+          "y": 229,
+          "tx": 978,
+          "ty": 326
         },
         {
-          "text": "Divided strips",
-          "x": 965,
-          "y": 567,
-          "tx": 979,
-          "ty": 444
+          "text": "Wide strip enters",
+          "x": 148,
+          "y": 544,
+          "tx": 381,
+          "ty": 464
+        },
+        {
+          "text": "Narrow strips exit",
+          "x": 1058,
+          "y": 427,
+          "tx": 1060,
+          "ty": 348
         }
       ]
     }
@@ -240,31 +273,38 @@
       "labels": [
         {
           "text": "Die board",
-          "x": 334,
-          "y": 240,
-          "tx": 486,
-          "ty": 271
+          "x": 252,
+          "y": 205,
+          "tx": 487,
+          "ty": 270
         },
         {
-          "text": "Shaped steel rule",
-          "x": 952,
-          "y": 371,
-          "tx": 801,
-          "ty": 397
+          "text": "Sharpened perimeter rule",
+          "x": 997,
+          "y": 353,
+          "tx": 811,
+          "ty": 398
         },
         {
           "text": "Sheet stock",
-          "x": 267,
-          "y": 499,
-          "tx": 424,
-          "ty": 504
+          "x": 176,
+          "y": 466,
+          "tx": 435,
+          "ty": 494
         },
         {
-          "text": "Backing surface",
-          "x": 1019,
-          "y": 619,
-          "tx": 955,
-          "ty": 547
+          "text": "Blank outline",
+          "x": 310,
+          "y": 617,
+          "tx": 580,
+          "ty": 508
+        },
+        {
+          "text": "Flat backing surface",
+          "x": 1015,
+          "y": 617,
+          "tx": 967,
+          "ty": 551
         }
       ]
     }
@@ -311,24 +351,31 @@
       "labels": [
         {
           "text": "Oscillating fine stone",
-          "x": 345,
-          "y": 257,
-          "tx": 593,
-          "ty": 407
+          "x": 188,
+          "y": 224,
+          "tx": 592,
+          "ty": 405
         },
         {
           "text": "Rotating part",
-          "x": 990,
-          "y": 290,
-          "tx": 965,
-          "ty": 445
+          "x": 1016,
+          "y": 300,
+          "tx": 961,
+          "ty": 447
         },
         {
           "text": "Worked surface band",
-          "x": 310,
-          "y": 521,
-          "tx": 555,
+          "x": 131,
+          "y": 589,
+          "tx": 551,
           "ty": 482
+        },
+        {
+          "text": "Stone oscillation",
+          "x": 790,
+          "y": 240,
+          "tx": 770,
+          "ty": 307
         }
       ]
     }
@@ -378,31 +425,38 @@
       "labels": [
         {
           "text": "Abrasive wheel",
-          "x": 340,
-          "y": 259,
+          "x": 296,
+          "y": 230,
           "tx": 586,
           "ty": 300
         },
         {
-          "text": "Grinding contact",
-          "x": 918,
-          "y": 352,
-          "tx": 721,
-          "ty": 429
+          "text": "Wheel-work contact",
+          "x": 933,
+          "y": 371,
+          "tx": 709,
+          "ty": 436
         },
         {
-          "text": "Workpiece and chuck",
-          "x": 994,
-          "y": 485,
-          "tx": 824,
-          "ty": 484
+          "text": "Workpiece",
+          "x": 998,
+          "y": 460,
+          "tx": 819,
+          "ty": 474
         },
         {
-          "text": "Table traverse",
-          "x": 449,
-          "y": 655,
-          "tx": 533,
-          "ty": 550
+          "text": "Workholding chuck",
+          "x": 1020,
+          "y": 534,
+          "tx": 860,
+          "ty": 518
+        },
+        {
+          "text": "Reciprocating table",
+          "x": 475,
+          "y": 651,
+          "tx": 535,
+          "ty": 549
         }
       ]
     }
@@ -451,29 +505,37 @@
         "<path d=\"M 668 421 l 10 7.48 l -10 9.520000000000001\" fill=\"none\" stroke=\"#34495d\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
         "<line x1=\"789\" y1=\"252\" x2=\"789\" y2=\"361\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
         "<polygon points=\"789,361 797,343 781,343\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"2\"/>",
-        "<path d=\"M 629 264 C 610 236 638 214 664 217\" fill=\"none\" stroke=\"#5c7896\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>"
+        "<path d=\"M 629 264 C 610 236 638 214 664 217\" fill=\"none\" stroke=\"#5c7896\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M 650 450 Q 698 476 745 452 M 655 456 Q 697 480 741 458\" fill=\"none\" stroke=\"#cdd7e1\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>"
       ],
       "labels": [
         {
           "text": "Fluted cutting tap",
-          "x": 350,
-          "y": 263,
-          "tx": 690,
-          "ty": 358
+          "x": 290,
+          "y": 251,
+          "tx": 689,
+          "ty": 356
+        },
+        {
+          "text": "Advance on the hole axis",
+          "x": 873,
+          "y": 289,
+          "tx": 789,
+          "ty": 329
         },
         {
           "text": "Prepared hole",
-          "x": 935,
-          "y": 396,
-          "tx": 749,
-          "ty": 430
+          "x": 1003,
+          "y": 401,
+          "tx": 743,
+          "ty": 439
         },
         {
-          "text": "Workpiece",
-          "x": 928,
-          "y": 518,
-          "tx": 835,
-          "ty": 491
+          "text": "Developing internal thread",
+          "x": 956,
+          "y": 570,
+          "tx": 714,
+          "ty": 461
         }
       ]
     }
@@ -661,31 +723,31 @@
       "labels": [
         {
           "text": "Vertical boring tool",
-          "x": 362,
-          "y": 236,
+          "x": 295,
+          "y": 232,
           "tx": 718,
           "ty": 358
         },
         {
-          "text": "Bore wall",
-          "x": 972,
-          "y": 384,
-          "tx": 749,
-          "ty": 470
+          "text": "Internal bore wall",
+          "x": 990,
+          "y": 357,
+          "tx": 751,
+          "ty": 466
         },
         {
-          "text": "Large rotating workpiece",
-          "x": 941,
-          "y": 529,
-          "tx": 820,
+          "text": "Rotating workpiece",
+          "x": 1002,
+          "y": 506,
+          "tx": 826,
           "ty": 480
         },
         {
           "text": "Horizontal table",
-          "x": 321,
-          "y": 620,
-          "tx": 438,
-          "ty": 559
+          "x": 239,
+          "y": 624,
+          "tx": 436,
+          "ty": 558
         }
       ]
     }
@@ -744,24 +806,31 @@
       "labels": [
         {
           "text": "Loose finishing media",
-          "x": 300,
-          "y": 281,
+          "x": 222,
+          "y": 252,
           "tx": 567,
           "ty": 380
         },
         {
           "text": "Small workpieces",
-          "x": 980,
+          "x": 978,
           "y": 282,
           "tx": 795,
           "ty": 385
         },
         {
           "text": "Vibrating bowl",
-          "x": 992,
-          "y": 554,
+          "x": 1028,
+          "y": 586,
           "tx": 902,
           "ty": 523
+        },
+        {
+          "text": "Media circulation",
+          "x": 540,
+          "y": 226,
+          "tx": 672,
+          "ty": 311
         }
       ]
     }
@@ -805,32 +874,39 @@
       ],
       "labels": [
         {
-          "text": "Shaped electrode",
-          "x": 344,
-          "y": 268,
+          "text": "Shaped tool electrode",
+          "x": 292,
+          "y": 218,
           "tx": 619,
           "ty": 330
         },
         {
           "text": "Discharge gap",
-          "x": 933,
-          "y": 334,
+          "x": 983,
+          "y": 313,
           "tx": 683,
-          "ty": 470
+          "ty": 477
         },
         {
           "text": "Workpiece recess",
-          "x": 1090,
-          "y": 556,
-          "tx": 742,
-          "ty": 484
+          "x": 1075,
+          "y": 553,
+          "tx": 758,
+          "ty": 477
         },
         {
-          "text": "Dielectric",
-          "x": 329,
-          "y": 539,
-          "tx": 424,
-          "ty": 453
+          "text": "Dielectric bath",
+          "x": 129,
+          "y": 585,
+          "tx": 426,
+          "ty": 451
+        },
+        {
+          "text": "Electrode feed",
+          "x": 871,
+          "y": 235,
+          "tx": 818,
+          "ty": 352
         }
       ]
     }
@@ -862,47 +938,54 @@
         "<polygon points=\"1009,434 1087,408.4 1087,522 1009,550\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
         "<polygon points=\"328,434 1009,434 1009,550 328,550\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
         "<polygon points=\"356,452 436,418 1051,418 991,452\" fill=\"#b8cbdc\" stroke=\"#34495d\" stroke-width=\"3\"/>",
-        "<rect x=\"550\" y=\"291\" width=\"474\" height=\"40\" rx=\"3\" fill=\"#667583\" stroke=\"#34495d\" stroke-width=\"3\"/>",
-        "<ellipse cx=\"688\" cy=\"321\" rx=\"123\" ry=\"108\" fill=\"#486071\" stroke=\"#34495d\" stroke-width=\"3\"/>",
-        "<ellipse cx=\"658\" cy=\"333\" rx=\"123\" ry=\"108\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
-        "<ellipse cx=\"658\" cy=\"333\" rx=\"30\" ry=\"26\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<rect x=\"550\" y=\"271\" width=\"474\" height=\"40\" rx=\"3\" fill=\"#667583\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<ellipse cx=\"688\" cy=\"301\" rx=\"123\" ry=\"105\" fill=\"#486071\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<ellipse cx=\"658\" cy=\"313\" rx=\"123\" ry=\"105\" fill=\"#5c7896\" stroke=\"#34495d\" stroke-width=\"3\"/>",
+        "<ellipse cx=\"658\" cy=\"313\" rx=\"30\" ry=\"25\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\"/>",
         "<polygon points=\"520,459 593,432 894,432 822,460\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\"/>",
         "<rect x=\"520\" y=\"460\" width=\"302\" height=\"55\" rx=\"3\" fill=\"#667583\" stroke=\"#34495d\" stroke-width=\"3\"/>",
-        "<path d=\"M 627 440 l 8 4.48 l -8 3.5 l 8 6.02\" fill=\"none\" stroke=\"#5c7896\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
-        "<path d=\"M 658 441 l 11 4.8 l -11 3.75 l 11 6.45\" fill=\"none\" stroke=\"#5c7896\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
-        "<path d=\"M 690 441 l 8 4.48 l -8 3.5 l 8 6.02\" fill=\"none\" stroke=\"#5c7896\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
-        "<path d=\"M 564 236 C 595 197 688 193 723 220\" fill=\"none\" stroke=\"#5c7896\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M 626 417 l 8 6.08 l -8 4.75 l 8 8.17\" fill=\"none\" stroke=\"#5c7896\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M 656 420 l 11 5.44 l -11 4.25 l 11 7.31\" fill=\"none\" stroke=\"#5c7896\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M 686 418 l 8 6.08 l -8 4.75 l 8 8.17\" fill=\"none\" stroke=\"#5c7896\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M 564 220 C 595 186 688 182 723 207\" fill=\"none\" stroke=\"#5c7896\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
         "<line x1=\"548\" y1=\"557\" x2=\"675\" y2=\"557\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
         "<polygon points=\"675,557 657,549 657,565\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"2\"/>"
       ],
       "labels": [
         {
-          "text": "Conductive wheel",
-          "x": 337,
-          "y": 228,
-          "tx": 585,
-          "ty": 269
+          "text": "Rotating conductive wheel",
+          "x": 176,
+          "y": 225,
+          "tx": 557,
+          "ty": 294
         },
         {
           "text": "Noncontact spark gap",
-          "x": 1005,
-          "y": 352,
-          "tx": 676,
-          "ty": 451
+          "x": 1030,
+          "y": 347,
+          "tx": 661,
+          "ty": 429
         },
         {
-          "text": "Workpiece",
-          "x": 1103,
-          "y": 510,
-          "tx": 797,
-          "ty": 477
+          "text": "Conductive workpiece",
+          "x": 1046,
+          "y": 530,
+          "tx": 792,
+          "ty": 473
         },
         {
-          "text": "Dielectric",
-          "x": 313,
-          "y": 541,
-          "tx": 421,
-          "ty": 450
+          "text": "Dielectric bath",
+          "x": 122,
+          "y": 566,
+          "tx": 425,
+          "ty": 449
+        },
+        {
+          "text": "Work traverse",
+          "x": 589,
+          "y": 633,
+          "tx": 653,
+          "ty": 557
         }
       ]
     }
@@ -936,45 +1019,52 @@
         "<polygon points=\"340,475 420,441 1050,441 990,475\" fill=\"#b8cbdc\" stroke=\"#34495d\" stroke-width=\"3\"/>",
         "<polygon points=\"460,455 523,407 911,407 846,455\" fill=\"#dce4eb\" stroke=\"#34495d\" stroke-width=\"3\"/>",
         "<rect x=\"460\" y=\"455\" width=\"388\" height=\"43\" rx=\"3\" fill=\"#a9b4bf\" stroke=\"#34495d\" stroke-width=\"3\"/>",
-        "<path d=\"M 522 445 H 644 L 732 417 H 835\" fill=\"none\" stroke=\"#34495d\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M 522 447 H 650 L 738 421\" fill=\"none\" stroke=\"#34495d\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
         "<rect x=\"674\" y=\"214\" width=\"123\" height=\"57\" rx=\"3\" fill=\"#667583\" stroke=\"#34495d\" stroke-width=\"3\"/>",
         "<rect x=\"689\" y=\"536\" width=\"112\" height=\"42\" rx=\"3\" fill=\"#667583\" stroke=\"#34495d\" stroke-width=\"3\"/>",
         "<ellipse cx=\"734\" cy=\"269\" rx=\"39\" ry=\"13\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\"/>",
         "<ellipse cx=\"744\" cy=\"536\" rx=\"37\" ry=\"12\" fill=\"#cdd7e1\" stroke=\"#34495d\" stroke-width=\"3\"/>",
         "<line x1=\"734\" y1=\"268\" x2=\"742\" y2=\"547\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
-        "<path d=\"M 734 414 l 12 6.72 l -12 5.25 l 12 9.03\" fill=\"none\" stroke=\"#5c7896\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
-        "<path d=\"M 742 430 l 11 5.76 l -11 4.5 l 11 7.74\" fill=\"none\" stroke=\"#5c7896\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M 731 410 l 13 5.76 l -13 4.5 l 13 7.74\" fill=\"none\" stroke=\"#5c7896\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+        "<path d=\"M 739 422 l -11 4.8 l 11 3.75 l -11 6.45\" fill=\"none\" stroke=\"#5c7896\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
         "<line x1=\"815\" y1=\"265\" x2=\"816\" y2=\"360\" stroke=\"#5c7896\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
         "<polygon points=\"816,360 824,342 808,342\" fill=\"#5c7896\" stroke=\"#5c7896\" stroke-width=\"2\"/>"
       ],
       "labels": [
         {
           "text": "Upper wire guide",
-          "x": 352,
-          "y": 245,
+          "x": 296,
+          "y": 231,
           "tx": 704,
           "ty": 251
         },
         {
-          "text": "Traveling wire electrode",
-          "x": 923,
-          "y": 272,
+          "text": "Continuously fed wire",
+          "x": 928,
+          "y": 270,
           "tx": 737,
           "ty": 361
         },
         {
-          "text": "Cut path",
-          "x": 358,
-          "y": 458,
-          "tx": 598,
-          "ty": 445
+          "text": "Kerf behind the wire",
+          "x": 145,
+          "y": 390,
+          "tx": 615,
+          "ty": 448
         },
         {
-          "text": "Lower guide",
-          "x": 1044,
-          "y": 614,
-          "tx": 783,
-          "ty": 551
+          "text": "Conductive workpiece",
+          "x": 994,
+          "y": 494,
+          "tx": 845,
+          "ty": 476
+        },
+        {
+          "text": "Lower wire guide",
+          "x": 1043,
+          "y": 615,
+          "tx": 782,
+          "ty": 552
         }
       ]
     }
@@ -1019,31 +1109,38 @@
       "labels": [
         {
           "text": "Oxy-fuel torch",
-          "x": 343,
-          "y": 238,
-          "tx": 698,
-          "ty": 262
+          "x": 321,
+          "y": 217,
+          "tx": 703,
+          "ty": 267
         },
         {
-          "text": "Preheating zone",
-          "x": 925,
-          "y": 283,
-          "tx": 722,
-          "ty": 389
+          "text": "Preheat flames",
+          "x": 946,
+          "y": 280,
+          "tx": 729,
+          "ty": 383
         },
         {
-          "text": "Cutting jet",
-          "x": 924,
-          "y": 384,
-          "tx": 656,
-          "ty": 456
+          "text": "Separate cutting oxygen jet",
+          "x": 980,
+          "y": 385,
+          "tx": 654,
+          "ty": 454
         },
         {
           "text": "Steel plate",
-          "x": 306,
-          "y": 475,
-          "tx": 440,
-          "ty": 458
+          "x": 177,
+          "y": 472,
+          "tx": 445,
+          "ty": 460
+        },
+        {
+          "text": "Ejected reaction products",
+          "x": 1019,
+          "y": 577,
+          "tx": 603,
+          "ty": 526
         }
       ]
     }
@@ -1089,31 +1186,38 @@
       "labels": [
         {
           "text": "Plasma torch nozzle",
-          "x": 352,
-          "y": 245,
-          "tx": 700,
-          "ty": 348
+          "x": 296,
+          "y": 219,
+          "tx": 692,
+          "ty": 351
         },
         {
-          "text": "Constricted plasma jet",
-          "x": 932,
-          "y": 288,
-          "tx": 722,
+          "text": "Constricted ionized jet",
+          "x": 929,
+          "y": 278,
+          "tx": 721,
           "ty": 395
         },
         {
           "text": "Kerf behind the torch",
-          "x": 904,
-          "y": 484,
+          "x": 929,
+          "y": 499,
           "tx": 614,
-          "ty": 472
+          "ty": 473
         },
         {
           "text": "Slatted support",
-          "x": 987,
-          "y": 552,
-          "tx": 858,
+          "x": 1019,
+          "y": 577,
+          "tx": 849,
           "ty": 537
+        },
+        {
+          "text": "Molten metal expelled",
+          "x": 405,
+          "y": 632,
+          "tx": 696,
+          "ty": 515
         }
       ]
     }
@@ -1168,31 +1272,38 @@
       "labels": [
         {
           "text": "Conductive abrasive wheel",
-          "x": 322,
-          "y": 236,
-          "tx": 556,
-          "ty": 285
+          "x": 168,
+          "y": 216,
+          "tx": 548,
+          "ty": 288
         },
         {
           "text": "Electrolyte stream",
-          "x": 921,
-          "y": 279,
-          "tx": 768,
-          "ty": 435
+          "x": 1014,
+          "y": 303,
+          "tx": 760,
+          "ty": 439
         },
         {
-          "text": "Workpiece",
-          "x": 961,
-          "y": 492,
+          "text": "Abrasive grains",
+          "x": 150,
+          "y": 540,
+          "tx": 633,
+          "ty": 430
+        },
+        {
+          "text": "Dissolution zone",
+          "x": 480,
+          "y": 647,
+          "tx": 706,
+          "ty": 454
+        },
+        {
+          "text": "Conductive workpiece",
+          "x": 1030,
+          "y": 519,
           "tx": 823,
-          "ty": 505
-        },
-        {
-          "text": "Reaction zone",
-          "x": 353,
-          "y": 506,
-          "tx": 663,
-          "ty": 432
+          "ty": 504
         }
       ]
     }
@@ -1236,31 +1347,31 @@
       ],
       "labels": [
         {
-          "text": "Shaped tool electrode",
-          "x": 326,
-          "y": 245,
-          "tx": 639,
-          "ty": 331
+          "text": "Shaped tool electrode (cathode)",
+          "x": 211,
+          "y": 211,
+          "tx": 636,
+          "ty": 328
         },
         {
-          "text": "Electrolyte flow",
-          "x": 967,
-          "y": 331,
-          "tx": 827,
-          "ty": 424
+          "text": "Electrolyte passes through gap",
+          "x": 934,
+          "y": 327,
+          "tx": 824,
+          "ty": 422
         },
         {
-          "text": "Shaped cavity",
-          "x": 1099,
-          "y": 562,
-          "tx": 740,
-          "ty": 477
-        },
-        {
-          "text": "Conductive workpiece",
-          "x": 319,
+          "text": "Forming cavity",
+          "x": 1075,
           "y": 544,
-          "tx": 484,
+          "tx": 736,
+          "ty": 474
+        },
+        {
+          "text": "Workpiece (anode)",
+          "x": 124,
+          "y": 583,
+          "tx": 474,
           "ty": 495
         }
       ]
@@ -1305,32 +1416,32 @@
       ],
       "labels": [
         {
-          "text": "Suspended workpiece",
-          "x": 345,
-          "y": 252,
-          "tx": 539,
-          "ty": 346
+          "text": "Suspension rack",
+          "x": 248,
+          "y": 218,
+          "tx": 614,
+          "ty": 252
         },
         {
-          "text": "Protective mask",
-          "x": 968,
-          "y": 284,
-          "tx": 829,
+          "text": "Protected surface mask",
+          "x": 1002,
+          "y": 293,
+          "tx": 823,
           "ty": 381
         },
         {
-          "text": "Exposed recess",
-          "x": 1002,
-          "y": 393,
+          "text": "Exposed metal dissolves",
+          "x": 958,
+          "y": 394,
           "tx": 710,
-          "ty": 436
+          "ty": 437
         },
         {
           "text": "Immersion bath",
-          "x": 315,
-          "y": 563,
+          "x": 143,
+          "y": 589,
           "tx": 406,
-          "ty": 474
+          "ty": 473
         }
       ]
     }
@@ -1378,32 +1489,39 @@
       ],
       "labels": [
         {
-          "text": "Patterned phototool",
-          "x": 302,
-          "y": 229,
-          "tx": 449,
-          "ty": 268
+          "text": "Patterned optical mask",
+          "x": 159,
+          "y": 228,
+          "tx": 560,
+          "ty": 256
         },
         {
           "text": "Developed resist",
-          "x": 1008,
-          "y": 332,
-          "tx": 923,
-          "ty": 375
+          "x": 1044,
+          "y": 328,
+          "tx": 945,
+          "ty": 368
         },
         {
-          "text": "Features etched through",
-          "x": 991,
-          "y": 564,
-          "tx": 860,
-          "ty": 484
+          "text": "Exposed metal openings",
+          "x": 162,
+          "y": 406,
+          "tx": 616,
+          "ty": 370
         },
         {
           "text": "Metal sheet",
-          "x": 332,
-          "y": 531,
-          "tx": 489,
+          "x": 199,
+          "y": 558,
+          "tx": 487,
           "ty": 514
+        },
+        {
+          "text": "Matched through-features",
+          "x": 1045,
+          "y": 558,
+          "tx": 878,
+          "ty": 481
         }
       ]
     }

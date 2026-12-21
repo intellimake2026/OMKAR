@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2816" height="1536" viewBox="0 0 1408 768" font-family="Helvetica, Arial, sans-serif" fill="#1d2832">
+<defs><marker id="leader" markerWidth="9" markerHeight="7" refX="7" refY="3.5" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L8 3.5 L0 7 Z" fill="#1d2832"/></marker><marker id="motion" markerWidth="9" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L9 4 L0 8 L2 4 Z" fill="#1d2832"/></marker><pattern id="section" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><rect width="10" height="10" fill="#cbd8e2"/><path d="M0 0V10" stroke="#64829c" stroke-width="2"/></pattern></defs>
+<rect width="1408" height="768" fill="#fff"/><text x="52" y="104" font-size="67" font-weight="900" letter-spacing=".3">MILLING</text><path d="M53 120H1355" fill="none" stroke="#dce5ed" stroke-width="2"/><text x="54" y="732" font-size="16" letter-spacing="1.1" fill="#526576">VERTICAL-SPINDLE EXAMPLE OF THE MILLING FAMILY • CONCEPT DIAGRAM • NOT TO SCALE</text>
+<g stroke-linecap="round" stroke-linejoin="round"><ellipse cx="718" cy="646" rx="419" ry="27" fill="#dce5ed" stroke="none" stroke-width="2.2"/>
+<polygon points="330,579 442,527.48 1099,527.48 987,579" fill="#64829c" stroke="#1d2832" stroke-width="2.2"/>
+<rect x="330" y="579" width="657" height="43" rx="0" fill="#aabac7" stroke="#1d2832" stroke-width="2.2"/>
+<polygon points="987,579 1099,527.48 1099,570.48 987,622" fill="#64829c" stroke="#1d2832" stroke-width="2.2"/>
+<polygon points="360,532 460,486 1066,486 966,532" fill="#ebf1f5" stroke="#1d2832" stroke-width="2.2"/>
+<rect x="360" y="532" width="606" height="37" rx="0" fill="#aabac7" stroke="#1d2832" stroke-width="2.2"/>
+<polygon points="966,532 1066,486 1066,523 966,569" fill="#64829c" stroke="#1d2832" stroke-width="2.2"/>
+<line x1="388" y1="530" x2="483" y2="486" stroke="#64829c" stroke-width="4" />
+<line x1="518" y1="530" x2="613" y2="486" stroke="#64829c" stroke-width="4" />
+<line x1="648" y1="530" x2="743" y2="486" stroke="#64829c" stroke-width="4" />
+<line x1="778" y1="530" x2="873" y2="486" stroke="#64829c" stroke-width="4" />
+<polygon points="487,498 555,466.72 950,466.72 882,498" fill="#cbd8e2" stroke="#1d2832" stroke-width="2.2"/>
+<rect x="487" y="498" width="395" height="35" rx="0" fill="#aabac7" stroke="#1d2832" stroke-width="2.2"/>
+<polygon points="882,498 950,466.72 950,501.72 882,533" fill="#64829c" stroke="#1d2832" stroke-width="2.2"/>
+<polygon points="458,475 509,451.54 581,451.54 530,475" fill="#aabac7" stroke="#1d2832" stroke-width="2.2"/>
+<rect x="458" y="475" width="72" height="69" rx="0" fill="#aabac7" stroke="#1d2832" stroke-width="2.2"/>
+<polygon points="530,475 581,451.54 581,520.54 530,544" fill="#64829c" stroke="#1d2832" stroke-width="2.2"/>
+<polygon points="844,478 895,454.54 973,454.54 922,478" fill="#aabac7" stroke="#1d2832" stroke-width="2.2"/>
+<rect x="844" y="478" width="78" height="59" rx="0" fill="#aabac7" stroke="#1d2832" stroke-width="2.2"/>
+<polygon points="922,478 973,454.54 973,513.54 922,537" fill="#64829c" stroke="#1d2832" stroke-width="2.2"/>
+<polygon points="583,487 652,452 802,452 760,474 684,474 660,488" fill="#64829c" stroke="#354c61" stroke-width="3"/>
+<path d="M614 474 Q635 468 660 456 H786" fill="none" stroke="#ebf1f5" stroke-width="4" />
+<polygon points="642,242 697,216.7 843,216.7 788,242" fill="#cbd8e2" stroke="#1d2832" stroke-width="2.2"/>
+<rect x="642" y="242" width="146" height="88" rx="0" fill="#aabac7" stroke="#1d2832" stroke-width="2.2"/>
+<polygon points="788,242 843,216.7 843,304.7 788,330" fill="#64829c" stroke="#1d2832" stroke-width="2.2"/>
+<path d="M656 331 V376 Q705 412 754 376 V331 Z" fill="#64829c" stroke="#1d2832" stroke-width="2.2" />
+<ellipse cx="705" cy="331" rx="49" ry="18" fill="#ebf1f5" stroke="#1d2832" stroke-width="2.2"/>
+<path d="M680 376 V467 Q705 485 730 467 V376 Z" fill="#aabac7" stroke="#1d2832" stroke-width="2.2" />
+<ellipse cx="705" cy="376" rx="25" ry="9" fill="#ebf1f5" stroke="#1d2832" stroke-width="2.2"/>
+<path d="M684 403 Q711 412 724 435 M684 421 Q710 430 724 453 M684 441 Q707 447 718 465" fill="none" stroke="#354c61" stroke-width="5" />
+<ellipse cx="705" cy="467" rx="25" ry="9" fill="#64829c" stroke="#1d2832" stroke-width="2"/>
+<path d="M708 466 Q721 474 730 467 M733 462 Q743 471 754 459 M749 455 Q757 462 769 453" fill="none" stroke="#64829c" stroke-width="3.1" />
+<path d="M658 373 Q633 360 647 340 Q655 328 673 325" fill="none" stroke="#1d2832" stroke-width="4" marker-end="url(#motion)"/>
+<path d="M469 611 H633" fill="none" stroke="#1d2832" stroke-width="4" marker-end="url(#motion)"/>
+<path d="M798 418 L844 393" fill="none" stroke="#1d2832" stroke-width="4" marker-end="url(#motion)"/></g><g stroke-linecap="round" stroke-linejoin="round"><path d="M385,240 H600 L630,259 L666,285" fill="none" stroke="#1d2832" stroke-width="2.5" marker-end="url(#leader)"/>
+<text x="385" y="233" font-size="22" font-weight="800" text-anchor="start" paint-order="stroke" stroke="#fff" stroke-width="3">VERTICAL SPINDLE</text>
+<path d="M307,357 H484.5 L514.5,338 L654,340" fill="none" stroke="#1d2832" stroke-width="2.5" marker-end="url(#leader)"/>
+<text x="307" y="350" font-size="22" font-weight="800" text-anchor="start" paint-order="stroke" stroke="#fff" stroke-width="3">TOOL ROTATION</text>
+<path d="M195,463 H422.5 L452.5,482 L486,490" fill="none" stroke="#1d2832" stroke-width="2.5" marker-end="url(#leader)"/>
+<text x="195" y="456" font-size="22" font-weight="800" text-anchor="start" paint-order="stroke" stroke="#fff" stroke-width="3">WORKHOLDING CLAMP</text>
+<path d="M235,632 H375 L405,613 L520,611" fill="none" stroke="#1d2832" stroke-width="2.5" marker-end="url(#leader)"/>
+<text x="235" y="625" font-size="22" font-weight="800" text-anchor="start" paint-order="stroke" stroke="#fff" stroke-width="3">TABLE FEED</text>
+<path d="M1310,279 H970 L940,298 L714,425" fill="none" stroke="#1d2832" stroke-width="2.5" marker-end="url(#leader)"/>
+<text x="1310" y="272" font-size="22" font-weight="800" text-anchor="end" paint-order="stroke" stroke="#fff" stroke-width="3">ROTATING MULTI-EDGE CUTTER</text>
+<path d="M1234,398 H1156.5 L1126.5,417 L750,462" fill="none" stroke="#1d2832" stroke-width="2.5" marker-end="url(#leader)"/>
+<text x="1234" y="391" font-size="22" font-weight="800" text-anchor="end" paint-order="stroke" stroke="#fff" stroke-width="3">CHIPS</text>
+<path d="M1238,525 H1010.5 L980.5,506 L789,461" fill="none" stroke="#1d2832" stroke-width="2.5" marker-end="url(#leader)"/>
+<text x="1238" y="518" font-size="22" font-weight="800" text-anchor="end" paint-order="stroke" stroke="#fff" stroke-width="3">SLOT IN WORKPIECE</text>
+<path d="M1235,617 H1057.5 L1027.5,598 L960,551" fill="none" stroke="#1d2832" stroke-width="2.5" marker-end="url(#leader)"/>
+<text x="1235" y="610" font-size="22" font-weight="800" text-anchor="end" paint-order="stroke" stroke="#fff" stroke-width="3">MACHINE TABLE</text></g></svg>

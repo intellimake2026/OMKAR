@@ -1,0 +1,255 @@
+{
+  "circular-sawing": {
+    "title": "Circular sawing diagram",
+    "alt": "A toothed circular blade descends through clamped stock as material advances from the left. Callouts point to blade rotation, the narrow kerf, and the separated piece.",
+    "notes": "A rotating disk removes material across the stock, leaving a narrow kerf. This example shows a toothed cutoff blade; other circular saws use an abrasive disk.",
+    "reference": "https://amadamca.com/products/carbide-circular-saws-2/cmii75dg/",
+    "labels": [
+      "Blade rotation",
+      "Toothed blade",
+      "Clamped stock",
+      "Stock advance",
+      "Saw head feed",
+      "Kerf",
+      "Cut piece"
+    ],
+    "steps": [
+      "Stocks advance into the supported cut zone.",
+      "The clamped stock is separated by the rotating toothed blade.",
+      "Material removed by the teeth leaves the narrow kerf."
+    ]
+  },
+  "milling": {
+    "title": "Milling diagram",
+    "alt": "A vertical spindle rotates a fluted cutter over a clamped workpiece. Callouts identify the cut slot, chips, and the feed motion of the table.",
+    "notes": "The cutter removes small chips as it moves relative to the workpiece. This vertical-spindle setup is one example of milling; Arbor Milling uses a horizontal cutter arbor.",
+    "reference": "https://www.sandvik.coromant.com/en-us/knowledge/milling",
+    "labels": [
+      "Vertical spindle",
+      "Tool rotation",
+      "Workholding clamp",
+      "Table feed",
+      "Rotating multi-edge cutter",
+      "Chips",
+      "Slot in workpiece",
+      "Machine table"
+    ],
+    "steps": [
+      "The spindle rotates the multi-edge cutter while clamps hold the workpiece.",
+      "The table and cutter move relative to one another.",
+      "The cutter removes chips and leaves the illustrated slot."
+    ]
+  },
+  "casting": {
+    "title": "Casting diagram",
+    "alt": "A ladle pours molten metal into a cutaway two-part mold. The inlet leads to a shaped cavity surrounding a core that forms an internal void.",
+    "notes": "Metal flows into the shaped mold cavity and solidifies. The core in this gravity-fed example forms a hollow feature; not every casting process uses a core or pours by gravity.",
+    "reference": "https://www.afsinc.org/about-metalcasting",
+    "labels": [
+      "Ladle",
+      "Molten metal",
+      "Mold inlet",
+      "Two-part mold",
+      "Mold cavity",
+      "Core shapes an internal void",
+      "Metal flows into the cavity"
+    ],
+    "steps": [
+      "Metal enters the two-part mold through the inlet.",
+      "It fills the cavity around the core and solidifies.",
+      "The core leaves the hollow feature when the part is removed."
+    ]
+  },
+  "laser-cutting": {
+    "title": "Laser cutting diagram",
+    "alt": "An optical head focuses a laser onto sheet material. Assist gas directs molten material down through the narrow cut, while slats support the sheet.",
+    "notes": "In the illustrated fusion-cutting variant, a focused laser melts material along the cut path and assist gas expels the melt through the kerf. Other laser cutting variants remove material differently.",
+    "reference": "https://www.trumpf.com/en_US/solutions/applications/laser-cutting/",
+    "labels": [
+      "Optical cutting head",
+      "Focused laser beam",
+      "Assist gas",
+      "Sheet workpiece",
+      "Head travel",
+      "Cut kerf",
+      "Support slats",
+      "Expelled melt"
+    ],
+    "steps": [
+      "The optical head focuses light at the sheet.",
+      "The head travels along the cut path as material melts.",
+      "Assist gas expels the melt through the kerf in this fusion-cutting example."
+    ]
+  },
+  "drilling": {
+    "title": "Drilling diagram",
+    "alt": "Drilling schematic showing Twist drill and flutes, Cutting lips, Axial feed, Bore diameter, across walls, Workpiece, cutaway.",
+    "notes": "The dimension crosses the finished bore between its two walls. It is not a relationship between diameter and cutting speed.",
+    "reference": "https://www.sandvik.coromant.com/en-us/products/corodrill_862/pages/default.aspx",
+    "labels": [
+      "Twist drill and flutes",
+      "Cutting lips",
+      "Axial feed",
+      "Bore diameter, across walls",
+      "Workpiece, cutaway"
+    ],
+    "steps": [
+      "The drill turns about its centerline and advances axially into the stationary workpiece.",
+      "Cutting lips remove material at the tip; the flutes provide space for chips to leave the hole.",
+      "The resulting bore is measured across opposing walls, perpendicular to the drill axis."
+    ]
+  },
+  "cylindrical-grinding": {
+    "title": "Cylindrical Grinding diagram",
+    "alt": "Cylindrical Grinding schematic showing Abrasive grinding wheel, Wheel–part contact, Headstock and center, Tailstock and center, Rotating cylindrical workpiece, Axial traverse.",
+    "notes": "External cylindrical grinding between centers. The abrasive wheel is above the workpiece; the tailstock supports the opposite end and is not a second grinding wheel.",
+    "reference": "https://www.studer.com/en/fritz-studer-ag/news-topics/cylindrical-grinding/",
+    "labels": [
+      "Abrasive grinding wheel",
+      "Wheel–part contact",
+      "Headstock and center",
+      "Tailstock and center",
+      "Rotating cylindrical workpiece",
+      "Axial traverse"
+    ],
+    "steps": [
+      "Headstock and tailstock centers support the rotating workpiece on its axis.",
+      "A separate rotating abrasive wheel contacts the outer diameter.",
+      "Relative motion along the part axis extends grinding over the required length."
+    ]
+  },
+  "fine-blanking": {
+    "title": "Fine Blanking diagram",
+    "alt": "Fine Blanking schematic showing Blanking punch, Pressure ring with V-ridge, Sheet stock, Die, Counterpunch, Sheared edge, enlarged.",
+    "notes": "Cross-section of a fine-blanking tool. Clamping and counterpressure can increase the smooth sheared portion of the edge. Small rollover or burrs can still occur.",
+    "reference": "https://www.feintool.com/technologies/fineblanking/",
+    "labels": [
+      "Blanking punch",
+      "Pressure ring with V-ridge",
+      "Sheet stock",
+      "Die",
+      "Counterpunch",
+      "Sheared edge, enlarged"
+    ],
+    "steps": [
+      "A pressure ring clamps the sheet outside the intended cut and limits lateral movement.",
+      "The punch shears the blank into the die opening while the counterpunch supports it.",
+      "The final edge can contain smooth shear, rollover, or a small burr depending on tooling and material."
+    ]
+  },
+  "end-milling": {
+    "title": "End Milling diagram",
+    "alt": "End Milling schematic showing Rotating end mill, Feed direction, Axial depth, side view, Workpiece stock, Engaged cutter width, plan, Radial engagement.",
+    "notes": "The side view shows axial depth parallel to the tool axis. The plan view shows radial engagement across the stock edge, perpendicular to that axis.",
+    "reference": "https://www.sandvik.coromant.com/en-gb/knowledge/machining-formulas-definitions/milling-formulas-definitions",
+    "labels": [
+      "Rotating end mill",
+      "Feed direction",
+      "Axial depth, side view",
+      "Workpiece stock",
+      "Engaged cutter width, plan",
+      "Radial engagement"
+    ],
+    "steps": [
+      "The fluted cutter rotates while relative feed carries it across the workpiece.",
+      "Axial depth is measured along the cutter axis between the original surface and the machined floor.",
+      "Radial engagement is the width of the cutter’s overlap with the workpiece when viewed from above."
+    ]
+  },
+  "honing": {
+    "title": "Honing diagram",
+    "alt": "Honing schematic showing Honing mandrel, Abrasive stones, Bore wall, Axial stroke, Mandrel rotation, Crosshatch detail.",
+    "notes": "The cutaway shows abrasive stones contacting the inside of an existing bore. Rotation and axial stroke can leave the crosshatch shown in the inset.",
+    "reference": "https://www.sunnen.com/pages/processes",
+    "labels": [
+      "Honing mandrel",
+      "Abrasive stones",
+      "Bore wall",
+      "Axial stroke",
+      "Mandrel rotation",
+      "Crosshatch detail"
+    ],
+    "steps": [
+      "Position the honing mandrel in a pre-existing bore.",
+      "Bring the abrasive stones into light contact with the bore wall.",
+      "Rotate and stroke the tool to finish the surface. The overlapping paths can leave a crosshatch pattern."
+    ]
+  },
+  "gear-hobbing": {
+    "title": "Gear Hobbing diagram",
+    "alt": "Gear Hobbing schematic showing Gear blank on arbor, Generated tooth spaces, Blank rotation, Rotating hob cutter, Cutting contact, Axial feed across gear face.",
+    "notes": "The hob and blank are separate, coordinated rotating parts. The marked contact generates tooth spaces, not holes or nozzles.",
+    "reference": "https://www.nidec-machinetoolamerica.com/wp-content/uploads/2025/08/Precision-Cutting-Tools-1.pdf#page=6",
+    "labels": [
+      "Gear blank on arbor",
+      "Generated tooth spaces",
+      "Blank rotation",
+      "Rotating hob cutter",
+      "Cutting contact",
+      "Axial feed across gear face"
+    ],
+    "steps": [
+      "The hob and gear blank rotate continuously in a coordinated ratio.",
+      "The hob engages the outer edge and advances along the gear’s axis across the face width.",
+      "The generating motion progressively forms the tooth spaces around the rim."
+    ]
+  },
+  "band-filing": {
+    "title": "Band Filing diagram",
+    "alt": "Band Filing schematic showing Upper drive wheel, Downward working strand, Workpiece edge, Work table, Upward return strand, Lower idler.",
+    "notes": "The working strand descends past the stock. The other side of the same endless band travels back upward.",
+    "reference": "https://www.americanmachinetools.com/how_to_use_bandsaw.htm",
+    "labels": [
+      "Upper drive wheel",
+      "Downward working strand",
+      "Workpiece edge",
+      "Work table",
+      "Upward return strand",
+      "Lower idler"
+    ],
+    "steps": [
+      "Set the workpiece on the table and align the edge with the working side of the file band.",
+      "The drive wheel moves the linked file segments down past the work and around the lower wheel.",
+      "The segments return upward on the opposite side of the loop while the working side files the edge."
+    ]
+  },
+  "band-sawing": {
+    "title": "Band Sawing: horizontal cut-off saw diagram",
+    "alt": "Cutaway of a horizontal band saw. A continuous blade runs around a drive wheel and an idler wheel. A blade guide supports the blade; the vise holds the workpiece at the cut line.",
+    "notes": "The two wheels carry one endless toothed blade. The guided portion passes through the held workpiece at the cut line.",
+    "reference": "https://jacobsinstitute.berkeley.edu/our-space/makerpass/training/metal-bandsaw/",
+    "labels": [
+      "DRIVE WHEEL",
+      "CONTINUOUS BLADE LOOP",
+      "IDLER WHEEL",
+      "BLADE GUIDE",
+      "WORKPIECE",
+      "CLAMPING VISE",
+      "CUT LINE"
+    ],
+    "steps": [
+      "The two wheels keep the continuous toothed blade circulating.",
+      "The guide supports the cutting strand as it meets the held stock.",
+      "The blade cuts along the marked line and separates the piece."
+    ]
+  },
+  "conventional-blanking": {
+    "title": "Conventional Blanking: punch-and-die shearing diagram",
+    "alt": "Cutaway of a press die. A punch moves down toward sheet stock over the die opening. A round blank drops below the die, leaving a hole in the surrounding scrap skeleton.",
+    "notes": "The punch separates the retained blank from the remaining sheet. In blanking, the separated piece is the intended part, and the skeleton is the leftover sheet.",
+    "reference": "https://www.misumi-techcentral.com/tt/en/press/2009/08/003-blanking-and-piercing.html",
+    "labels": [
+      "PUNCH",
+      "PUNCH TRAVEL",
+      "SHEET STOCK",
+      "SCRAP SKELETON",
+      "DIE OPENING",
+      "BLANK (PRODUCT)"
+    ],
+    "steps": [
+      "Sheet stock rests on the die around the opening.",
+      "The punch descends to shear the perimeter of the intended blank.",
+      "The blank separates from the leftover sheet skeleton."
+    ]
+  }
+}

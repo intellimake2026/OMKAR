@@ -144,13 +144,14 @@
       "Thin conductive parts",
       "Difficult-to-grind metals"
     ],
-    "markdown": "# ECM Grinding (ECG)\n\n### 1. Process Overview & Definition\n\nElectrochemical grinding combines anodic dissolution with light abrasive action. A conductive, abrasive wheel faces the workpiece in an electrolyte; the abrasive helps maintain the gap and clears reaction films.\n\n* **Process Classification:** Chemical Reducing → ECM Grinding (ECG)\n\n### 2. Process Steps\n\n1. **The rotating wheel** is placed next to an electrically conductive workpiece.\n2. **Electrolyte occupies the** contact region, where electrical current removes much of the metal by dissolution.\n3. **The abrasive clears** the surface layer while the wheel and work move across the desired region.\n\n### 3. Typical Materials\n\n* Stainless steel\n* Nickel alloys\n* Conductive hard alloys\n\n### 4. Applications\n\n* Burr-sensitive edges\n* Thin conductive parts\n* Difficult-to-grind metals\n\n### 5. Inputs and Outputs\n\n**Typical starting materials:** Stainless steel, Nickel alloys, Conductive hard alloys.\n\n**Result shown in the process sequence:** The abrasive clears the surface layer while the wheel and work move across the desired region.\n\n### 6. Diagram Callouts\n\n* Conductive abrasive wheel\n* Electrolyte stream\n* Workpiece\n* Reaction zone\n\n### 7. Evidence\n\nThis process is listed under **Chemical Reducing** in [Todd, Allen and Alting, Manufacturing Processes Reference Guide, Industrial Press](https://books.industrialpress.com/9780831130497/manufacturing-processes-reference-guide/), ISBN 9780831130497. The introductory explanation and schematic are original to OMKAR and proposed for review. They are not copies of the book, engineering specifications, or operating instructions.\n",
-    "alt": "ECM Grinding (ECG) schematic showing Conductive abrasive wheel, Electrolyte stream, Workpiece, Reaction zone.",
+    "markdown": "# ECM Grinding (ECG)\n\n### 1. Process Overview & Definition\n\nElectrochemical grinding combines anodic dissolution with light abrasive action. A conductive, abrasive wheel faces the workpiece in an electrolyte; the abrasive helps maintain the gap and clears reaction films.\n\n* **Process Classification:** Chemical Reducing → ECM Grinding (ECG)\n\n### 2. Process Steps\n\n1. **The rotating wheel** is placed next to an electrically conductive workpiece.\n2. **Electrolyte occupies the** contact region, where electrical current removes much of the metal by dissolution.\n3. **The abrasive clears** the surface layer while the wheel and work move across the desired region.\n\n### 3. Typical Materials\n\n* Stainless steel\n* Nickel alloys\n* Conductive hard alloys\n\n### 4. Applications\n\n* Burr-sensitive edges\n* Thin conductive parts\n* Difficult-to-grind metals\n\n### 5. Inputs and Outputs\n\n**Typical starting materials:** Stainless steel, Nickel alloys, Conductive hard alloys.\n\n**Result shown in the process sequence:** The abrasive clears the surface layer while the wheel and work move across the desired region.\n\n### 6. Diagram Callouts\n\n* Conductive abrasive wheel\n* Electrolyte stream\n* Abrasive grains\n* Dissolution zone\n* Conductive workpiece\n\n### 7. Evidence\n\nThis process is listed under **Chemical Reducing** in [Todd, Allen and Alting, Manufacturing Processes Reference Guide, Industrial Press](https://books.industrialpress.com/9780831130497/manufacturing-processes-reference-guide/), ISBN 9780831130497. The introductory explanation and schematic are original to OMKAR and proposed for review. They are not copies of the book, engineering specifications, or operating instructions.\n",
+    "alt": "ECM Grinding (ECG) schematic showing Conductive abrasive wheel, Electrolyte stream, Abrasive grains, Dissolution zone, Conductive workpiece.",
     "diagramLabels": [
       "Conductive abrasive wheel",
       "Electrolyte stream",
-      "Workpiece",
-      "Reaction zone"
+      "Abrasive grains",
+      "Dissolution zone",
+      "Conductive workpiece"
     ],
     "diagramSteps": [
       "The rotating wheel is placed next to an electrically conductive workpiece.",
@@ -158,8 +159,8 @@
       "The abrasive clears the surface layer while the wheel and work move across the desired region."
     ],
     "diagram": "/process-diagrams/electrochemical-grinding.jpeg",
-    "diagramSourceSha256": "353952615c19af1e33f6be56b8ae093dd92dee6efd3e95d82230023bca2999f8",
-    "diagramSha256": "8ccb71f84b4f7e5ed8a625dfc65ed4a04d43beed0e56ef0d751a9439fd4b068c"
+    "diagramSourceSha256": "f9b051061f92e3976c080814eb6b6964cfed49e63cc1bc1eeee454dac2cb9f85",
+    "diagramSha256": "a0c58ad476307beca6f3bb4a3c24c64e82d21f5093090dbadcd9284eb813d758"
   },
   {
     "name": "Electrochemical Machining (Cavity Type ECM)",
@@ -178,13 +179,13 @@
       "Complex internal surfaces",
       "Tooling details"
     ],
-    "markdown": "# Electrochemical Machining (Cavity Type ECM)\n\n### 1. Process Overview & Definition\n\nCavity-type electrochemical machining forms a recess by dissolving conductive material from the workpiece. A shaped tool and flowing electrolyte define the machining region; there are no EDM sparks or abrasive teeth.\n\n* **Process Classification:** Chemical Reducing → Electrochemical Machining (Cavity Type ECM)\n\n### 2. Process Steps\n\n1. **A shaped tool** is positioned close to the conductive part without direct contact.\n2. **Electrolyte moves through** the gap while the workpiece surface dissolves selectively.\n3. **Tool motion and** the evolving gap shape the cavity.\n\n### 3. Typical Materials\n\n* Stainless steel\n* Nickel alloys\n* Conductive steel alloys\n\n### 4. Applications\n\n* Contoured recesses\n* Complex internal surfaces\n* Tooling details\n\n### 5. Inputs and Outputs\n\n**Typical starting materials:** Stainless steel, Nickel alloys, Conductive steel alloys.\n\n**Result shown in the process sequence:** Tool motion and the evolving gap shape the cavity.\n\n### 6. Diagram Callouts\n\n* Shaped tool electrode\n* Electrolyte flow\n* Shaped cavity\n* Conductive workpiece\n\n### 7. Evidence\n\nThis process is listed under **Chemical Reducing** in [Todd, Allen and Alting, Manufacturing Processes Reference Guide, Industrial Press](https://books.industrialpress.com/9780831130497/manufacturing-processes-reference-guide/), ISBN 9780831130497. The introductory explanation and schematic are original to OMKAR and proposed for review. They are not copies of the book, engineering specifications, or operating instructions.\n",
-    "alt": "Electrochemical Machining (Cavity Type ECM) schematic showing Shaped tool electrode, Electrolyte flow, Shaped cavity, Conductive workpiece.",
+    "markdown": "# Electrochemical Machining (Cavity Type ECM)\n\n### 1. Process Overview & Definition\n\nCavity-type electrochemical machining forms a recess by dissolving conductive material from the workpiece. A shaped tool and flowing electrolyte define the machining region; there are no EDM sparks or abrasive teeth.\n\n* **Process Classification:** Chemical Reducing → Electrochemical Machining (Cavity Type ECM)\n\n### 2. Process Steps\n\n1. **A shaped tool** is positioned close to the conductive part without direct contact.\n2. **Electrolyte moves through** the gap while the workpiece surface dissolves selectively.\n3. **Tool motion and** the evolving gap shape the cavity.\n\n### 3. Typical Materials\n\n* Stainless steel\n* Nickel alloys\n* Conductive steel alloys\n\n### 4. Applications\n\n* Contoured recesses\n* Complex internal surfaces\n* Tooling details\n\n### 5. Inputs and Outputs\n\n**Typical starting materials:** Stainless steel, Nickel alloys, Conductive steel alloys.\n\n**Result shown in the process sequence:** Tool motion and the evolving gap shape the cavity.\n\n### 6. Diagram Callouts\n\n* Shaped tool electrode (cathode)\n* Electrolyte passes through gap\n* Forming cavity\n* Workpiece (anode)\n\n### 7. Evidence\n\nThis process is listed under **Chemical Reducing** in [Todd, Allen and Alting, Manufacturing Processes Reference Guide, Industrial Press](https://books.industrialpress.com/9780831130497/manufacturing-processes-reference-guide/), ISBN 9780831130497. The introductory explanation and schematic are original to OMKAR and proposed for review. They are not copies of the book, engineering specifications, or operating instructions.\n",
+    "alt": "Electrochemical Machining (Cavity Type ECM) schematic showing Shaped tool electrode (cathode), Electrolyte passes through gap, Forming cavity, Workpiece (anode).",
     "diagramLabels": [
-      "Shaped tool electrode",
-      "Electrolyte flow",
-      "Shaped cavity",
-      "Conductive workpiece"
+      "Shaped tool electrode (cathode)",
+      "Electrolyte passes through gap",
+      "Forming cavity",
+      "Workpiece (anode)"
     ],
     "diagramSteps": [
       "A shaped tool is positioned close to the conductive part without direct contact.",
@@ -192,8 +193,8 @@
       "Tool motion and the evolving gap shape the cavity."
     ],
     "diagram": "/process-diagrams/cavity-type-ecm.jpeg",
-    "diagramSourceSha256": "a558a64e4717fa77c200824bc42e3a6f9fa394449b1d578f7c4b1f102c51ad9a",
-    "diagramSha256": "4d72c9139b22c5cd57de0262c618c192d95634b10221826d5932e90141c8d750"
+    "diagramSourceSha256": "eeea4efe61f2954c8c635d05c70191f51a3ef65af0e74a859fefb1061cffb8fc",
+    "diagramSha256": "ded1c3707119f48512b1afdfe480f5745527695d443aa67688c3f4b596fdc713"
   },
   {
     "name": "Immersion Chemical Milling/Blanking",
@@ -212,12 +213,12 @@
       "Thin sheet profiles",
       "Selective thickness reduction"
     ],
-    "markdown": "# Immersion Chemical Milling/Blanking\n\n### 1. Process Overview & Definition\n\nImmersion chemical milling removes metal only where a masking layer leaves it exposed. A shallow exposure can create a recess, while removal through the sheet thickness can separate a blank.\n\n* **Process Classification:** Chemical Reducing → Immersion Chemical Milling/Blanking\n\n### 2. Process Steps\n\n1. **A mask protects** the parts of the workpiece that should stay intact.\n2. **The workpiece is** immersed so that exposed regions react while the protected regions remain.\n3. **The result is** inspected as either a selectively thinned region or a through-profile.\n\n### 3. Typical Materials\n\n* Aluminum sheet\n* Selected steel sheet\n* Copper alloys\n\n### 4. Applications\n\n* Weight-relief pockets\n* Thin sheet profiles\n* Selective thickness reduction\n\n### 5. Inputs and Outputs\n\n**Typical starting materials:** Aluminum sheet, Selected steel sheet, Copper alloys.\n\n**Result shown in the process sequence:** The result is inspected as either a selectively thinned region or a through-profile.\n\n### 6. Diagram Callouts\n\n* Suspended workpiece\n* Protective mask\n* Exposed recess\n* Immersion bath\n\n### 7. Evidence\n\nThis process is listed under **Chemical Reducing** in [Todd, Allen and Alting, Manufacturing Processes Reference Guide, Industrial Press](https://books.industrialpress.com/9780831130497/manufacturing-processes-reference-guide/), ISBN 9780831130497. The introductory explanation and schematic are original to OMKAR and proposed for review. They are not copies of the book, engineering specifications, or operating instructions.\n",
-    "alt": "Immersion Chemical Milling/Blanking schematic showing Suspended workpiece, Protective mask, Exposed recess, Immersion bath.",
+    "markdown": "# Immersion Chemical Milling/Blanking\n\n### 1. Process Overview & Definition\n\nImmersion chemical milling removes metal only where a masking layer leaves it exposed. A shallow exposure can create a recess, while removal through the sheet thickness can separate a blank.\n\n* **Process Classification:** Chemical Reducing → Immersion Chemical Milling/Blanking\n\n### 2. Process Steps\n\n1. **A mask protects** the parts of the workpiece that should stay intact.\n2. **The workpiece is** immersed so that exposed regions react while the protected regions remain.\n3. **The result is** inspected as either a selectively thinned region or a through-profile.\n\n### 3. Typical Materials\n\n* Aluminum sheet\n* Selected steel sheet\n* Copper alloys\n\n### 4. Applications\n\n* Weight-relief pockets\n* Thin sheet profiles\n* Selective thickness reduction\n\n### 5. Inputs and Outputs\n\n**Typical starting materials:** Aluminum sheet, Selected steel sheet, Copper alloys.\n\n**Result shown in the process sequence:** The result is inspected as either a selectively thinned region or a through-profile.\n\n### 6. Diagram Callouts\n\n* Suspension rack\n* Protected surface mask\n* Exposed metal dissolves\n* Immersion bath\n\n### 7. Evidence\n\nThis process is listed under **Chemical Reducing** in [Todd, Allen and Alting, Manufacturing Processes Reference Guide, Industrial Press](https://books.industrialpress.com/9780831130497/manufacturing-processes-reference-guide/), ISBN 9780831130497. The introductory explanation and schematic are original to OMKAR and proposed for review. They are not copies of the book, engineering specifications, or operating instructions.\n",
+    "alt": "Immersion Chemical Milling/Blanking schematic showing Suspension rack, Protected surface mask, Exposed metal dissolves, Immersion bath.",
     "diagramLabels": [
-      "Suspended workpiece",
-      "Protective mask",
-      "Exposed recess",
+      "Suspension rack",
+      "Protected surface mask",
+      "Exposed metal dissolves",
       "Immersion bath"
     ],
     "diagramSteps": [
@@ -226,8 +227,8 @@
       "The result is inspected as either a selectively thinned region or a through-profile."
     ],
     "diagram": "/process-diagrams/immersion-chemical-milling-blanking.jpeg",
-    "diagramSourceSha256": "c3f7279eae5cb02b055ace51fc56750e1953833d7a4d9c98cd3925417bd003ef",
-    "diagramSha256": "c1ade7534dc026579ff8c3ab5c0f7697d4d73226f92d4297dfa7fa87e083be21"
+    "diagramSourceSha256": "0fc818a0d3ff9be408406aafe30bd857c3a9cee725c587d2d3aedbe7e5a46e42",
+    "diagramSha256": "8fcd70dd831bd98285ad30ae4b1511bdfd10a16ca7fa1b34d8d53bf934a3e831"
   },
   {
     "name": "Photo Etching",
@@ -246,13 +247,14 @@
       "Electrical contacts",
       "Thin shims"
     ],
-    "markdown": "# Photo Etching\n\n### 1. Process Overview & Definition\n\nPhoto etching transfers a pattern into a light-sensitive coating on metal sheet. The developed coating acts as a mask, allowing exposed metal to dissolve into openings or recessed details during chemical etching.\n\n* **Process Classification:** Chemical Reducing → Photo Etching\n\n### 2. Process Steps\n\n1. **Patterned light defines** which areas of the light-sensitive resist will protect the sheet.\n2. **Development leaves protected** and exposed regions.\n3. **Exposed metal is** removed and the remaining temporary mask is subsequently stripped.\n\n### 3. Typical Materials\n\n* Stainless steel sheet\n* Copper alloy sheet\n* Nickel alloy sheet\n\n### 4. Applications\n\n* Precision screens\n* Electrical contacts\n* Thin shims\n\n### 5. Inputs and Outputs\n\n**Typical starting materials:** Stainless steel sheet, Copper alloy sheet, Nickel alloy sheet.\n\n**Result shown in the process sequence:** Exposed metal is removed and the remaining temporary mask is subsequently stripped.\n\n### 6. Diagram Callouts\n\n* Patterned phototool\n* Developed resist\n* Features etched through\n* Metal sheet\n\n### 7. Evidence\n\nThis process is listed under **Chemical Reducing** in [Todd, Allen and Alting, Manufacturing Processes Reference Guide, Industrial Press](https://books.industrialpress.com/9780831130497/manufacturing-processes-reference-guide/), ISBN 9780831130497. The introductory explanation and schematic are original to OMKAR and proposed for review. They are not copies of the book, engineering specifications, or operating instructions.\n",
-    "alt": "Photo Etching schematic showing Patterned phototool, Developed resist, Features etched through, Metal sheet.",
+    "markdown": "# Photo Etching\n\n### 1. Process Overview & Definition\n\nPhoto etching transfers a pattern into a light-sensitive coating on metal sheet. The developed coating acts as a mask, allowing exposed metal to dissolve into openings or recessed details during chemical etching.\n\n* **Process Classification:** Chemical Reducing → Photo Etching\n\n### 2. Process Steps\n\n1. **Patterned light defines** which areas of the light-sensitive resist will protect the sheet.\n2. **Development leaves protected** and exposed regions.\n3. **Exposed metal is** removed and the remaining temporary mask is subsequently stripped.\n\n### 3. Typical Materials\n\n* Stainless steel sheet\n* Copper alloy sheet\n* Nickel alloy sheet\n\n### 4. Applications\n\n* Precision screens\n* Electrical contacts\n* Thin shims\n\n### 5. Inputs and Outputs\n\n**Typical starting materials:** Stainless steel sheet, Copper alloy sheet, Nickel alloy sheet.\n\n**Result shown in the process sequence:** Exposed metal is removed and the remaining temporary mask is subsequently stripped.\n\n### 6. Diagram Callouts\n\n* Patterned optical mask\n* Developed resist\n* Exposed metal openings\n* Metal sheet\n* Matched through-features\n\n### 7. Evidence\n\nThis process is listed under **Chemical Reducing** in [Todd, Allen and Alting, Manufacturing Processes Reference Guide, Industrial Press](https://books.industrialpress.com/9780831130497/manufacturing-processes-reference-guide/), ISBN 9780831130497. The introductory explanation and schematic are original to OMKAR and proposed for review. They are not copies of the book, engineering specifications, or operating instructions.\n",
+    "alt": "Photo Etching schematic showing Patterned optical mask, Developed resist, Exposed metal openings, Metal sheet, Matched through-features.",
     "diagramLabels": [
-      "Patterned phototool",
+      "Patterned optical mask",
       "Developed resist",
-      "Features etched through",
-      "Metal sheet"
+      "Exposed metal openings",
+      "Metal sheet",
+      "Matched through-features"
     ],
     "diagramSteps": [
       "Patterned light defines which areas of the light-sensitive resist will protect the sheet.",
@@ -260,8 +262,8 @@
       "Exposed metal is removed and the remaining temporary mask is subsequently stripped."
     ],
     "diagram": "/process-diagrams/photo-etching.jpeg",
-    "diagramSourceSha256": "ed06f26cc384a353950997b9ebb2e15b4937ae5f4ebfe627cf9e5dc162da3466",
-    "diagramSha256": "a1608cc0c7b6496b4d6735c528acafa5016833251a7154ac3c934c83fb337128"
+    "diagramSourceSha256": "896d62fe6c85d1b34df68cab3ef96703b279628c77706b5c4fed061f5a7012f5",
+    "diagramSha256": "2caaa6cb8c08d42837923ab59747225f4fc420d6f5ff402e29815f79d55c24c7"
   },
   {
     "name": "Axial Powder Compaction",
@@ -2154,12 +2156,13 @@
       "Straight guide surfaces",
       "Large flat faces"
     ],
-    "markdown": "# Shaping/Planing\n\n### 1. Process Overview & Definition\n\nShaping and planing create flat or straight-sided surfaces with a single-point cutter and repeated straight cutting strokes. On a shaper the tool reciprocates; on a planer the workpiece travels beneath the tool.\n\n* **Process Classification:** Mechanical Reduction → Shaping/Planing\n\n### 2. Process Steps\n\n1. **The work is** supported so that the intended surface lies in the cutting path.\n2. **The tool and** work move past each other on the cutting stroke; the return stroke is usually non-cutting.\n3. **A small position** change between strokes covers the width of the surface.\n\n### 3. Typical Materials\n\n* Steel\n* Cast iron\n\n### 4. Applications\n\n* Machine bed surfaces\n* Straight guide surfaces\n* Large flat faces\n\n### 5. Inputs and Outputs\n\n**Typical starting materials:** Steel, Cast iron.\n\n**Result shown in the process sequence:** A small position change between strokes covers the width of the surface.\n\n### 6. Diagram Callouts\n\n* Reciprocating motion\n* Single-point tool\n* Workpiece face\n\n### 7. Evidence\n\nThis process is listed under **Mechanical Reduction** in [Todd, Allen and Alting, Manufacturing Processes Reference Guide, Industrial Press](https://books.industrialpress.com/9780831130497/manufacturing-processes-reference-guide/), ISBN 9780831130497. The introductory explanation and schematic are original to OMKAR and proposed for review. They are not copies of the book, engineering specifications, or operating instructions.\n",
-    "alt": "Shaping/Planing schematic showing Reciprocating motion, Single-point tool, Workpiece face.",
+    "markdown": "# Shaping/Planing\n\n### 1. Process Overview & Definition\n\nShaping and planing create flat or straight-sided surfaces with a single-point cutter and repeated straight cutting strokes. On a shaper the tool reciprocates; on a planer the workpiece travels beneath the tool.\n\n* **Process Classification:** Mechanical Reduction → Shaping/Planing\n\n### 2. Process Steps\n\n1. **The work is** supported so that the intended surface lies in the cutting path.\n2. **The tool and** work move past each other on the cutting stroke; the return stroke is usually non-cutting.\n3. **A small position** change between strokes covers the width of the surface.\n\n### 3. Typical Materials\n\n* Steel\n* Cast iron\n\n### 4. Applications\n\n* Machine bed surfaces\n* Straight guide surfaces\n* Large flat faces\n\n### 5. Inputs and Outputs\n\n**Typical starting materials:** Steel, Cast iron.\n\n**Result shown in the process sequence:** A small position change between strokes covers the width of the surface.\n\n### 6. Diagram Callouts\n\n* Shaper: moving tool\n* Shaper: fixed work\n* Planer: fixed tool\n* Planer: moving table\n\n### 7. Evidence\n\nThis process is listed under **Mechanical Reduction** in [Todd, Allen and Alting, Manufacturing Processes Reference Guide, Industrial Press](https://books.industrialpress.com/9780831130497/manufacturing-processes-reference-guide/), ISBN 9780831130497. The introductory explanation and schematic are original to OMKAR and proposed for review. They are not copies of the book, engineering specifications, or operating instructions.\n",
+    "alt": "Shaping/Planing schematic showing Shaper: moving tool, Shaper: fixed work, Planer: fixed tool, Planer: moving table.",
     "diagramLabels": [
-      "Reciprocating motion",
-      "Single-point tool",
-      "Workpiece face"
+      "Shaper: moving tool",
+      "Shaper: fixed work",
+      "Planer: fixed tool",
+      "Planer: moving table"
     ],
     "diagramSteps": [
       "The work is supported so that the intended surface lies in the cutting path.",
@@ -2167,8 +2170,8 @@
       "A small position change between strokes covers the width of the surface."
     ],
     "diagram": "/process-diagrams/shaping-planing.jpeg",
-    "diagramSourceSha256": "4deceb893ae91db3851b05a21ee65fb873e1bcff087d83018e6f57e5865b3109",
-    "diagramSha256": "17a58806338e797a0dd08ac474ebe3c65b493731b44d950875e07072ab30e4de"
+    "diagramSourceSha256": "e9a72c8c42b35aaeb960e76ddb146adbaeff36157afba98728fe9bc622aa43e3",
+    "diagramSha256": "229314577d22e5ac358f359ff4676df77401d803aed32c01f1b70e3378fa0360"
   },
   {
     "name": "Shearing",
@@ -2221,12 +2224,13 @@
       "Roll-formed strip blanks",
       "Coil edge trimming"
     ],
-    "markdown": "# Slitting\n\n### 1. Process Overview & Definition\n\nRotary slitting divides a moving strip into narrower strips using overlapping circular knives. Their positions across paired arbors determine the slit lines and resulting strip widths.\n\n* **Process Classification:** Mechanical Reduction → Slitting\n\n### 2. Process Steps\n\n1. **A broad strip** enters the rotating knife stack.\n2. **Paired rotary edges** shear the strip along parallel lengthwise lines.\n3. **The narrower strips** continue toward separate winding or downstream handling.\n\n### 3. Typical Materials\n\n* Steel coil\n* Aluminum coil\n* Copper alloy strip\n\n### 4. Applications\n\n* Narrow coil stock\n* Roll-formed strip blanks\n* Coil edge trimming\n\n### 5. Inputs and Outputs\n\n**Typical starting materials:** Steel coil, Aluminum coil, Copper alloy strip.\n\n**Result shown in the process sequence:** The narrower strips continue toward separate winding or downstream handling.\n\n### 6. Diagram Callouts\n\n* Circular knife stack\n* Upper arbor\n* Divided strips\n\n### 7. Evidence\n\nThis process is listed under **Mechanical Reduction** in [Todd, Allen and Alting, Manufacturing Processes Reference Guide, Industrial Press](https://books.industrialpress.com/9780831130497/manufacturing-processes-reference-guide/), ISBN 9780831130497. The introductory explanation and schematic are original to OMKAR and proposed for review. They are not copies of the book, engineering specifications, or operating instructions.\n",
-    "alt": "Slitting schematic showing Circular knife stack, Upper arbor, Divided strips.",
+    "markdown": "# Slitting\n\n### 1. Process Overview & Definition\n\nRotary slitting divides a moving strip into narrower strips using overlapping circular knives. Their positions across paired arbors determine the slit lines and resulting strip widths.\n\n* **Process Classification:** Mechanical Reduction → Slitting\n\n### 2. Process Steps\n\n1. **A broad strip** enters the rotating knife stack.\n2. **Paired rotary edges** shear the strip along parallel lengthwise lines.\n3. **The narrower strips** continue toward separate winding or downstream handling.\n\n### 3. Typical Materials\n\n* Steel coil\n* Aluminum coil\n* Copper alloy strip\n\n### 4. Applications\n\n* Narrow coil stock\n* Roll-formed strip blanks\n* Coil edge trimming\n\n### 5. Inputs and Outputs\n\n**Typical starting materials:** Steel coil, Aluminum coil, Copper alloy strip.\n\n**Result shown in the process sequence:** The narrower strips continue toward separate winding or downstream handling.\n\n### 6. Diagram Callouts\n\n* Opposed rotary knives\n* Arbor across the strip\n* Wide strip enters\n* Narrow strips exit\n\n### 7. Evidence\n\nThis process is listed under **Mechanical Reduction** in [Todd, Allen and Alting, Manufacturing Processes Reference Guide, Industrial Press](https://books.industrialpress.com/9780831130497/manufacturing-processes-reference-guide/), ISBN 9780831130497. The introductory explanation and schematic are original to OMKAR and proposed for review. They are not copies of the book, engineering specifications, or operating instructions.\n",
+    "alt": "Slitting schematic showing Opposed rotary knives, Arbor across the strip, Wide strip enters, Narrow strips exit.",
     "diagramLabels": [
-      "Circular knife stack",
-      "Upper arbor",
-      "Divided strips"
+      "Opposed rotary knives",
+      "Arbor across the strip",
+      "Wide strip enters",
+      "Narrow strips exit"
     ],
     "diagramSteps": [
       "A broad strip enters the rotating knife stack.",
@@ -2234,8 +2238,8 @@
       "The narrower strips continue toward separate winding or downstream handling."
     ],
     "diagram": "/process-diagrams/slitting.jpeg",
-    "diagramSourceSha256": "bcfec183c8749f98118f639be17f421e280f903bbdcbc9cf1ecb74748e6e88a8",
-    "diagramSha256": "4868c97fee01da96695baf416b173a637d4f806aa9153dcef4066b7942b023a4"
+    "diagramSourceSha256": "544297ae9ada13b0cf611498cfe1b2496a73ebf3ed5530b023efd71ac24d817c",
+    "diagramSha256": "509fdace5106b358d66df4f8f0720dd37db9c2cdf77b64a4a6b2fa8b75375853"
   },
   {
     "name": "Steel-Rule-Die Blanking",
@@ -2254,13 +2258,14 @@
       "Nonmetallic gasket profiles",
       "Flat craft and display parts"
     ],
-    "markdown": "# Steel-Rule-Die Blanking\n\n### 1. Process Overview & Definition\n\nSteel-rule die blanking cuts a shaped outline from sheet stock. A narrow, sharpened metal rule follows the perimeter in a die board and acts against a flat backing surface.\n\n* **Process Classification:** Mechanical Reduction → Steel-Rule-Die Blanking\n\n### 2. Process Steps\n\n1. **A shaped steel** rule is supported in a rigid die board.\n2. **Press motion brings** the rule through sheet stock against a backing surface.\n3. **The blank is** freed from the surrounding web; both follow the outline of the rule.\n\n### 3. Typical Materials\n\n* Paperboard\n* Gasket sheet\n* Thin polymer sheet\n\n### 4. Applications\n\n* Packaging blanks\n* Nonmetallic gasket profiles\n* Flat craft and display parts\n\n### 5. Inputs and Outputs\n\n**Typical starting materials:** Paperboard, Gasket sheet, Thin polymer sheet.\n\n**Result shown in the process sequence:** The blank is freed from the surrounding web; both follow the outline of the rule.\n\n### 6. Diagram Callouts\n\n* Die board\n* Shaped steel rule\n* Sheet stock\n* Backing surface\n\n### 7. Evidence\n\nThis process is listed under **Mechanical Reduction** in [Todd, Allen and Alting, Manufacturing Processes Reference Guide, Industrial Press](https://books.industrialpress.com/9780831130497/manufacturing-processes-reference-guide/), ISBN 9780831130497. The introductory explanation and schematic are original to OMKAR and proposed for review. They are not copies of the book, engineering specifications, or operating instructions.\n",
-    "alt": "Steel-Rule-Die Blanking schematic showing Die board, Shaped steel rule, Sheet stock, Backing surface.",
+    "markdown": "# Steel-Rule-Die Blanking\n\n### 1. Process Overview & Definition\n\nSteel-rule die blanking cuts a shaped outline from sheet stock. A narrow, sharpened metal rule follows the perimeter in a die board and acts against a flat backing surface.\n\n* **Process Classification:** Mechanical Reduction → Steel-Rule-Die Blanking\n\n### 2. Process Steps\n\n1. **A shaped steel** rule is supported in a rigid die board.\n2. **Press motion brings** the rule through sheet stock against a backing surface.\n3. **The blank is** freed from the surrounding web; both follow the outline of the rule.\n\n### 3. Typical Materials\n\n* Paperboard\n* Gasket sheet\n* Thin polymer sheet\n\n### 4. Applications\n\n* Packaging blanks\n* Nonmetallic gasket profiles\n* Flat craft and display parts\n\n### 5. Inputs and Outputs\n\n**Typical starting materials:** Paperboard, Gasket sheet, Thin polymer sheet.\n\n**Result shown in the process sequence:** The blank is freed from the surrounding web; both follow the outline of the rule.\n\n### 6. Diagram Callouts\n\n* Die board\n* Sharpened perimeter rule\n* Sheet stock\n* Blank outline\n* Flat backing surface\n\n### 7. Evidence\n\nThis process is listed under **Mechanical Reduction** in [Todd, Allen and Alting, Manufacturing Processes Reference Guide, Industrial Press](https://books.industrialpress.com/9780831130497/manufacturing-processes-reference-guide/), ISBN 9780831130497. The introductory explanation and schematic are original to OMKAR and proposed for review. They are not copies of the book, engineering specifications, or operating instructions.\n",
+    "alt": "Steel-Rule-Die Blanking schematic showing Die board, Sharpened perimeter rule, Sheet stock, Blank outline, Flat backing surface.",
     "diagramLabels": [
       "Die board",
-      "Shaped steel rule",
+      "Sharpened perimeter rule",
       "Sheet stock",
-      "Backing surface"
+      "Blank outline",
+      "Flat backing surface"
     ],
     "diagramSteps": [
       "A shaped steel rule is supported in a rigid die board.",
@@ -2268,8 +2273,8 @@
       "The blank is freed from the surrounding web; both follow the outline of the rule."
     ],
     "diagram": "/process-diagrams/steel-rule-die-blanking.jpeg",
-    "diagramSourceSha256": "ab4fa49d807bde8a3c862dd3029794dd8fc9940b1c821ca3880e240ff09699ef",
-    "diagramSha256": "9067c171dc3b8b61137bc52bdd01ee31914466bfe357cc915972de51c62f00ce"
+    "diagramSourceSha256": "f8b147024f52dde1047f7ab33e87941b210d51374972c67202a24b1c2ad23c59",
+    "diagramSha256": "8550a1e891a5a36b85e9bb190ada396922bd9bba3f6955964784582554e7a3fc"
   },
   {
     "name": "Superfinishing",
@@ -2287,12 +2292,13 @@
       "Precision shafts",
       "Sliding seal surfaces"
     ],
-    "markdown": "# Superfinishing\n\n### 1. Process Overview & Definition\n\nSuperfinishing lightly abrades the peaks of an already-machined surface. A fine abrasive stone oscillates against a slowly rotating outside diameter to change the surface texture with little bulk removal.\n\n* **Process Classification:** Mechanical Reduction → Superfinishing\n\n### 2. Process Steps\n\n1. **A previously finished** cylindrical surface is presented to a fine abrasive stone.\n2. **The part rotates** while the stone oscillates along its surface.\n3. **The overlapping contact** tracks reduce local peaks and produce a more uniform finish.\n\n### 3. Typical Materials\n\n* Hardened steel\n* Bearing steel\n\n### 4. Applications\n\n* Bearing raceways\n* Precision shafts\n* Sliding seal surfaces\n\n### 5. Inputs and Outputs\n\n**Typical starting materials:** Hardened steel, Bearing steel.\n\n**Result shown in the process sequence:** The overlapping contact tracks reduce local peaks and produce a more uniform finish.\n\n### 6. Diagram Callouts\n\n* Oscillating fine stone\n* Rotating part\n* Worked surface band\n\n### 7. Evidence\n\nThis process is listed under **Mechanical Reduction** in [Todd, Allen and Alting, Manufacturing Processes Reference Guide, Industrial Press](https://books.industrialpress.com/9780831130497/manufacturing-processes-reference-guide/), ISBN 9780831130497. The introductory explanation and schematic are original to OMKAR and proposed for review. They are not copies of the book, engineering specifications, or operating instructions.\n",
-    "alt": "Superfinishing schematic showing Oscillating fine stone, Rotating part, Worked surface band.",
+    "markdown": "# Superfinishing\n\n### 1. Process Overview & Definition\n\nSuperfinishing lightly abrades the peaks of an already-machined surface. A fine abrasive stone oscillates against a slowly rotating outside diameter to change the surface texture with little bulk removal.\n\n* **Process Classification:** Mechanical Reduction → Superfinishing\n\n### 2. Process Steps\n\n1. **A previously finished** cylindrical surface is presented to a fine abrasive stone.\n2. **The part rotates** while the stone oscillates along its surface.\n3. **The overlapping contact** tracks reduce local peaks and produce a more uniform finish.\n\n### 3. Typical Materials\n\n* Hardened steel\n* Bearing steel\n\n### 4. Applications\n\n* Bearing raceways\n* Precision shafts\n* Sliding seal surfaces\n\n### 5. Inputs and Outputs\n\n**Typical starting materials:** Hardened steel, Bearing steel.\n\n**Result shown in the process sequence:** The overlapping contact tracks reduce local peaks and produce a more uniform finish.\n\n### 6. Diagram Callouts\n\n* Oscillating fine stone\n* Rotating part\n* Worked surface band\n* Stone oscillation\n\n### 7. Evidence\n\nThis process is listed under **Mechanical Reduction** in [Todd, Allen and Alting, Manufacturing Processes Reference Guide, Industrial Press](https://books.industrialpress.com/9780831130497/manufacturing-processes-reference-guide/), ISBN 9780831130497. The introductory explanation and schematic are original to OMKAR and proposed for review. They are not copies of the book, engineering specifications, or operating instructions.\n",
+    "alt": "Superfinishing schematic showing Oscillating fine stone, Rotating part, Worked surface band, Stone oscillation.",
     "diagramLabels": [
       "Oscillating fine stone",
       "Rotating part",
-      "Worked surface band"
+      "Worked surface band",
+      "Stone oscillation"
     ],
     "diagramSteps": [
       "A previously finished cylindrical surface is presented to a fine abrasive stone.",
@@ -2300,8 +2306,8 @@
       "The overlapping contact tracks reduce local peaks and produce a more uniform finish."
     ],
     "diagram": "/process-diagrams/superfinishing.jpeg",
-    "diagramSourceSha256": "c60a940c83302aebc6351c66009c2e0e8d291ab50c9096eee7fce5d07cefb5b7",
-    "diagramSha256": "e54cb39488bc1ae416f2dd8135eb682f9cb9d4139292ea0a189d2b0ecd9af5b1"
+    "diagramSourceSha256": "79fa0410b31ffe6676e7d66f47fbf0bb283d17f14f0b24b6bd2de7a4c7a0217a",
+    "diagramSha256": "edbca3d9740a05eacf35b3e7e31d2dac027dcb1efbb626e4e9469732fb71c129"
   },
   {
     "name": "Surface Grinding",
@@ -2320,13 +2326,14 @@
       "Tooling plates",
       "Precision fixture surfaces"
     ],
-    "markdown": "# Surface Grinding\n\n### 1. Process Overview & Definition\n\nA surface grinder uses the periphery or face of a rotating abrasive wheel to make a workpiece surface flat and smooth. In a common horizontal-spindle arrangement the work travels on a reciprocating table under the wheel.\n\n* **Process Classification:** Mechanical Reduction → Surface Grinding\n\n### 2. Process Steps\n\n1. **The workpiece is** held against a flat chuck or fixture.\n2. **The abrasive wheel** turns while the table carries the work beneath it.\n3. **Successive shallow passes** cover the specified area.\n\n### 3. Typical Materials\n\n* Steel\n* Cast iron\n* Selected nonferrous alloys\n\n### 4. Applications\n\n* Flat datum faces\n* Tooling plates\n* Precision fixture surfaces\n\n### 5. Inputs and Outputs\n\n**Typical starting materials:** Steel, Cast iron, Selected nonferrous alloys.\n\n**Result shown in the process sequence:** Successive shallow passes cover the specified area.\n\n### 6. Diagram Callouts\n\n* Abrasive wheel\n* Grinding contact\n* Workpiece and chuck\n* Table traverse\n\n### 7. Evidence\n\nThis process is listed under **Mechanical Reduction** in [Todd, Allen and Alting, Manufacturing Processes Reference Guide, Industrial Press](https://books.industrialpress.com/9780831130497/manufacturing-processes-reference-guide/), ISBN 9780831130497. The introductory explanation and schematic are original to OMKAR and proposed for review. They are not copies of the book, engineering specifications, or operating instructions.\n",
-    "alt": "Surface Grinding schematic showing Abrasive wheel, Grinding contact, Workpiece and chuck, Table traverse.",
+    "markdown": "# Surface Grinding\n\n### 1. Process Overview & Definition\n\nA surface grinder uses the periphery or face of a rotating abrasive wheel to make a workpiece surface flat and smooth. In a common horizontal-spindle arrangement the work travels on a reciprocating table under the wheel.\n\n* **Process Classification:** Mechanical Reduction → Surface Grinding\n\n### 2. Process Steps\n\n1. **The workpiece is** held against a flat chuck or fixture.\n2. **The abrasive wheel** turns while the table carries the work beneath it.\n3. **Successive shallow passes** cover the specified area.\n\n### 3. Typical Materials\n\n* Steel\n* Cast iron\n* Selected nonferrous alloys\n\n### 4. Applications\n\n* Flat datum faces\n* Tooling plates\n* Precision fixture surfaces\n\n### 5. Inputs and Outputs\n\n**Typical starting materials:** Steel, Cast iron, Selected nonferrous alloys.\n\n**Result shown in the process sequence:** Successive shallow passes cover the specified area.\n\n### 6. Diagram Callouts\n\n* Abrasive wheel\n* Wheel-work contact\n* Workpiece\n* Workholding chuck\n* Reciprocating table\n\n### 7. Evidence\n\nThis process is listed under **Mechanical Reduction** in [Todd, Allen and Alting, Manufacturing Processes Reference Guide, Industrial Press](https://books.industrialpress.com/9780831130497/manufacturing-processes-reference-guide/), ISBN 9780831130497. The introductory explanation and schematic are original to OMKAR and proposed for review. They are not copies of the book, engineering specifications, or operating instructions.\n",
+    "alt": "Surface Grinding schematic showing Abrasive wheel, Wheel-work contact, Workpiece, Workholding chuck, Reciprocating table.",
     "diagramLabels": [
       "Abrasive wheel",
-      "Grinding contact",
-      "Workpiece and chuck",
-      "Table traverse"
+      "Wheel-work contact",
+      "Workpiece",
+      "Workholding chuck",
+      "Reciprocating table"
     ],
     "diagramSteps": [
       "The workpiece is held against a flat chuck or fixture.",
@@ -2334,8 +2341,8 @@
       "Successive shallow passes cover the specified area."
     ],
     "diagram": "/process-diagrams/surface-grinding.jpeg",
-    "diagramSourceSha256": "659c3ee737c3f7cab2e1dc127bb73c660c75d9984be4272bfbfcc4eb72cd7cc0",
-    "diagramSha256": "d87602d8510ef8e57219da14a6aa6dead73a23b91c9344cabb13a28e1bc86186"
+    "diagramSourceSha256": "d42f397df10a25bcc7738a0aadd1173591d6708f58be8499d7125090f117b63c",
+    "diagramSha256": "84846e35d0a1b3858449975cd2bce0642064ccf6cdced48d58ff15201788a794"
   },
   {
     "name": "Tapping",
@@ -2354,12 +2361,13 @@
       "Mounting holes",
       "Fastener interfaces"
     ],
-    "markdown": "# Tapping\n\n### 1. Process Overview & Definition\n\nA tap creates an internal screw thread in an existing hole. A cutting tap has threaded cutting edges and flutes for chip space; this profile shows the cutting version, not a displacement-forming tap.\n\n* **Process Classification:** Mechanical Reduction → Tapping\n\n### 2. Process Steps\n\n1. **A pilot hole** already defines the axis of the thread.\n2. **The tap rotates** and advances so the cutting teeth follow a helical path.\n3. **The threaded hole** remains after the tap is removed.\n\n### 3. Typical Materials\n\n* Steel\n* Aluminum\n* Brass\n\n### 4. Applications\n\n* Threaded housings\n* Mounting holes\n* Fastener interfaces\n\n### 5. Inputs and Outputs\n\n**Typical starting materials:** Steel, Aluminum, Brass.\n\n**Result shown in the process sequence:** The threaded hole remains after the tap is removed.\n\n### 6. Diagram Callouts\n\n* Fluted cutting tap\n* Prepared hole\n* Workpiece\n\n### 7. Evidence\n\nThis process is listed under **Mechanical Reduction** in [Todd, Allen and Alting, Manufacturing Processes Reference Guide, Industrial Press](https://books.industrialpress.com/9780831130497/manufacturing-processes-reference-guide/), ISBN 9780831130497. The introductory explanation and schematic are original to OMKAR and proposed for review. They are not copies of the book, engineering specifications, or operating instructions.\n",
-    "alt": "Tapping schematic showing Fluted cutting tap, Prepared hole, Workpiece.",
+    "markdown": "# Tapping\n\n### 1. Process Overview & Definition\n\nA tap creates an internal screw thread in an existing hole. A cutting tap has threaded cutting edges and flutes for chip space; this profile shows the cutting version, not a displacement-forming tap.\n\n* **Process Classification:** Mechanical Reduction → Tapping\n\n### 2. Process Steps\n\n1. **A pilot hole** already defines the axis of the thread.\n2. **The tap rotates** and advances so the cutting teeth follow a helical path.\n3. **The threaded hole** remains after the tap is removed.\n\n### 3. Typical Materials\n\n* Steel\n* Aluminum\n* Brass\n\n### 4. Applications\n\n* Threaded housings\n* Mounting holes\n* Fastener interfaces\n\n### 5. Inputs and Outputs\n\n**Typical starting materials:** Steel, Aluminum, Brass.\n\n**Result shown in the process sequence:** The threaded hole remains after the tap is removed.\n\n### 6. Diagram Callouts\n\n* Fluted cutting tap\n* Advance on the hole axis\n* Prepared hole\n* Developing internal thread\n\n### 7. Evidence\n\nThis process is listed under **Mechanical Reduction** in [Todd, Allen and Alting, Manufacturing Processes Reference Guide, Industrial Press](https://books.industrialpress.com/9780831130497/manufacturing-processes-reference-guide/), ISBN 9780831130497. The introductory explanation and schematic are original to OMKAR and proposed for review. They are not copies of the book, engineering specifications, or operating instructions.\n",
+    "alt": "Tapping schematic showing Fluted cutting tap, Advance on the hole axis, Prepared hole, Developing internal thread.",
     "diagramLabels": [
       "Fluted cutting tap",
+      "Advance on the hole axis",
       "Prepared hole",
-      "Workpiece"
+      "Developing internal thread"
     ],
     "diagramSteps": [
       "A pilot hole already defines the axis of the thread.",
@@ -2367,8 +2375,8 @@
       "The threaded hole remains after the tap is removed."
     ],
     "diagram": "/process-diagrams/tapping.jpeg",
-    "diagramSourceSha256": "506382bd60d1d2c5ab6f98afb757d348acccb545fcd30cac736672032c76bf68",
-    "diagramSha256": "949b66cf636589232cc3abf38e9275d9b47db66b72858d4ded979ae175dc5aa9"
+    "diagramSourceSha256": "1c11432f54fe82103be1a84e1c26ff7a571a2f263e0cf149f4e97996ad5c67b5",
+    "diagramSha256": "7a14954dc873333bf029c21aa9aca43f8d17f3cde8c7c8c91f711d4e1e1b9a07"
   },
   {
     "name": "Thread Cutting",
@@ -2491,12 +2499,12 @@
       "Pump housings",
       "Large-diameter internal surfaces"
     ],
-    "markdown": "# Vertical Boring\n\n### 1. Process Overview & Definition\n\nVertical boring enlarges or finishes a bore while the workpiece rotates on a horizontal table. The vertical spindle axis helps support large, heavy round parts.\n\n* **Process Classification:** Mechanical Reduction → Vertical Boring\n\n### 2. Process Steps\n\n1. **The workpiece is** centered on a rotating table beneath the tool.\n2. **A boring tool** reaches the internal wall while the part turns.\n3. **Tool position and** feed establish the finished diameter and length of the bore.\n\n### 3. Typical Materials\n\n* Cast iron\n* Steel\n* Bronze\n\n### 4. Applications\n\n* Large rings\n* Pump housings\n* Large-diameter internal surfaces\n\n### 5. Inputs and Outputs\n\n**Typical starting materials:** Cast iron, Steel, Bronze.\n\n**Result shown in the process sequence:** Tool position and feed establish the finished diameter and length of the bore.\n\n### 6. Diagram Callouts\n\n* Vertical boring tool\n* Bore wall\n* Large rotating workpiece\n* Horizontal table\n\n### 7. Evidence\n\nThis process is listed under **Mechanical Reduction** in [Todd, Allen and Alting, Manufacturing Processes Reference Guide, Industrial Press](https://books.industrialpress.com/9780831130497/manufacturing-processes-reference-guide/), ISBN 9780831130497. The introductory explanation and schematic are original to OMKAR and proposed for review. They are not copies of the book, engineering specifications, or operating instructions.\n",
-    "alt": "Vertical Boring schematic showing Vertical boring tool, Bore wall, Large rotating workpiece, Horizontal table.",
+    "markdown": "# Vertical Boring\n\n### 1. Process Overview & Definition\n\nVertical boring enlarges or finishes a bore while the workpiece rotates on a horizontal table. The vertical spindle axis helps support large, heavy round parts.\n\n* **Process Classification:** Mechanical Reduction → Vertical Boring\n\n### 2. Process Steps\n\n1. **The workpiece is** centered on a rotating table beneath the tool.\n2. **A boring tool** reaches the internal wall while the part turns.\n3. **Tool position and** feed establish the finished diameter and length of the bore.\n\n### 3. Typical Materials\n\n* Cast iron\n* Steel\n* Bronze\n\n### 4. Applications\n\n* Large rings\n* Pump housings\n* Large-diameter internal surfaces\n\n### 5. Inputs and Outputs\n\n**Typical starting materials:** Cast iron, Steel, Bronze.\n\n**Result shown in the process sequence:** Tool position and feed establish the finished diameter and length of the bore.\n\n### 6. Diagram Callouts\n\n* Vertical boring tool\n* Internal bore wall\n* Rotating workpiece\n* Horizontal table\n\n### 7. Evidence\n\nThis process is listed under **Mechanical Reduction** in [Todd, Allen and Alting, Manufacturing Processes Reference Guide, Industrial Press](https://books.industrialpress.com/9780831130497/manufacturing-processes-reference-guide/), ISBN 9780831130497. The introductory explanation and schematic are original to OMKAR and proposed for review. They are not copies of the book, engineering specifications, or operating instructions.\n",
+    "alt": "Vertical Boring schematic showing Vertical boring tool, Internal bore wall, Rotating workpiece, Horizontal table.",
     "diagramLabels": [
       "Vertical boring tool",
-      "Bore wall",
-      "Large rotating workpiece",
+      "Internal bore wall",
+      "Rotating workpiece",
       "Horizontal table"
     ],
     "diagramSteps": [
@@ -2505,8 +2513,8 @@
       "Tool position and feed establish the finished diameter and length of the bore."
     ],
     "diagram": "/process-diagrams/vertical-boring.jpeg",
-    "diagramSourceSha256": "8284920252a6941cb008e8a15943ab1ff60e7336431b1db11a8aa54bf7d6f528",
-    "diagramSha256": "0f6395a826facc03e42868230f5ab4e6c724764d6282933f0bff168015a3cc1d"
+    "diagramSourceSha256": "dca3788dbee8605865984add7538d087db149b23766e642ea5a8a4727675b419",
+    "diagramSha256": "302703455c9c280cbecf43a4bb22502c52a1e828127e27ff533907daa9150d9b"
   },
   {
     "name": "Vibratory Finishing",
@@ -2526,12 +2534,13 @@
       "Cosmetic surface blending",
       "Small hardware finishing"
     ],
-    "markdown": "# Vibratory Finishing\n\n### 1. Process Overview & Definition\n\nVibratory finishing uses moving loose media to soften burrs or change surface texture. Small parts circulate with the media in a vibrating tub or bowl rather than being held against one fixed tool.\n\n* **Process Classification:** Mechanical Reduction → Vibratory Finishing\n\n### 2. Process Steps\n\n1. **The bowl contains** workpieces and loose finishing media.\n2. **Vibration circulates the** mixture and makes repeated small contacts on exposed surfaces.\n3. **The parts are** separated from the media after reaching the intended finish.\n\n### 3. Typical Materials\n\n* Steel\n* Aluminum\n* Brass\n* Zinc castings\n\n### 4. Applications\n\n* Edge deburring\n* Cosmetic surface blending\n* Small hardware finishing\n\n### 5. Inputs and Outputs\n\n**Typical starting materials:** Steel, Aluminum, Brass, Zinc castings.\n\n**Result shown in the process sequence:** The parts are separated from the media after reaching the intended finish.\n\n### 6. Diagram Callouts\n\n* Loose finishing media\n* Small workpieces\n* Vibrating bowl\n\n### 7. Evidence\n\nThis process is listed under **Mechanical Reduction** in [Todd, Allen and Alting, Manufacturing Processes Reference Guide, Industrial Press](https://books.industrialpress.com/9780831130497/manufacturing-processes-reference-guide/), ISBN 9780831130497. The introductory explanation and schematic are original to OMKAR and proposed for review. They are not copies of the book, engineering specifications, or operating instructions.\n",
-    "alt": "Vibratory Finishing schematic showing Loose finishing media, Small workpieces, Vibrating bowl.",
+    "markdown": "# Vibratory Finishing\n\n### 1. Process Overview & Definition\n\nVibratory finishing uses moving loose media to soften burrs or change surface texture. Small parts circulate with the media in a vibrating tub or bowl rather than being held against one fixed tool.\n\n* **Process Classification:** Mechanical Reduction → Vibratory Finishing\n\n### 2. Process Steps\n\n1. **The bowl contains** workpieces and loose finishing media.\n2. **Vibration circulates the** mixture and makes repeated small contacts on exposed surfaces.\n3. **The parts are** separated from the media after reaching the intended finish.\n\n### 3. Typical Materials\n\n* Steel\n* Aluminum\n* Brass\n* Zinc castings\n\n### 4. Applications\n\n* Edge deburring\n* Cosmetic surface blending\n* Small hardware finishing\n\n### 5. Inputs and Outputs\n\n**Typical starting materials:** Steel, Aluminum, Brass, Zinc castings.\n\n**Result shown in the process sequence:** The parts are separated from the media after reaching the intended finish.\n\n### 6. Diagram Callouts\n\n* Loose finishing media\n* Small workpieces\n* Vibrating bowl\n* Media circulation\n\n### 7. Evidence\n\nThis process is listed under **Mechanical Reduction** in [Todd, Allen and Alting, Manufacturing Processes Reference Guide, Industrial Press](https://books.industrialpress.com/9780831130497/manufacturing-processes-reference-guide/), ISBN 9780831130497. The introductory explanation and schematic are original to OMKAR and proposed for review. They are not copies of the book, engineering specifications, or operating instructions.\n",
+    "alt": "Vibratory Finishing schematic showing Loose finishing media, Small workpieces, Vibrating bowl, Media circulation.",
     "diagramLabels": [
       "Loose finishing media",
       "Small workpieces",
-      "Vibrating bowl"
+      "Vibrating bowl",
+      "Media circulation"
     ],
     "diagramSteps": [
       "The bowl contains workpieces and loose finishing media.",
@@ -2539,8 +2548,8 @@
       "The parts are separated from the media after reaching the intended finish."
     ],
     "diagram": "/process-diagrams/vibratory-finishing.jpeg",
-    "diagramSourceSha256": "3729a2a57ea123829f4bb682605f9b698a34779a5fe672fb7327e718acad207a",
-    "diagramSha256": "95eceade8861a22bc95b2cd35a896f3c48833a08fd98852e85b0d8ce86ad134b"
+    "diagramSourceSha256": "397b7534ad1621fea2a9c365a59ab907b96f2c7d97445269fb33557e2b8b85be",
+    "diagramSha256": "f5a54754e6549a63f48708a30363e407f8b32c7736ad8da528e90417d61bfd6f"
   },
   {
     "name": "Air Gun Spraying",
@@ -3440,13 +3449,14 @@
       "Die details",
       "Recesses with difficult cutter access"
     ],
-    "markdown": "# Cavity Type Electrical Discharge Machining (EDM)\n\n### 1. Process Overview & Definition\n\nCavity-type EDM, also called sinker EDM, removes material from an electrically conductive workpiece by repeated small electrical discharges across a fluid-filled gap. A shaped electrode forms a corresponding recess without ordinary cutting-tool contact.\n\n* **Process Classification:** Thermal Reducing → Cavity Type Electrical Discharge Machining (EDM)\n\n### 2. Process Steps\n\n1. **A shaped electrode** is positioned opposite a conductive workpiece.\n2. **Discharges cross the** gap and remove tiny regions of workpiece material.\n3. **Dielectric circulation carries** debris away, and the electrode advances as the cavity develops.\n\n### 3. Typical Materials\n\n* Tool steel\n* Electrically conductive carbide\n* Conductive alloys\n\n### 4. Applications\n\n* Injection mold cavities\n* Die details\n* Recesses with difficult cutter access\n\n### 5. Inputs and Outputs\n\n**Typical starting materials:** Tool steel, Electrically conductive carbide, Conductive alloys.\n\n**Result shown in the process sequence:** Dielectric circulation carries debris away, and the electrode advances as the cavity develops.\n\n### 6. Diagram Callouts\n\n* Shaped electrode\n* Discharge gap\n* Workpiece recess\n* Dielectric\n\n### 7. Evidence\n\nThis process is listed under **Thermal Reducing** in [Todd, Allen and Alting, Manufacturing Processes Reference Guide, Industrial Press](https://books.industrialpress.com/9780831130497/manufacturing-processes-reference-guide/), ISBN 9780831130497. The introductory explanation and schematic are original to OMKAR and proposed for review. They are not copies of the book, engineering specifications, or operating instructions.\n",
-    "alt": "Cavity Type Electrical Discharge Machining (EDM) schematic showing Shaped electrode, Discharge gap, Workpiece recess, Dielectric.",
+    "markdown": "# Cavity Type Electrical Discharge Machining (EDM)\n\n### 1. Process Overview & Definition\n\nCavity-type EDM, also called sinker EDM, removes material from an electrically conductive workpiece by repeated small electrical discharges across a fluid-filled gap. A shaped electrode forms a corresponding recess without ordinary cutting-tool contact.\n\n* **Process Classification:** Thermal Reducing → Cavity Type Electrical Discharge Machining (EDM)\n\n### 2. Process Steps\n\n1. **A shaped electrode** is positioned opposite a conductive workpiece.\n2. **Discharges cross the** gap and remove tiny regions of workpiece material.\n3. **Dielectric circulation carries** debris away, and the electrode advances as the cavity develops.\n\n### 3. Typical Materials\n\n* Tool steel\n* Electrically conductive carbide\n* Conductive alloys\n\n### 4. Applications\n\n* Injection mold cavities\n* Die details\n* Recesses with difficult cutter access\n\n### 5. Inputs and Outputs\n\n**Typical starting materials:** Tool steel, Electrically conductive carbide, Conductive alloys.\n\n**Result shown in the process sequence:** Dielectric circulation carries debris away, and the electrode advances as the cavity develops.\n\n### 6. Diagram Callouts\n\n* Shaped tool electrode\n* Discharge gap\n* Workpiece recess\n* Dielectric bath\n* Electrode feed\n\n### 7. Evidence\n\nThis process is listed under **Thermal Reducing** in [Todd, Allen and Alting, Manufacturing Processes Reference Guide, Industrial Press](https://books.industrialpress.com/9780831130497/manufacturing-processes-reference-guide/), ISBN 9780831130497. The introductory explanation and schematic are original to OMKAR and proposed for review. They are not copies of the book, engineering specifications, or operating instructions.\n",
+    "alt": "Cavity Type Electrical Discharge Machining (EDM) schematic showing Shaped tool electrode, Discharge gap, Workpiece recess, Dielectric bath, Electrode feed.",
     "diagramLabels": [
-      "Shaped electrode",
+      "Shaped tool electrode",
       "Discharge gap",
       "Workpiece recess",
-      "Dielectric"
+      "Dielectric bath",
+      "Electrode feed"
     ],
     "diagramSteps": [
       "A shaped electrode is positioned opposite a conductive workpiece.",
@@ -3454,8 +3464,8 @@
       "Dielectric circulation carries debris away, and the electrode advances as the cavity develops."
     ],
     "diagram": "/process-diagrams/cavity-type-edm.jpeg",
-    "diagramSourceSha256": "9ee5042547a82051d04eb0e56352930147249480e60cfdf68387b279db9f22ac",
-    "diagramSha256": "55154aad93356945a49c36fe069f89df4afc6cb6f5d573690b6a19b2834a50a9"
+    "diagramSourceSha256": "9e617a8c08f791a9db2aa1d16036135ba2c5e5703acc1f7dc2b83bc532af0ded",
+    "diagramSha256": "eccf2f2dc01e4b4171d6f95ed7027e6886fe2d39db48505b8aee92fb581b7cc7"
   },
   {
     "name": "EDM Grinding",
@@ -3474,13 +3484,14 @@
       "Hard conductive surfaces",
       "Tool and die details"
     ],
-    "markdown": "# EDM Grinding\n\n### 1. Process Overview & Definition\n\nElectrical discharge grinding uses a rotating conducting wheel as the EDM tool. Material is eroded by sparks across a small gap, not by an ordinary abrasive wheel scraping the surface.\n\n* **Process Classification:** Thermal Reducing → EDM Grinding\n\n### 2. Process Steps\n\n1. **A conductive wheel** and conductive workpiece face one another across a dielectric gap.\n2. **The wheel turns** while discharges remove material from the nearby surface.\n3. **Relative movement extends** the machined area or transfers the wheel’s contour.\n\n### 3. Typical Materials\n\n* Conductive carbide\n* Tool steel\n* Conductive hard alloys\n\n### 4. Applications\n\n* Precision edges\n* Hard conductive surfaces\n* Tool and die details\n\n### 5. Inputs and Outputs\n\n**Typical starting materials:** Conductive carbide, Tool steel, Conductive hard alloys.\n\n**Result shown in the process sequence:** Relative movement extends the machined area or transfers the wheel’s contour.\n\n### 6. Diagram Callouts\n\n* Conductive wheel\n* Noncontact spark gap\n* Workpiece\n* Dielectric\n\n### 7. Evidence\n\nThis process is listed under **Thermal Reducing** in [Todd, Allen and Alting, Manufacturing Processes Reference Guide, Industrial Press](https://books.industrialpress.com/9780831130497/manufacturing-processes-reference-guide/), ISBN 9780831130497. The introductory explanation and schematic are original to OMKAR and proposed for review. They are not copies of the book, engineering specifications, or operating instructions.\n",
-    "alt": "EDM Grinding schematic showing Conductive wheel, Noncontact spark gap, Workpiece, Dielectric.",
+    "markdown": "# EDM Grinding\n\n### 1. Process Overview & Definition\n\nElectrical discharge grinding uses a rotating conducting wheel as the EDM tool. Material is eroded by sparks across a small gap, not by an ordinary abrasive wheel scraping the surface.\n\n* **Process Classification:** Thermal Reducing → EDM Grinding\n\n### 2. Process Steps\n\n1. **A conductive wheel** and conductive workpiece face one another across a dielectric gap.\n2. **The wheel turns** while discharges remove material from the nearby surface.\n3. **Relative movement extends** the machined area or transfers the wheel’s contour.\n\n### 3. Typical Materials\n\n* Conductive carbide\n* Tool steel\n* Conductive hard alloys\n\n### 4. Applications\n\n* Precision edges\n* Hard conductive surfaces\n* Tool and die details\n\n### 5. Inputs and Outputs\n\n**Typical starting materials:** Conductive carbide, Tool steel, Conductive hard alloys.\n\n**Result shown in the process sequence:** Relative movement extends the machined area or transfers the wheel’s contour.\n\n### 6. Diagram Callouts\n\n* Rotating conductive wheel\n* Noncontact spark gap\n* Conductive workpiece\n* Dielectric bath\n* Work traverse\n\n### 7. Evidence\n\nThis process is listed under **Thermal Reducing** in [Todd, Allen and Alting, Manufacturing Processes Reference Guide, Industrial Press](https://books.industrialpress.com/9780831130497/manufacturing-processes-reference-guide/), ISBN 9780831130497. The introductory explanation and schematic are original to OMKAR and proposed for review. They are not copies of the book, engineering specifications, or operating instructions.\n",
+    "alt": "EDM Grinding schematic showing Rotating conductive wheel, Noncontact spark gap, Conductive workpiece, Dielectric bath, Work traverse.",
     "diagramLabels": [
-      "Conductive wheel",
+      "Rotating conductive wheel",
       "Noncontact spark gap",
-      "Workpiece",
-      "Dielectric"
+      "Conductive workpiece",
+      "Dielectric bath",
+      "Work traverse"
     ],
     "diagramSteps": [
       "A conductive wheel and conductive workpiece face one another across a dielectric gap.",
@@ -3488,8 +3499,8 @@
       "Relative movement extends the machined area or transfers the wheel’s contour."
     ],
     "diagram": "/process-diagrams/edm-grinding.jpeg",
-    "diagramSourceSha256": "8c1328d7c71e2546b0114cbf5da861008d503454e70f6aeb22cbd02045373c9c",
-    "diagramSha256": "c6bdabe946bf07641ed4882adc7dd592c7142a8f53b84df302b45024020822cc"
+    "diagramSourceSha256": "30d187e9419ae804ebf44f3df8ce8ddc881d731c53bc5d11e7ebac4aa6a557a6",
+    "diagramSha256": "90fdaa1e7f870a9e6137b2f0ec997bdf5a41355097c40be34cd1e31cead136bd"
   },
   {
     "name": "Electrical Discharge Machining Wire Cutting (Wire EDM)",
@@ -3508,13 +3519,14 @@
       "Extrusion profiles",
       "Precision cut contours"
     ],
-    "markdown": "# Electrical Discharge Machining Wire Cutting (Wire EDM)\n\n### 1. Process Overview & Definition\n\nWire EDM cuts electrically conductive material with a continuously supplied wire electrode. Tiny discharges remove material across a narrow gap as the wire and workpiece follow a programmed contour.\n\n* **Process Classification:** Thermal Reducing → Electrical Discharge Machining Wire Cutting (Wire EDM)\n\n### 2. Process Steps\n\n1. **Guides hold a** moving wire through the cutting region.\n2. **Electrical discharges erode** the workpiece without the wire acting as a mechanical saw.\n3. **Relative motion traces** the programmed cut; an enclosed path normally needs access for wire threading.\n\n### 3. Typical Materials\n\n* Tool steel\n* Conductive alloys\n* Electrically conductive carbide\n\n### 4. Applications\n\n* Die openings\n* Extrusion profiles\n* Precision cut contours\n\n### 5. Inputs and Outputs\n\n**Typical starting materials:** Tool steel, Conductive alloys, Electrically conductive carbide.\n\n**Result shown in the process sequence:** Relative motion traces the programmed cut; an enclosed path normally needs access for wire threading.\n\n### 6. Diagram Callouts\n\n* Upper wire guide\n* Traveling wire electrode\n* Cut path\n* Lower guide\n\n### 7. Evidence\n\nThis process is listed under **Thermal Reducing** in [Todd, Allen and Alting, Manufacturing Processes Reference Guide, Industrial Press](https://books.industrialpress.com/9780831130497/manufacturing-processes-reference-guide/), ISBN 9780831130497. The introductory explanation and schematic are original to OMKAR and proposed for review. They are not copies of the book, engineering specifications, or operating instructions.\n",
-    "alt": "Electrical Discharge Machining Wire Cutting (Wire EDM) schematic showing Upper wire guide, Traveling wire electrode, Cut path, Lower guide.",
+    "markdown": "# Electrical Discharge Machining Wire Cutting (Wire EDM)\n\n### 1. Process Overview & Definition\n\nWire EDM cuts electrically conductive material with a continuously supplied wire electrode. Tiny discharges remove material across a narrow gap as the wire and workpiece follow a programmed contour.\n\n* **Process Classification:** Thermal Reducing → Electrical Discharge Machining Wire Cutting (Wire EDM)\n\n### 2. Process Steps\n\n1. **Guides hold a** moving wire through the cutting region.\n2. **Electrical discharges erode** the workpiece without the wire acting as a mechanical saw.\n3. **Relative motion traces** the programmed cut; an enclosed path normally needs access for wire threading.\n\n### 3. Typical Materials\n\n* Tool steel\n* Conductive alloys\n* Electrically conductive carbide\n\n### 4. Applications\n\n* Die openings\n* Extrusion profiles\n* Precision cut contours\n\n### 5. Inputs and Outputs\n\n**Typical starting materials:** Tool steel, Conductive alloys, Electrically conductive carbide.\n\n**Result shown in the process sequence:** Relative motion traces the programmed cut; an enclosed path normally needs access for wire threading.\n\n### 6. Diagram Callouts\n\n* Upper wire guide\n* Continuously fed wire\n* Kerf behind the wire\n* Conductive workpiece\n* Lower wire guide\n\n### 7. Evidence\n\nThis process is listed under **Thermal Reducing** in [Todd, Allen and Alting, Manufacturing Processes Reference Guide, Industrial Press](https://books.industrialpress.com/9780831130497/manufacturing-processes-reference-guide/), ISBN 9780831130497. The introductory explanation and schematic are original to OMKAR and proposed for review. They are not copies of the book, engineering specifications, or operating instructions.\n",
+    "alt": "Electrical Discharge Machining Wire Cutting (Wire EDM) schematic showing Upper wire guide, Continuously fed wire, Kerf behind the wire, Conductive workpiece, Lower wire guide.",
     "diagramLabels": [
       "Upper wire guide",
-      "Traveling wire electrode",
-      "Cut path",
-      "Lower guide"
+      "Continuously fed wire",
+      "Kerf behind the wire",
+      "Conductive workpiece",
+      "Lower wire guide"
     ],
     "diagramSteps": [
       "Guides hold a moving wire through the cutting region.",
@@ -3522,8 +3534,8 @@
       "Relative motion traces the programmed cut; an enclosed path normally needs access for wire threading."
     ],
     "diagram": "/process-diagrams/wire-edm.jpeg",
-    "diagramSourceSha256": "c4388883ea1583c625e0fa38ec6661b2c695e3034c744862fbb5d4a003c7f6be",
-    "diagramSha256": "3b228e21a6b9c1476e2b460dc9220b33fa42ae97b4f56289d95b87efcc4d10e8"
+    "diagramSourceSha256": "374e3fb3337fc6da5347a19e5a70a4c4869a8685af075fff36c5f24ff93ff4ad",
+    "diagramSha256": "e535c28441dda52534d562ac4fa62f1cd3596428032fbe4a7ba26bd0dfe597c7"
   },
   {
     "name": "Gas/Flame Cutting",
@@ -3541,13 +3553,14 @@
       "Plate blanks",
       "Heavy fabrication"
     ],
-    "markdown": "# Gas/Flame Cutting\n\n### 1. Process Overview & Definition\n\nOxy-fuel cutting separates suitable steels by an oxidation reaction at a torch. The preheating flame brings the cut zone to ignition; a separate oxygen jet drives the reaction and clears reaction products from the kerf.\n\n* **Process Classification:** Thermal Reducing → Gas/Flame Cutting\n\n### 2. Process Steps\n\n1. **A torch preheats** a narrow zone of the steel plate.\n2. **A focused oxygen** stream sustains oxidation and clears the cut channel.\n3. **Movement of the** torch extends the separation along the intended profile.\n\n### 3. Typical Materials\n\n* Low-carbon steel plate\n* Selected low-alloy steels\n\n### 4. Applications\n\n* Structural steel profiles\n* Plate blanks\n* Heavy fabrication\n\n### 5. Inputs and Outputs\n\n**Typical starting materials:** Low-carbon steel plate, Selected low-alloy steels.\n\n**Result shown in the process sequence:** Movement of the torch extends the separation along the intended profile.\n\n### 6. Diagram Callouts\n\n* Oxy-fuel torch\n* Preheating zone\n* Cutting jet\n* Steel plate\n\n### 7. Evidence\n\nThis process is listed under **Thermal Reducing** in [Todd, Allen and Alting, Manufacturing Processes Reference Guide, Industrial Press](https://books.industrialpress.com/9780831130497/manufacturing-processes-reference-guide/), ISBN 9780831130497. The introductory explanation and schematic are original to OMKAR and proposed for review. They are not copies of the book, engineering specifications, or operating instructions.\n",
-    "alt": "Gas/Flame Cutting schematic showing Oxy-fuel torch, Preheating zone, Cutting jet, Steel plate.",
+    "markdown": "# Gas/Flame Cutting\n\n### 1. Process Overview & Definition\n\nOxy-fuel cutting separates suitable steels by an oxidation reaction at a torch. The preheating flame brings the cut zone to ignition; a separate oxygen jet drives the reaction and clears reaction products from the kerf.\n\n* **Process Classification:** Thermal Reducing → Gas/Flame Cutting\n\n### 2. Process Steps\n\n1. **A torch preheats** a narrow zone of the steel plate.\n2. **A focused oxygen** stream sustains oxidation and clears the cut channel.\n3. **Movement of the** torch extends the separation along the intended profile.\n\n### 3. Typical Materials\n\n* Low-carbon steel plate\n* Selected low-alloy steels\n\n### 4. Applications\n\n* Structural steel profiles\n* Plate blanks\n* Heavy fabrication\n\n### 5. Inputs and Outputs\n\n**Typical starting materials:** Low-carbon steel plate, Selected low-alloy steels.\n\n**Result shown in the process sequence:** Movement of the torch extends the separation along the intended profile.\n\n### 6. Diagram Callouts\n\n* Oxy-fuel torch\n* Preheat flames\n* Separate cutting oxygen jet\n* Steel plate\n* Ejected reaction products\n\n### 7. Evidence\n\nThis process is listed under **Thermal Reducing** in [Todd, Allen and Alting, Manufacturing Processes Reference Guide, Industrial Press](https://books.industrialpress.com/9780831130497/manufacturing-processes-reference-guide/), ISBN 9780831130497. The introductory explanation and schematic are original to OMKAR and proposed for review. They are not copies of the book, engineering specifications, or operating instructions.\n",
+    "alt": "Gas/Flame Cutting schematic showing Oxy-fuel torch, Preheat flames, Separate cutting oxygen jet, Steel plate, Ejected reaction products.",
     "diagramLabels": [
       "Oxy-fuel torch",
-      "Preheating zone",
-      "Cutting jet",
-      "Steel plate"
+      "Preheat flames",
+      "Separate cutting oxygen jet",
+      "Steel plate",
+      "Ejected reaction products"
     ],
     "diagramSteps": [
       "A torch preheats a narrow zone of the steel plate.",
@@ -3555,8 +3568,8 @@
       "Movement of the torch extends the separation along the intended profile."
     ],
     "diagram": "/process-diagrams/gas-flame-cutting.jpeg",
-    "diagramSourceSha256": "a5cfbe37b81b13a6aed1e359b71061105e3fee3bcad282aefb753ca740fb01e7",
-    "diagramSha256": "6fb56ef6d7f7f42d4b0cb072ca397847ed3d601ea19a3335fb6b35083b564cd3"
+    "diagramSourceSha256": "c9d9e46cfc9e27418e65d8c06c39b731fd00314a5b0111f22c5079adcfda54f2",
+    "diagramSha256": "ddd51c70841737e97ab33d5a1111a30d685157ab2f573e94d2a49d69332cf2cc"
   },
   {
     "name": "Plasma Arc Cutting",
@@ -3575,13 +3588,14 @@
       "Fabrication blanks",
       "Plate trimming"
     ],
-    "markdown": "# Plasma Arc Cutting\n\n### 1. Process Overview & Definition\n\nPlasma arc cutting uses a constricted electric arc and fast-moving ionized gas to melt and clear a narrow opening in conductive material. Unlike oxy-fuel cutting, it does not depend on the metal sustaining an oxidation reaction.\n\n* **Process Classification:** Thermal Reducing → Plasma Arc Cutting\n\n### 2. Process Steps\n\n1. **A torch directs** the arc and ionized gas at the conductive workpiece.\n2. **The hot jet** melts material locally and sweeps it from the opening.\n3. **Motion along the** plate extends the cut; supported sections remain on either side.\n\n### 3. Typical Materials\n\n* Mild steel\n* Stainless steel\n* Aluminum\n\n### 4. Applications\n\n* Sheet profiles\n* Fabrication blanks\n* Plate trimming\n\n### 5. Inputs and Outputs\n\n**Typical starting materials:** Mild steel, Stainless steel, Aluminum.\n\n**Result shown in the process sequence:** Motion along the plate extends the cut; supported sections remain on either side.\n\n### 6. Diagram Callouts\n\n* Plasma torch nozzle\n* Constricted plasma jet\n* Kerf behind the torch\n* Slatted support\n\n### 7. Evidence\n\nThis process is listed under **Thermal Reducing** in [Todd, Allen and Alting, Manufacturing Processes Reference Guide, Industrial Press](https://books.industrialpress.com/9780831130497/manufacturing-processes-reference-guide/), ISBN 9780831130497. The introductory explanation and schematic are original to OMKAR and proposed for review. They are not copies of the book, engineering specifications, or operating instructions.\n",
-    "alt": "Plasma Arc Cutting schematic showing Plasma torch nozzle, Constricted plasma jet, Kerf behind the torch, Slatted support.",
+    "markdown": "# Plasma Arc Cutting\n\n### 1. Process Overview & Definition\n\nPlasma arc cutting uses a constricted electric arc and fast-moving ionized gas to melt and clear a narrow opening in conductive material. Unlike oxy-fuel cutting, it does not depend on the metal sustaining an oxidation reaction.\n\n* **Process Classification:** Thermal Reducing → Plasma Arc Cutting\n\n### 2. Process Steps\n\n1. **A torch directs** the arc and ionized gas at the conductive workpiece.\n2. **The hot jet** melts material locally and sweeps it from the opening.\n3. **Motion along the** plate extends the cut; supported sections remain on either side.\n\n### 3. Typical Materials\n\n* Mild steel\n* Stainless steel\n* Aluminum\n\n### 4. Applications\n\n* Sheet profiles\n* Fabrication blanks\n* Plate trimming\n\n### 5. Inputs and Outputs\n\n**Typical starting materials:** Mild steel, Stainless steel, Aluminum.\n\n**Result shown in the process sequence:** Motion along the plate extends the cut; supported sections remain on either side.\n\n### 6. Diagram Callouts\n\n* Plasma torch nozzle\n* Constricted ionized jet\n* Kerf behind the torch\n* Slatted support\n* Molten metal expelled\n\n### 7. Evidence\n\nThis process is listed under **Thermal Reducing** in [Todd, Allen and Alting, Manufacturing Processes Reference Guide, Industrial Press](https://books.industrialpress.com/9780831130497/manufacturing-processes-reference-guide/), ISBN 9780831130497. The introductory explanation and schematic are original to OMKAR and proposed for review. They are not copies of the book, engineering specifications, or operating instructions.\n",
+    "alt": "Plasma Arc Cutting schematic showing Plasma torch nozzle, Constricted ionized jet, Kerf behind the torch, Slatted support, Molten metal expelled.",
     "diagramLabels": [
       "Plasma torch nozzle",
-      "Constricted plasma jet",
+      "Constricted ionized jet",
       "Kerf behind the torch",
-      "Slatted support"
+      "Slatted support",
+      "Molten metal expelled"
     ],
     "diagramSteps": [
       "A torch directs the arc and ionized gas at the conductive workpiece.",
@@ -3589,7 +3603,7 @@
       "Motion along the plate extends the cut; supported sections remain on either side."
     ],
     "diagram": "/process-diagrams/plasma-arc-cutting.jpeg",
-    "diagramSourceSha256": "bfb9cee7aedbdd421394174117f872c28812528029606cbde3c67d2cbb06ebe1",
-    "diagramSha256": "a6c2c841c7b89465d6a95200ad2c8c02bfa34cf0869b070fe8009fde3d0325db"
+    "diagramSourceSha256": "6ca1b8677309ebc044e6b2279864117b6dac4480239836df2024347a72a28c02",
+    "diagramSha256": "6536c9464b898b5330b298d58c93c594269fd372e4db264b5bef65c1bcf2a739"
   }
 ]
