@@ -401,3 +401,23 @@ button:disabled { opacity:.55; cursor:wait; }
 .auth-page a:hover,.admin-page a:hover { text-decoration:underline; }
 .auth-page :is(a,button,input):focus-visible,.admin-page :is(a,button,input,textarea,select):focus-visible { outline:3px solid #e85c16; outline-offset:3px; }
 .report-dialog { position:relative; }
+
+/* Text labels accompany the review colors for color-independent reading. */
+.process-proposal { scroll-margin-top: 6rem; margin-top: 2rem; }
+.process-proposal form { display: grid; gap: 1rem; max-width: 42rem; }
+.process-proposal label { display: grid; gap: .3rem; font-weight: 600; }
+.process-proposal :is(input, textarea), .report-dialog input { width: 100%; border: 1px solid #a7b5c5; border-radius: .45rem; padding: .6rem .75rem; background: #fff; color: #182a38; }
+.process-proposal textarea { min-height: 7rem; resize: vertical; }
+.process-proposal button { justify-self: start; }
+.catalog-hero .orange-button { display: inline-flex; margin-top: 1rem; }
+.review-change { border: 1px solid #a7b5c5; border-inline-start-width: .35rem; padding: .75rem 1rem; margin-block: .85rem; border-radius: .5rem; color: #182a38; background: #f3f6f9; overflow-wrap: anywhere; }
+.review-change h3 { margin: 0 0 .65rem; }
+.review-change p { white-space: pre-wrap; margin-block: .35rem; }
+.review-change-add { border-color: #27824e; background: #eaf7ee; }
+.review-change-remove { border-color: #af3f50; background: #fff1f3; }
+.review-change-edit { border-color: #816012; background: #fffae9; }
+.review-value { padding: .45rem .7rem; margin: .5rem 0; border-radius: .3rem; }
+.review-before { background: #ffe3e8; color: #771f31; }
+.review-after { background: #d9f1e2; color: #165231; }
+.review-status { text-transform: capitalize; }
+.review-actions { display: flex; flex-wrap: wrap; gap: .5rem; }

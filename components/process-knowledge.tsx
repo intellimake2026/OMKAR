@@ -16,7 +16,7 @@ export function ProcessKnowledge({process,markdown}:{process:Process;markdown:st
  const {capabilities}=useCatalog();
  const sections=profileSections(markdown);
  const find=(pattern:RegExp)=>sections.find(s=>pattern.test(s.title))?.body??'';
- const overview=overviewParts(find(/overview|definition/i));
+ const overview=overviewParts(find(/overview|definition|^summary$/i));
  const parameters=find(/parameters/i);
  const steps=find(/process steps/i);
  const required=find(/required capabilities/i);
@@ -26,14 +26,14 @@ export function ProcessKnowledge({process,markdown}:{process:Process;markdown:st
  const stepNames=Array.from(steps.matchAll(/^\d+\.\s+\*\*(.+?)\*\*/gm)).map(m=>m[1]);
  const drilling=process.slug==='drilling';
  const detailSections=[
-  {id:'description',title:'Description / mechanism',body:overview.description||process.description},
+  {id:'description',title:'Full Overview',body:overview.description||process.description},
   {id:'classification',title:'Classification',body:overview.classification||`${process.family} · ${process.group}`},
   {id:'materials',title:'Typical materials / applications',body:`**Materials indexed in this profile:** ${process.materials.join(', ')}.\n\n**Features / applications indexed in this profile:** ${process.features.join(', ')}.`},
   {id:'parameters',title:'Parameters',body:parameters},
   {id:'steps',title:'Process steps',body:steps},
   {id:'required-capabilities',title:'Required capabilities',body:required},
  ];
- const extra=sections.filter(s=>! /overview|definition|parameters|process steps|required capabilities|inputs.*outputs/i.test(s.title));
+ const extra=sections.filter(s=>! /overview|definition|^summary$|parameters|process steps|required capabilities|inputs.*outputs/i.test(s.title));
  return <>
   <section className="process-model" aria-label={`${process.name} process model`}>
    <a className="process-model-parameters" href="#parameters"><strong>PARAMETERS</strong><span>{parameterNames.join(' · ')||'View source parameters'}</span></a>

@@ -37,15 +37,15 @@ import type { Process } from "@/lib/processes";
 import { processGroups } from "@/lib/processes";
 
 type Props = { initialProcesses: Process[]; initialSlug?: string; embedded?: boolean };
-type Tab = "Overview" | "Process details" | "Materials" | "Equipment" | "Tooling" | "Parameters" | "Capabilities" | "Quality" | "Limitations" | "Applications" | "Evidence";
+type Tab = "Full Overview" | "Process details" | "Materials" | "Equipment" | "Tooling" | "Parameters" | "Capabilities" | "Quality" | "Limitations" | "Applications" | "Evidence";
 
-const tabs: Tab[] = ["Overview", "Process details", "Materials", "Equipment", "Tooling", "Parameters", "Capabilities", "Quality", "Limitations", "Applications", "Evidence"];
+const tabs: Tab[] = ["Full Overview", "Process details", "Materials", "Equipment", "Tooling", "Parameters", "Capabilities", "Quality", "Limitations", "Applications", "Evidence"];
 
 export function ManufacturingLibrary({ initialProcesses, initialSlug, embedded = false }: Props) {
   const router = useRouter();
   const [selectedSlug, setSelectedSlug] = useState(initialSlug ?? initialProcesses[0].slug);
   const [search, setSearch] = useState("");
-  const [tab, setTab] = useState<Tab>("Overview");
+  const [tab, setTab] = useState<Tab>("Full Overview");
   const [mode, setMode] = useState<"text" | "visual">("text");
   const [favorite, setFavorite] = useState(false);
   const [sidebarOpen, setSidebarOpen] = useState(false);
@@ -62,7 +62,7 @@ export function ManufacturingLibrary({ initialProcesses, initialSlug, embedded =
   function chooseProcess(slug: string) {
     if (embedded) { router.push(`/processes/${slug}`); return; }
     setSelectedSlug(slug);
-    setTab("Overview");
+    setTab("Full Overview");
     setSidebarOpen(false);
   }
 
@@ -130,7 +130,7 @@ export function ManufacturingLibrary({ initialProcesses, initialSlug, embedded =
             ))}
           </div>
           <button className="browse-all" onClick={() => router.push("/processes")}><Grid2X2 size={15} />Browse all processes</button>
-          <button className="add-process" onClick={() => setDialog("contribute")}><Plus size={15} />Add new process</button>
+          <button className="add-process" onClick={() => router.push("/contribute#add-process")}><Plus size={15} />Add Process</button>
           <div className="library-stat"><strong>{initialProcesses.length}</strong><span>documented processes</span></div>
         </aside>
 
@@ -159,7 +159,7 @@ export function ManufacturingLibrary({ initialProcesses, initialSlug, embedded =
           </div>
 
           <div className="detail-body">
-            {tab === "Overview" ? <Overview process={selected} mode={mode} /> : <TabContent process={selected} tab={tab} />}
+            {tab === "Full Overview" ? <Overview process={selected} mode={mode} /> : <TabContent process={selected} tab={tab} />}
           </div>
         </section>
         {relatedOpen && <button className="related-scrim" aria-label="Close related knowledge" onClick={() => setRelatedOpen(false)} />}
