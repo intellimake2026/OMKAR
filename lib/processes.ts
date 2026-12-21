@@ -1,6 +1,10 @@
 import importedCatalog from "./generated/drive-catalog.json";
 import bookCatalog from "./generated/book-catalog.json";
 import { wireDrawingMarkdown } from "./wire-drawing-profile";
+export type ProcessImage = {
+  key: string; title: string; source: string; localSrc?: string; alt?: string;
+  details?: { labels?: string[]; steps?: string[]; notes?: string };
+};
 export type Process = {
   slug: string;
   name: string;
@@ -17,7 +21,7 @@ export type Process = {
   sourceKey?: string;
   sourceFile?: string;
   bundledMarkdown?: string;
-  images?: { key: string; title: string; source: string; localSrc?: string; alt?: string }[];
+  images?: ProcessImage[];
   status?: "Imported" | "Proposed" | "Reviewed" | "Verified" | "Established";
   related?: string[];
   parameters?: { name: string; value: string; unit: string; context: string; source: string }[];
@@ -162,6 +166,7 @@ export const processGroups = [
 type BookProcess = {
   slug: string; name: string; family: string; group: string; summary: string; description: string;
   materials: string[]; applications: string[]; markdown: string; alt: string; diagram: string;
+  diagramLabels?: string[]; diagramSteps?: string[];
 };
 
 const proposedBookProcesses: Process[] = (bookCatalog as BookProcess[]).map(row => ({
@@ -176,6 +181,7 @@ const proposedBookProcesses: Process[] = (bookCatalog as BookProcess[]).map(row 
   images: [{
     key: row.slug + "-original", title: row.name + " process schematic",
     source: "Original OMKAR educational illustration", localSrc: row.diagram, alt: row.alt,
+    details: { labels: row.diagramLabels, steps: row.diagramSteps },
   }],
 }));
 

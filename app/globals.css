@@ -421,3 +421,16 @@ button:disabled { opacity:.55; cursor:wait; }
 .review-after { background: #d9f1e2; color: #165231; }
 .review-status { text-transform: capitalize; }
 .review-actions { display: flex; flex-wrap: wrap; gap: .5rem; }
+
+.diagram-caption { padding: .9rem; }
+.diagram-caption-title { display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:.6rem 1rem; margin-bottom:.65rem; }
+.diagram-caption-title h2 { font-size:1.14rem; margin:0; }
+.diagram-guide { color:#253846; background:#f5f8fb; border:1px solid #cbd9e4; border-radius:.65rem; padding:1rem; line-height:1.5; }
+.diagram-guide h2,.diagram-guide h3 { margin:0 0 .3rem; font-size:1rem; }
+.diagram-guide p,.diagram-guide ol { margin:.2rem 0 .75rem; }
+.diagram-guide ol { padding-inline-start:1.45rem; }
+.diagram-guide ol li + li { margin-block-start:.3rem; }
+.diagram-guide p:last-child { margin-block-end:0; }
+.diagram-guide .diagram-caveat { color:#465d6d; font-size:.88rem; }
+.diagram-labels { display:flex; flex-wrap:wrap; padding:0; margin:0 0 .8rem; gap:.35rem; list-style:none; }
+.diagram-labels li { border:1px solid #acbfce; background:#fff; border-radius:.35rem; padding:.15rem .4rem; }
