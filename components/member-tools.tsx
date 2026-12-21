@@ -1,10 +1,13 @@
 "use client";
 import { useEffect,useState } from 'react';
 import Link from 'next/link';
+import { usePathname } from 'next/navigation';
 import { reviewKinds, reviewLabels, type ReviewKind } from '@/lib/review-changes';
 type Report={id:string;page_path:string;message:string;status:string;admin_note:string};
 
 export function MemberTools(){
+ const path=usePathname();
+ const processPage=/^\/processes\/[a-z0-9-]+$/.test(path);
  const [admin,setAdmin]=useState(false);
  const [open,setOpen]=useState(false);
  const [message,setMessage]=useState('');
@@ -38,7 +41,7 @@ export function MemberTools(){
    <label>Change type<select value={kind} onChange={e=>setKind(e.target.value as ReviewKind|'note')}>
     <option value="note">General report</option>{reviewKinds.map(k=><option key={k} value={k}>{reviewLabels[k]}</option>)}
    </select></label>
-   {kind!=='note'&&<label>Section or item<input name="field" required maxLength={200} placeholder="e.g. Full Overview"/></label>}
+   {kind!=='note'&&<label>Section or item{processPage?<select required name="field" defaultValue="Full Overview"><option>Full Overview</option><option>Description</option><option>Process document</option></select>:<input name="field" required maxLength={200} placeholder="Section name"/>}</label>}
    {(kind==='edit'||kind==='remove')&&<label>{kind==='remove'?'Text to remove':'Current text'}<textarea name="before" required maxLength={5000}/></label>}
    {(kind==='edit'||kind==='add')&&<label>{kind==='add'?'Text to add':'Replacement text'}<textarea name="after" required maxLength={5000}/></label>}
    <label>What should be corrected and why?<textarea required minLength={10} maxLength={5000} value={message} onChange={e=>setMessage(e.target.value)} placeholder="Describe the issue and include supporting evidence or a source link."/></label>

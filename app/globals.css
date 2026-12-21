@@ -406,7 +406,7 @@ button:disabled { opacity:.55; cursor:wait; }
 .process-proposal { scroll-margin-top: 6rem; margin-top: 2rem; }
 .process-proposal form { display: grid; gap: 1rem; max-width: 42rem; }
 .process-proposal label { display: grid; gap: .3rem; font-weight: 600; }
-.process-proposal :is(input, textarea), .report-dialog input { width: 100%; border: 1px solid #a7b5c5; border-radius: .45rem; padding: .6rem .75rem; background: #fff; color: #182a38; }
+.process-proposal :is(input, select, textarea), .report-dialog input { width: 100%; border: 1px solid #a7b5c5; border-radius: .45rem; padding: .6rem .75rem; background: #fff; color: #182a38; }
 .process-proposal textarea { min-height: 7rem; resize: vertical; }
 .process-proposal button { justify-self: start; }
 .catalog-hero .orange-button { display: inline-flex; margin-top: 1rem; }

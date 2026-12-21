@@ -177,7 +177,7 @@ function Overview({ process, mode }: { process: Process; mode: "text" | "visual"
 
   return (
     <>
-      <section className="overview-card"><div className="card-heading"><Info size={17} />Overview</div><p>{process.description}</p></section>
+      <section className="overview-card"><div className="card-heading"><Info size={17} />Full Overview</div><p>{process.description}</p></section>
       <div className="detail-grid">
         <section className="info-card characteristics"><div className="card-heading"><Sparkles size={17} />Key characteristics</div><ul>{process.characteristics.map((item) => <li key={item}><Check size={13} />{item}</li>)}</ul></section>
         <section className="info-card transformation"><div className="card-heading"><ArrowRight size={17} />Input → transformation → output</div><div className="mini-flow"><div className="cube"><span /></div><ArrowRight /><div className="broach"><i /><i /><i /><i /><i /></div><ArrowRight /><div className="ring"><span /></div></div><div className="flow-labels"><span><b>Workpiece</b>Starting geometry</span><span><b>{process.name}</b>Material transformation</span><span><b>Finished part</b>Defined geometry</span></div></section>

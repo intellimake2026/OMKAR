@@ -13,3 +13,13 @@ test('rejects missing, contradictory, oversized, and no-op comparisons', () => {
   assert.equal(parseReviewChange(change),undefined);
  }
 });
+
+test('approval applies only current, unambiguous text and does not double-add', async () => {
+ const { applyReviewChange }=await import('../lib/review-changes.ts');
+ assert.equal(applyReviewChange('Alpha. Old. Omega.',{kind:'edit',field:'Full Overview',before:'Old',after:'New'}),'Alpha. New. Omega.');
+ assert.equal(applyReviewChange('Alpha. Obsolete',{kind:'remove',field:'Full Overview',before:'Obsolete'}),'Alpha.');
+ assert.equal(applyReviewChange('Alpha',{kind:'add',field:'Full Overview',after:'New'}),'Alpha\n\nNew');
+ assert.equal(applyReviewChange('New',{kind:'edit',field:'Full Overview',before:'Old',after:'Replacement'}),undefined);
+ assert.equal(applyReviewChange('Old Old',{kind:'remove',field:'Full Overview',before:'Old'}),undefined);
+ assert.equal(applyReviewChange('New',{kind:'add',field:'Full Overview',after:'New'}),undefined);
+});

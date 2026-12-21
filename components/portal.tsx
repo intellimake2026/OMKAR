@@ -8,6 +8,7 @@ import { useCatalog, CatalogProvider } from "./catalog-provider";
 import { CatalogHelp } from "./catalog-help";
 import { MemberTools } from "./member-tools";
 import { AddProcessForm } from "./add-process-form";
+import type { Process } from '@/lib/processes';
 import { ManufacturingLibrary } from "./manufacturing-library";
 import dynamic from "next/dynamic";
 import { KnowledgeSearch } from "./knowledge-search";
@@ -22,7 +23,7 @@ const symbols = [Cog, Layers3, Wrench, Boxes, CircuitBoard, Gauge, Flame, Factor
 const nav = [["Home","/","home"],["Processes","/processes","processes"],["Capabilities","/capabilities","capabilities"],["Machines","/machines","machines"],["Knowledge Explorer","/search","search"],["Contribute","/contribute","contribute"],["About","/about","about"]];
 function familyOf(family:string) { return family === "Formative Manufacturing" ? "Casting" : family; }
 
-export function Portal(props:{screen:Screen;slug?:string}) {return <CatalogProvider><PortalContent {...props}/><CatalogHelp/></CatalogProvider>;}
+export function Portal(props:{screen:Screen;slug?:string;initialProcess?:Process}) {return <CatalogProvider initialProcess={props.initialProcess}><PortalContent {...props}/><CatalogHelp/></CatalogProvider>;}
 function PortalContent({screen,slug}: {screen:Screen;slug?:string}) {
  const {processes,machineTypes,machineModels}=useCatalog();
  const modelsForType=(id:string)=>machineModels.filter(m=>m.machineTypeId===id);
