@@ -5,6 +5,7 @@ import Image from "next/image";
 import { useEffect, useState } from "react";
 import { ArrowRight, BookOpen, Boxes, Cog, Factory, Globe2, Layers3, Search, SlidersHorizontal, Wrench, X, Menu, ChevronRight, Gauge, Flame, CircuitBoard } from "lucide-react";
 import { useCatalog, CatalogProvider } from "./catalog-provider";
+import { CatalogHelp } from "./catalog-help";
 import { MemberTools } from "./member-tools";
 import { ManufacturingLibrary } from "./manufacturing-library";
 import dynamic from "next/dynamic";
@@ -20,7 +21,7 @@ const symbols = [Cog, Layers3, Wrench, Boxes, CircuitBoard, Gauge, Flame, Factor
 const nav = [["Home","/","home"],["Processes","/processes","processes"],["Capabilities","/capabilities","capabilities"],["Machines","/machines","machines"],["Knowledge Explorer","/search","search"],["Contribute","/contribute","contribute"],["About","/about","about"]];
 function familyOf(family:string) { return family === "Formative Manufacturing" ? "Casting" : family; }
 
-export function Portal(props:{screen:Screen;slug?:string}) {return <CatalogProvider><PortalContent {...props}/></CatalogProvider>;}
+export function Portal(props:{screen:Screen;slug?:string}) {return <CatalogProvider><PortalContent {...props}/><CatalogHelp/></CatalogProvider>;}
 function PortalContent({screen,slug}: {screen:Screen;slug?:string}) {
  const {processes,machineTypes,machineModels}=useCatalog();
  const modelsForType=(id:string)=>machineModels.filter(m=>m.machineTypeId===id);
