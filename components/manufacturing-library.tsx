@@ -1,4 +1,5 @@
 "use client";
+import Image from "next/image";
 
 import { useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
@@ -90,8 +91,8 @@ export function ManufacturingLibrary({ initialProcesses, initialSlug, embedded =
         <button className="mobile-menu" onClick={() => setSidebarOpen(true)} aria-label="Open process library"><Menu size={19} /></button>
         <a className="active"><Home size={16} />Home</a>
         <a><Search size={16} />Explore</a>
-        <a><BarChart3 size={16} />Compare</a>
-        <a><GitBranch size={16} />Knowledge graph</a>
+        <a href={`/compare?process=${selected.slug}`}><BarChart3 size={16} />Compare</a>
+        <a href="/search?view=graph"><GitBranch size={16} />Knowledge graph</a>
         <a><BookOpen size={16} />Resources</a>
         <label className="global-search">
           <Search size={17} />
@@ -213,16 +214,12 @@ function TabContent({ process, tab }: { process: Process; tab: Tab }) {
 }
 
 function VisualGallery({ process }: { process: Process }) {
-  const visuals = process.visuals ?? [{ title: `${process.name} visual`, caption: "A verified process diagram has not been uploaded yet." }];
-  const [visualIndex, setVisualIndex] = useState(0);
   const [expanded, setExpanded] = useState(false);
-  const visual = visuals[visualIndex];
+  const [imageError, setImageError] = useState(false);
   return <section className={`visual-panel ${expanded ? "expanded" : ""}`}>
-    <div className="visual-toolbar"><div><span>Diagram {visualIndex + 1} of {visuals.length}</span><b>{visual.title}</b></div><button onClick={() => setExpanded((value) => !value)}><Maximize2 size={16} />{expanded ? "Close" : "Enlarge"}</button></div>
-    <div className="visual-stage"><div className="stage-object raw"><span /></div><ArrowRight /><div className="stage-object tool"><i /><i /><i /><i /><i /><i /></div><ArrowRight /><div className="stage-object finished"><span /></div></div>
-    <div className="stage-labels"><span><b>Workpiece</b>Stock material</span><span><b>{process.name} tool</b>Controlled transformation</span><span><b>Finished profile</b>Specified geometry</span></div>
-    <p className="visual-caption">{visual.caption}</p>
-    {visuals.length > 1 && <div className="visual-thumbnails">{visuals.map((item, index) => <button key={item.title} className={index === visualIndex ? "active" : ""} onClick={() => setVisualIndex(index)}><span>0{index + 1}</span><b>{item.title}</b></button>)}</div>}
+    <div className="visual-toolbar"><div><span>Process illustration</span><b>{process.name}</b></div><button onClick={() => setExpanded(value => !value)}><Maximize2 size={16} />{expanded ? "Close" : "Enlarge"}</button></div>
+    {imageError ? <p role="alert">Unable to load the illustration. Reload to try again.</p> : <a href={`/api/illustration/${process.slug}`} target="_blank" rel="noreferrer"><Image unoptimized src={`/api/illustration/${process.slug}`} alt={`${process.name} technical illustration`} width={2172} height={724} onError={()=>setImageError(true)} style={{width:'100%',height:'auto'}} /></a>}
+    <p className="visual-caption">AI-generated illustration based on the process description · Not independently verified. <a href={`/api/illustration/${process.slug}?download=1`}>Download image</a></p>
   </section>;
 }
 
@@ -232,7 +229,7 @@ function RelatedKnowledge({ process, processes, onSelect, open, onClose, onEvide
     <div className="related-heading"><span><Network size={17} />Related knowledge</span><button onClick={onClose}><X size={17} /></button></div>
     <div className="graph-card"><div className="graph-label">Knowledge graph</div><div className="knowledge-graph"><span className="node center">{process.name}</span>{related.slice(0, 4).map((item, index) => <button key={item.slug} className={`node node-${index + 1}`} onClick={() => onSelect(item.slug)}>{item.name}</button>)}<i className="edge edge-1" /><i className="edge edge-2" /><i className="edge edge-3" /></div></div>
     <section className="related-list"><h3>Related processes</h3>{related.length ? related.map((item) => <button key={item.slug} onClick={() => onSelect(item.slug)}><span style={{ background: item.accent }}>{item.icon}</span><div><b>{item.name}</b><small>{item.group}</small></div><ChevronRight size={15} /></button>) : <Unavailable label="No related processes have been mapped." />}</section>
-    <section className="quick-actions"><h3>Quick actions</h3><button><BarChart3 size={15} />Compare processes</button><button onClick={onEvidence}><BookOpen size={15} />View evidence</button></section>
+    <section className="quick-actions"><h3>Quick actions</h3><a href={`/compare?process=${process.slug}`}><BarChart3 size={15} />Compare processes</a><button onClick={onEvidence}><BookOpen size={15} />View evidence</button></section>
     <div className="review-note"><ShieldCheck size={16} /><span><b>{process.status ?? "Reviewed"} knowledge</b>Contributions publish only after admin approval.</span></div>
   </aside>;
 }
@@ -244,5 +241,5 @@ function Unavailable({ label }: { label: string }) {
 function Dialog({ type, onClose }: { type: "signup" | "login" | "admin" | "contribute" | "suggest"; onClose: () => void }) {
   const contribution = type === "contribute" || type === "suggest";
   const title = type === "signup" ? "Create your OMKAR account" : type === "login" ? "Log in to OMKAR" : type === "admin" ? "Administrator login" : type === "contribute" ? "Add a new process" : "Suggest a change";
-  return <div className="dialog-backdrop" role="presentation" onMouseDown={onClose}><section className="dialog" role="dialog" aria-modal="true" aria-label={title} onMouseDown={(event) => event.stopPropagation()}><div className="dialog-head"><div><span>{contribution ? "CONTRIBUTION" : "ACCOUNT"}</span><h2>{title}</h2></div><button onClick={onClose}><X size={18} /></button></div>{contribution ? <><div className="auth-gate"><ShieldCheck size={20} /><div><b>Sign in required</b><p>Contributors must have an account so authorship and review history remain traceable.</p></div></div><div className="workflow"><span className="active">Proposed</span><ArrowRight size={14} /><span>Under review</span><ArrowRight size={14} /><span>Approved / rejected</span></div><button className="dialog-primary">Continue to log in</button><button className="dialog-secondary">Create an account</button></> : <><label>Email address<input type="email" placeholder="you@example.com" /></label><label>Password<input type="password" placeholder="Enter your password" /></label><button className="dialog-primary">{type === "signup" ? "Create account" : "Continue securely"}</button>{type !== "admin" && <p className="dialog-note">Contributors can propose processes and changes. Only administrators can publish knowledge.</p>}</>}</section></div>;
+  return <div className="dialog-backdrop" role="presentation" onMouseDown={onClose}><section className="dialog" role="dialog" aria-modal="true" aria-label={title} onMouseDown={(event) => event.stopPropagation()}><div className="dialog-head"><div><span>{contribution ? "Contribution" : "Account"}</span><h2>{title}</h2></div><button onClick={onClose}><X size={18} /></button></div>{contribution ? <><div className="auth-gate"><ShieldCheck size={20} /><div><b>Sign in required</b><p>Contributors must have an account so authorship and review history remain traceable.</p></div></div><div className="workflow"><span className="active">Proposed</span><ArrowRight size={14} /><span>Under review</span><ArrowRight size={14} /><span>Approved / rejected</span></div><button className="dialog-primary">Continue to log in</button><button className="dialog-secondary">Create an account</button></> : <><label>Email address<input type="email" placeholder="you@example.com" /></label><label>Password<input type="password" placeholder="Enter your password" /></label><button className="dialog-primary">{type === "signup" ? "Create account" : "Continue securely"}</button>{type !== "admin" && <p className="dialog-note">Contributors can propose processes and changes. Only administrators can publish knowledge.</p>}</>}</section></div>;
 }

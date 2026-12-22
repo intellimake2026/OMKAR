@@ -1,6 +1,11 @@
+import { coreProfiles } from './core-profile';
 import importedCatalog from "./generated/drive-catalog.json";
 export type Process = {
+  managed?: boolean;
   slug: string;
+  id?: string;
+  aliases?: string[];
+  coreProfile?: boolean;
   name: string;
   family: string;
   group: string;
@@ -131,4 +136,6 @@ export const processGroups = [
   { name: "Hybrid Processes", count: 5 },
 ];
 
-export const processes: Process[] = [...(importedCatalog as Process[]), ...originalProcesses.filter(p => !importedCatalog.some(i => i.slug === p.slug))];
+const existing:Process[]=[...(importedCatalog as Process[]),...originalProcesses.filter(p=>!importedCatalog.some(i=>i.slug===p.slug))];
+const coreCatalog:Process[]=coreProfiles.map(p=>({slug:p.slug,id:p.id,name:p.name,family:p.family,group:p.family,summary:p.definition,description:p.definition,aliases:p.aliases,characteristics:[],features:p.applications,materials:p.materials,applications:p.applications,accent:'#b54a1c',icon:p.name[0],status:'Proposed',related:p.related,coreProfile:true,sourceFile:'OMKAR core educational profile — references listed in the record'}));
+export const processes:Process[]=[...existing.map(p=>({...p,...coreCatalog.find(c=>c.slug===p.slug),id:`process:${p.slug}`})),...coreCatalog.filter(p=>!existing.some(e=>e.slug===p.slug))];

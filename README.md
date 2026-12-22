@@ -55,3 +55,23 @@ Admins can edit existing process metadata and Markdown, capability names/definit
 Before enabling the production login gate, configure Supabase Auth Site URL to `https://omkar-rust.vercel.app` and allow `https://omkar-rust.vercel.app/auth/confirm`. Confirm email delivery for public users (custom SMTP is required by Supabase for arbitrary recipient addresses). The initial administrator must sign up and verify their own email; no shared admin password is created.
 
 Validation: `node --env-file=.env.production.local scripts/test-auth-integration.mjs` uses temporary verified test users and cleans up its own records. Run only against a staging/unmodified test entry (`capability:gas-compression` must have no managed revision). It covers anonymous access, role escalation denial, RLS, correction privacy, CSRF, direct publishing, revision history and stale edits. It does not send emails or validate email deliverability.
+
+### Markdown-derived process diagrams
+
+Imported process profiles default to a generated knowledge diagram. `/api/diagram/[slug]` reads the current managed Markdown override (or the original R2 Markdown) and returns a private, uncached, downloadable SVG. Inputs, outputs, parameters, numbered steps, and source capability/subsystem rows are extracted from that document. Process cards use the same endpoint. Original images remain under **Original source images**.
+
+The illustrations are symbolic, not dimensioned engineering drawings. Long passages are abbreviated visibly; SVG text titles and the Text / Information view retain source detail. Source subsystem names are not automatically promoted to normalized functional capability records. Profiles without source Markdown retain their existing presentation.
+
+Run `node --experimental-strip-types --test tests/process-diagram.test.mjs` to check parsing, live-edit regeneration, escaping, and (when local V2 imports exist) all 15 source profiles.
+
+Center artwork is generated with the built-in image tool and stored in `assets/process-illustrations/`; `prompts.json` records the prompt set. The authenticated SVG endpoint embeds the matching PNG as a data URI, so exports are self-contained. Generated artwork is illustrative and not independently verified. Markdown edits update diagram text automatically; artwork must be regenerated separately when the underlying mechanism changes. Missing artwork falls back to the symbolic sketch.
+
+All 19 catalog processes now have artwork. The four legacy profiles (Turning, Milling, Casting, Laser Cutting) use their existing catalog descriptions as the illustration basis, with images served through `/api/illustration/[slug]`. They retain their existing profile layout because no imported Markdown profile is available for them.
+
+## Beginner learning experience
+
+`/learn` introduces eight process families and links a five-lesson sequence: milling, turning, sand casting, FFF printing, and MIG/MAG welding. Each lesson includes a staged SVG, glossary, explanatory quiz feedback, sources, and a next step. `/learn/bicycle` follows illustrative component routes; `/learn/challenges` explains constrained process choices. These are introductory editorial resources awaiting review, not verified process records or operating instructions.
+
+All current process profiles have plain-language introductions before their existing technical content. `/search` includes thumbnails, suggestions, family browsing, and distinct lesson results. Relationship disclosures use existing material, feature, machine-type, and capability data; missing edges are explicitly undocumented. `/compare` supports two or three records and a `?process=slug` starting selection. Missing structured comparison data is reported instead of invented.
+
+Sources are maintained in `lib/learning.ts`. The learning illustrations are original code-based schematics in `components/learning-visual.tsx`. Existing authentication, database access, and review permissions are unchanged. Run `npm run lint`, `npm run typecheck`, `node --test tests/*.test.mjs`, and `npm run build` to validate the project. Live authenticated service checks require an available Supabase project.

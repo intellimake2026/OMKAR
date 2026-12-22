@@ -1,0 +1,219 @@
+{
+  "turning": {
+    "id": "turning",
+    "publisher": "Sandvik Coromant",
+    "title": "External turning",
+    "url": "https://www.sandvik.coromant.com/en-us/knowledge/general-turning/external-turning",
+    "accessedAt": "2026-11-16"
+  },
+  "milling": {
+    "id": "milling",
+    "publisher": "Sandvik Coromant",
+    "title": "Milling formulas and definitions",
+    "url": "https://www.sandvik.coromant.com/en-gb/knowledge/machining-formulas-definitions/milling-formulas-definitions",
+    "accessedAt": "2026-11-16"
+  },
+  "laser": {
+    "id": "laser",
+    "publisher": "TRUMPF",
+    "title": "Laser cutting",
+    "url": "https://www.trumpf.com/en_GB/solutions/applications/laser-cutting/",
+    "accessedAt": "2026-11-16"
+  },
+  "edm": {
+    "id": "edm",
+    "publisher": "Makino",
+    "title": "Electrical discharge machining",
+    "url": "https://www.makino.com/en-us/makino-edm",
+    "accessedAt": "2026-11-16"
+  },
+  "waterjet": {
+    "id": "waterjet",
+    "publisher": "Flow International",
+    "title": "How waterjet works",
+    "url": "https://www.flowwaterjet.com/explore/waterjet-basics/how-waterjet-works",
+    "accessedAt": "2026-11-16"
+  },
+  "ajm": {
+    "id": "ajm",
+    "publisher": "Comco",
+    "title": "Five important variables for abrasive jet machining",
+    "url": "https://comcoinc.com/5-important-variables-for-abrasive-jet-machining/",
+    "accessedAt": "2026-11-16"
+  },
+  "casting": {
+    "id": "casting",
+    "publisher": "American Foundry Society",
+    "title": "About metalcasting",
+    "url": "https://www.afsinc.org/about-metalcasting",
+    "accessedAt": "2026-11-16"
+  },
+  "sand": {
+    "id": "sand",
+    "publisher": "American Foundry Society",
+    "title": "Introduction to foundry sand",
+    "url": "https://www.afsinc.org/introduction-foundry-sand",
+    "accessedAt": "2026-11-16"
+  },
+  "die": {
+    "id": "die",
+    "publisher": "North American Die Casting Association",
+    "title": "Die casting FAQs",
+    "url": "https://www.diecasting.org/Web/Die_Casting/FAQ/Web/About/FAQ.aspx",
+    "accessedAt": "2026-11-16"
+  },
+  "investment": {
+    "id": "investment",
+    "publisher": "Investment Casting Institute",
+    "title": "Investment casting process overview",
+    "url": "https://www.investmentcasting.org/uploads/8/1/9/8/81988734/icwhitepaper.pdf",
+    "accessedAt": "2026-11-16"
+  },
+  "forging": {
+    "id": "forging",
+    "publisher": "Forging Industry Association",
+    "title": "Product design guide for forging",
+    "url": "https://www.forging.org/Common/Uploaded%20files/Design%20Engineering%20Center/Product%20Design%20Guide%20for%20Forging.pdf",
+    "accessedAt": "2026-11-16"
+  },
+  "rolling": {
+    "id": "rolling",
+    "publisher": "SMS group",
+    "title": "Cold rolling mills for aluminum",
+    "url": "https://www.sms-group.com/en-us/plants/cold-rolling-mills-for-aluminum",
+    "accessedAt": "2026-11-16"
+  },
+  "extrusion": {
+    "id": "extrusion",
+    "publisher": "The Aluminum Association",
+    "title": "Processing 101",
+    "url": "https://www.aluminum.org/processing-101",
+    "accessedAt": "2026-11-16"
+  },
+  "bending": {
+    "id": "bending",
+    "publisher": "TRUMPF",
+    "title": "Bending processes and methods",
+    "url": "https://www.trumpf.com/en_GB/solutions/applications/bending/",
+    "accessedAt": "2026-11-16"
+  },
+  "drawing": {
+    "id": "drawing",
+    "publisher": "Schuler",
+    "title": "Deep drawing with presses",
+    "url": "https://www.schulergroup.com/technologien/produkte/grundlagen_blechumformung_tiefziehen_presse/index.html?sLang=en",
+    "accessedAt": "2026-11-16"
+  },
+  "injection": {
+    "id": "injection",
+    "publisher": "Protolabs",
+    "title": "Injection molding guide",
+    "url": "https://www.protolabs.com/resources/guides-and-trend-reports/injection-molding-guide-process-design-tips-materials/",
+    "accessedAt": "2026-11-16"
+  },
+  "fff": {
+    "id": "fff",
+    "publisher": "Stratasys",
+    "title": "FDM technology",
+    "url": "https://www.stratasys.com/en/guide-to-3d-printing/technologies-and-materials/FDM-technology/",
+    "accessedAt": "2026-11-16"
+  },
+  "sla": {
+    "id": "sla",
+    "publisher": "Formlabs",
+    "title": "Guide to stereolithography",
+    "url": "https://formlabs.com/blog/ultimate-guide-to-stereolithography-sla-3d-printing/",
+    "accessedAt": "2026-11-16"
+  },
+  "sls": {
+    "id": "sls",
+    "publisher": "Formlabs",
+    "title": "Guide to selective laser sintering",
+    "url": "https://formlabs.com/global/blog/what-is-selective-laser-sintering/",
+    "accessedAt": "2026-11-16"
+  },
+  "lpbf": {
+    "id": "lpbf",
+    "publisher": "EOS",
+    "title": "DMLS metal 3D printing",
+    "url": "https://www.eos.info/about-us/what-we-do/dmls",
+    "accessedAt": "2026-11-16"
+  },
+  "mig": {
+    "id": "mig",
+    "publisher": "Miller",
+    "title": "Understanding MIG welding for mild steel",
+    "url": "https://www.millerwelds.com/en-US/resources/knowledge-hub/mig-welding/how-to/understanding-the-basics-of-mig-welding-for-mild-steel",
+    "accessedAt": "2026-11-16"
+  },
+  "tig": {
+    "id": "tig",
+    "publisher": "Miller",
+    "title": "TIG welding knowledge hub",
+    "url": "https://www.millerwelds.com/en-us/resources/knowledge-hub/tig-welding",
+    "accessedAt": "2026-11-16"
+  },
+  "spot": {
+    "id": "spot",
+    "publisher": "TWI",
+    "title": "What is spot welding?",
+    "url": "https://www.twi-global.com/technical-knowledge/faqs/what-is-spot-welding",
+    "accessedAt": "2026-11-16"
+  },
+  "braze": {
+    "id": "braze",
+    "publisher": "TWI",
+    "title": "What is brazing?",
+    "url": "https://www.twi-global.com/technical-knowledge/faqs/faq-what-is-brazing",
+    "accessedAt": "2026-11-16"
+  },
+  "anodize": {
+    "id": "anodize",
+    "publisher": "Aluminum Anodizers Council",
+    "title": "What is anodizing?",
+    "url": "https://www.anodizing.org/what-is-anodizing/",
+    "accessedAt": "2026-11-16"
+  },
+  "plate": {
+    "id": "plate",
+    "publisher": "Nickel Institute",
+    "title": "Nickel plating handbook",
+    "url": "https://nickelinstitute.org/media/lxxh1zwr/2023-nickelplatinghandbooka5_printablepdf.pdf",
+    "accessedAt": "2026-11-16"
+  },
+  "blast": {
+    "id": "blast",
+    "publisher": "Comco",
+    "title": "What is microblasting?",
+    "url": "https://comcoinc.com/info/what-is-microblasting/",
+    "accessedAt": "2026-11-16"
+  },
+  "anneal": {
+    "id": "anneal",
+    "publisher": "Bodycote",
+    "title": "Annealing and normalising",
+    "url": "https://www.bodycote.com/what-we-do/precision-heat-treatment/annealing-normalising/",
+    "accessedAt": "2026-11-16"
+  },
+  "harden": {
+    "id": "harden",
+    "publisher": "Bodycote",
+    "title": "Technical glossary",
+    "url": "https://www.bodycote.com/technical-glossary/",
+    "accessedAt": "2026-11-16"
+  },
+  "temper": {
+    "id": "temper",
+    "publisher": "Bodycote",
+    "title": "Tempering",
+    "url": "https://www.bodycote.com/what-we-do/precision-heat-treatment/hardening-and-tempering-atmosphere-vacuum/tempering/",
+    "accessedAt": "2026-11-16"
+  },
+  "carburize": {
+    "id": "carburize",
+    "publisher": "Bodycote",
+    "title": "Atmospheric carburising",
+    "url": "https://www.bodycote.com/what-we-do/precision-heat-treatment/case-hardening-atmosphere-vacuum/atmospheric-carburising/",
+    "accessedAt": "2026-11-16"
+  }
+}

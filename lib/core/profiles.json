@@ -1,0 +1,3085 @@
+[
+  {
+    "id": "process:turning",
+    "slug": "turning",
+    "name": "Turning",
+    "family": "Subtractive Manufacturing",
+    "definition": "A cutting edge removes chips from a rotating workpiece to produce surfaces about its axis. Longitudinal turning, facing and profiling use different tool-feed directions.",
+    "aliases": [
+      "Lathe turning",
+      "External turning"
+    ],
+    "materials": [
+      "Machinable steel",
+      "Aluminum alloys"
+    ],
+    "applications": [
+      "Shafts",
+      "Bushings"
+    ],
+    "inputs": [
+      "Workpiece",
+      "Turning tool",
+      "Workholding",
+      "Cutting fluid when specified",
+      "Part drawing"
+    ],
+    "outputs": [
+      "Turned part",
+      "Chips",
+      "Inspection record"
+    ],
+    "parameters": [
+      {
+        "name": "Cutting speed",
+        "unit": "m/min",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "turning"
+        ]
+      },
+      {
+        "name": "Spindle speed",
+        "unit": "rpm",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "turning"
+        ]
+      },
+      {
+        "name": "Feed per revolution",
+        "unit": "mm/rev",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "turning"
+        ]
+      },
+      {
+        "name": "Depth of cut",
+        "unit": "mm",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "turning"
+        ]
+      }
+    ],
+    "steps": [
+      "Select tool and stock",
+      "Clamp and establish datum",
+      "Rotate workpiece",
+      "Feed tool through roughing passes",
+      "Finish profile",
+      "Inspect dimensions"
+    ],
+    "capabilities": [
+      "Controlled Rotary Motion",
+      "Workpiece Fixturing",
+      "Linear Tool Positioning",
+      "Chip Removal",
+      "Quality Inspection"
+    ],
+    "limitations": [
+      "Tool access and workpiece deflection constrain geometry",
+      "Capabilities depend on the lathe configuration."
+    ],
+    "sourceIds": [
+      "turning"
+    ],
+    "mechanism": "turning",
+    "related": [
+      "milling",
+      "drilling"
+    ],
+    "reviewStatus": "source-backed-draft",
+    "reviewedAt": null,
+    "updatedAt": "2026-11-16"
+  },
+  {
+    "id": "process:milling",
+    "slug": "milling",
+    "name": "Milling",
+    "family": "Subtractive Manufacturing",
+    "definition": "A rotating multi-edge cutter removes material while controlled relative motion generates faces, slots and contours.",
+    "aliases": [
+      "CNC milling"
+    ],
+    "materials": [
+      "Machinable steel",
+      "Aluminum alloys"
+    ],
+    "applications": [
+      "Pockets",
+      "Fixtures"
+    ],
+    "inputs": [
+      "Workpiece",
+      "Milling cutter",
+      "Fixture",
+      "Toolpath",
+      "Cutting fluid when specified"
+    ],
+    "outputs": [
+      "Milled part",
+      "Chips",
+      "Inspection record"
+    ],
+    "parameters": [
+      {
+        "name": "Cutting speed",
+        "unit": "m/min",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "milling"
+        ]
+      },
+      {
+        "name": "Spindle speed",
+        "unit": "rpm",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "milling"
+        ]
+      },
+      {
+        "name": "Feed per tooth",
+        "unit": "mm/tooth",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "milling"
+        ]
+      },
+      {
+        "name": "Axial depth",
+        "unit": "mm",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "milling"
+        ]
+      },
+      {
+        "name": "Radial engagement",
+        "unit": "mm",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "milling"
+        ]
+      }
+    ],
+    "steps": [
+      "Plan tool access",
+      "Clamp stock",
+      "Set tool and datum",
+      "Rotate cutter",
+      "Traverse cutting path",
+      "Inspect features"
+    ],
+    "capabilities": [
+      "Controlled Rotary Motion",
+      "XYZ Positioning",
+      "Workpiece Fixturing",
+      "Chip Removal",
+      "Quality Inspection"
+    ],
+    "limitations": [
+      "Tool diameter and reach limit accessible features",
+      "Feeds depend on engagement and material."
+    ],
+    "sourceIds": [
+      "milling"
+    ],
+    "mechanism": "milling",
+    "related": [
+      "end-milling",
+      "arbor-milling",
+      "turning"
+    ],
+    "reviewStatus": "source-backed-draft",
+    "reviewedAt": null,
+    "updatedAt": "2026-11-16"
+  },
+  {
+    "id": "process:casting",
+    "slug": "casting",
+    "name": "Casting",
+    "family": "Casting",
+    "definition": "Liquid metal fills a mold cavity and solidifies into a shaped component. This overview covers a family of processes, not one interchangeable casting recipe.",
+    "aliases": [
+      "Metalcasting"
+    ],
+    "materials": [
+      "Castable iron alloys",
+      "Castable aluminum alloys"
+    ],
+    "applications": [
+      "Housings",
+      "Pump bodies"
+    ],
+    "inputs": [
+      "Metal charge",
+      "Mold",
+      "Core when needed",
+      "Melting energy"
+    ],
+    "outputs": [
+      "Casting",
+      "Gates and risers",
+      "Process residues",
+      "Inspection record"
+    ],
+    "parameters": [
+      {
+        "name": "Pouring temperature",
+        "unit": "°C",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "casting"
+        ]
+      },
+      {
+        "name": "Fill time",
+        "unit": "s",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "casting"
+        ]
+      },
+      {
+        "name": "Cooling time",
+        "unit": "s",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "casting"
+        ]
+      }
+    ],
+    "steps": [
+      "Select casting method",
+      "Prepare mold",
+      "Melt alloy",
+      "Fill cavity",
+      "Allow solidification",
+      "Remove and inspect casting"
+    ],
+    "capabilities": [
+      "Controlled Heating",
+      "Melt Handling",
+      "Mold Filling",
+      "Controlled Cooling",
+      "Quality Inspection"
+    ],
+    "limitations": [
+      "Mold preparation and removal depend on the casting method",
+      "Allowances and defects require method-specific assessment."
+    ],
+    "sourceIds": [
+      "casting"
+    ],
+    "mechanism": "casting",
+    "related": [
+      "sand-casting",
+      "die-casting",
+      "investment-casting"
+    ],
+    "reviewStatus": "source-backed-draft",
+    "reviewedAt": null,
+    "updatedAt": "2026-11-16"
+  },
+  {
+    "id": "process:laser-cutting",
+    "slug": "laser-cutting",
+    "name": "Laser Cutting",
+    "family": "Subtractive Manufacturing",
+    "definition": "A focused laser supplies localized energy to separate a workpiece along a programmed path. Assist gas helps remove material from the cut.",
+    "aliases": [
+      "Laser beam cutting"
+    ],
+    "materials": [
+      "Suitable steels",
+      "Suitable aluminum alloys"
+    ],
+    "applications": [
+      "Sheet profiles",
+      "Enclosures"
+    ],
+    "inputs": [
+      "Sheet or tube",
+      "Laser energy",
+      "Assist gas",
+      "Cut path"
+    ],
+    "outputs": [
+      "Cut part",
+      "Offcuts",
+      "Fume and ejected material"
+    ],
+    "parameters": [
+      {
+        "name": "Laser power",
+        "unit": "W",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "laser"
+        ]
+      },
+      {
+        "name": "Travel speed",
+        "unit": "mm/min",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "laser"
+        ]
+      },
+      {
+        "name": "Focal position",
+        "unit": "mm",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "laser"
+        ]
+      },
+      {
+        "name": "Gas pressure",
+        "unit": "bar",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "laser"
+        ]
+      }
+    ],
+    "steps": [
+      "Prepare geometry",
+      "Load and locate stock",
+      "Set material recipe",
+      "Pierce where needed",
+      "Trace cut",
+      "Inspect edge"
+    ],
+    "capabilities": [
+      "Controlled Laser Energy",
+      "XY Positioning",
+      "Focus Control",
+      "Gas Delivery",
+      "Fume Extraction",
+      "Quality Inspection"
+    ],
+    "limitations": [
+      "Material and thickness must match laser and optics",
+      "Heat effects and reflective materials need process-specific evaluation."
+    ],
+    "sourceIds": [
+      "laser"
+    ],
+    "mechanism": "laser",
+    "related": [
+      "waterjet-cutting",
+      "milling"
+    ],
+    "reviewStatus": "source-backed-draft",
+    "reviewedAt": null,
+    "updatedAt": "2026-11-16"
+  },
+  {
+    "id": "process:wire-edm",
+    "slug": "wire-edm",
+    "name": "Wire Electrical Discharge Machining",
+    "family": "Subtractive Manufacturing",
+    "definition": "Electrical discharges between a moving wire electrode and a conductive workpiece remove material along a controlled contour.",
+    "aliases": [
+      "Wire EDM",
+      "WEDM",
+      "Spark erosion"
+    ],
+    "materials": [
+      "Electrically conductive metals"
+    ],
+    "applications": [
+      "Tooling profiles",
+      "Dies"
+    ],
+    "inputs": [
+      "Conductive workpiece",
+      "Wire electrode",
+      "Dielectric fluid",
+      "Program"
+    ],
+    "outputs": [
+      "Cut contour",
+      "Used wire",
+      "Erosion debris"
+    ],
+    "parameters": [
+      {
+        "name": "Discharge current",
+        "unit": "A",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "edm"
+        ]
+      },
+      {
+        "name": "Pulse duration",
+        "unit": "µs",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "edm"
+        ]
+      },
+      {
+        "name": "Wire feed",
+        "unit": "m/min",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "edm"
+        ]
+      },
+      {
+        "name": "Wire tension",
+        "unit": "N",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "edm"
+        ]
+      }
+    ],
+    "steps": [
+      "Fixture workpiece",
+      "Thread wire",
+      "Establish dielectric flow",
+      "Control spark gap",
+      "Follow contour",
+      "Inspect part"
+    ],
+    "capabilities": [
+      "Pulsed Electrical Energy",
+      "Wire Transport",
+      "Gap Control",
+      "XY Positioning",
+      "Dielectric Filtration",
+      "Quality Inspection"
+    ],
+    "limitations": [
+      "Conventional wire EDM requires conductive material",
+      "Wire access and surface integrity require evaluation."
+    ],
+    "sourceIds": [
+      "edm"
+    ],
+    "mechanism": "edm",
+    "related": [
+      "laser-cutting",
+      "waterjet-cutting"
+    ],
+    "reviewStatus": "source-backed-draft",
+    "reviewedAt": null,
+    "updatedAt": "2026-11-16"
+  },
+  {
+    "id": "process:waterjet-cutting",
+    "slug": "waterjet-cutting",
+    "name": "Abrasive Waterjet Cutting",
+    "family": "Subtractive Manufacturing",
+    "definition": "High-pressure water accelerates abrasive particles to erode a kerf along a programmed path without a laser or flame heat source.",
+    "aliases": [
+      "AWJ",
+      "Abrasive waterjet"
+    ],
+    "materials": [
+      "Metals",
+      "Stone",
+      "Glass"
+    ],
+    "applications": [
+      "Plate profiles",
+      "Stone components"
+    ],
+    "inputs": [
+      "Water",
+      "Abrasive",
+      "Workpiece",
+      "Nozzle",
+      "Program"
+    ],
+    "outputs": [
+      "Cut part",
+      "Offcuts",
+      "Water and abrasive slurry"
+    ],
+    "parameters": [
+      {
+        "name": "Water pressure",
+        "unit": "bar",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "waterjet"
+        ]
+      },
+      {
+        "name": "Abrasive flow",
+        "unit": "g/min",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "waterjet"
+        ]
+      },
+      {
+        "name": "Traverse speed",
+        "unit": "mm/min",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "waterjet"
+        ]
+      },
+      {
+        "name": "Standoff",
+        "unit": "mm",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "waterjet"
+        ]
+      }
+    ],
+    "steps": [
+      "Support stock",
+      "Prepare water and abrasive",
+      "Establish jet",
+      "Pierce appropriately",
+      "Traverse contour",
+      "Clean and inspect"
+    ],
+    "capabilities": [
+      "Water Pressurization",
+      "Abrasive Metering",
+      "XY Positioning",
+      "Nozzle Positioning",
+      "Slurry Collection",
+      "Quality Inspection"
+    ],
+    "limitations": [
+      "Pure-water cutting is a different variant",
+      "Kerf taper and piercing sensitivity depend on material and settings."
+    ],
+    "sourceIds": [
+      "waterjet"
+    ],
+    "mechanism": "jet",
+    "related": [
+      "laser-cutting",
+      "abrasive-jet-machining"
+    ],
+    "reviewStatus": "source-backed-draft",
+    "reviewedAt": null,
+    "updatedAt": "2026-11-16"
+  },
+  {
+    "id": "process:abrasive-jet-machining",
+    "slug": "abrasive-jet-machining",
+    "name": "Abrasive Jet Machining",
+    "family": "Subtractive Manufacturing",
+    "definition": "A gas-carried abrasive stream removes small amounts of material by localized erosion. Masking or controlled nozzle motion defines the feature.",
+    "aliases": [
+      "AJM",
+      "Micro-abrasive machining"
+    ],
+    "materials": [
+      "Glass",
+      "Ceramics",
+      "Silicon"
+    ],
+    "applications": [
+      "Etched channels",
+      "Small openings"
+    ],
+    "inputs": [
+      "Workpiece",
+      "Dry gas",
+      "Abrasive",
+      "Nozzle",
+      "Mask when required"
+    ],
+    "outputs": [
+      "Processed part",
+      "Removed material",
+      "Spent abrasive"
+    ],
+    "parameters": [
+      {
+        "name": "Gas pressure",
+        "unit": "bar",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "ajm"
+        ]
+      },
+      {
+        "name": "Particle size",
+        "unit": "µm",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "ajm"
+        ]
+      },
+      {
+        "name": "Standoff",
+        "unit": "mm",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "ajm"
+        ]
+      },
+      {
+        "name": "Traverse speed",
+        "unit": "mm/s",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "ajm"
+        ]
+      },
+      {
+        "name": "Abrasive flow",
+        "unit": "g/min",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "ajm"
+        ]
+      }
+    ],
+    "steps": [
+      "Prepare and mask workpiece",
+      "Condition gas",
+      "Meter abrasive",
+      "Position nozzle",
+      "Erode feature",
+      "Clean and inspect"
+    ],
+    "capabilities": [
+      "Gas Compression",
+      "Gas Conditioning",
+      "Abrasive Metering",
+      "Nozzle Positioning",
+      "Dust Collection",
+      "Quality Inspection"
+    ],
+    "limitations": [
+      "Depth and roughness depend on media and substrate",
+      "Mask wear and overspray constrain precision."
+    ],
+    "sourceIds": [
+      "ajm"
+    ],
+    "mechanism": "jet",
+    "related": [
+      "abrasive-blasting",
+      "waterjet-cutting"
+    ],
+    "reviewStatus": "source-backed-draft",
+    "reviewedAt": null,
+    "updatedAt": "2026-11-16"
+  },
+  {
+    "id": "process:sand-casting",
+    "slug": "sand-casting",
+    "name": "Sand Casting",
+    "family": "Casting",
+    "definition": "Molten metal solidifies in an expendable bonded-sand mold. Cores can define internal cavities.",
+    "aliases": [
+      "Sand molding"
+    ],
+    "materials": [
+      "Cast iron",
+      "Castable aluminum alloys"
+    ],
+    "applications": [
+      "Engine housings",
+      "Pump bodies"
+    ],
+    "inputs": [
+      "Molten alloy",
+      "Sand",
+      "Binder",
+      "Pattern",
+      "Core when required"
+    ],
+    "outputs": [
+      "Casting",
+      "Feed metal",
+      "Used sand"
+    ],
+    "parameters": [
+      {
+        "name": "Pouring temperature",
+        "unit": "°C",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "sand"
+        ]
+      },
+      {
+        "name": "Sand moisture when applicable",
+        "unit": "%",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "sand"
+        ]
+      },
+      {
+        "name": "Fill time",
+        "unit": "s",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "sand"
+        ]
+      },
+      {
+        "name": "Cooling time",
+        "unit": "s",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "sand"
+        ]
+      }
+    ],
+    "steps": [
+      "Prepare pattern",
+      "Form sand mold and cores",
+      "Close mold",
+      "Pour alloy",
+      "Solidify",
+      "Shake out and trim"
+    ],
+    "capabilities": [
+      "Sand Preparation",
+      "Mold Compaction",
+      "Melt Handling",
+      "Mold Filling",
+      "Casting Removal",
+      "Quality Inspection"
+    ],
+    "limitations": [
+      "The mold is broken to release the part",
+      "Sand and binder properties affect casting quality."
+    ],
+    "sourceIds": [
+      "sand"
+    ],
+    "mechanism": "casting",
+    "related": [
+      "casting",
+      "investment-casting"
+    ],
+    "reviewStatus": "source-backed-draft",
+    "reviewedAt": null,
+    "updatedAt": "2026-11-16"
+  },
+  {
+    "id": "process:die-casting",
+    "slug": "die-casting",
+    "name": "High-Pressure Die Casting",
+    "family": "Casting",
+    "definition": "Molten alloy is forced into a reusable steel die and solidifies before the die opens for ejection.",
+    "aliases": [
+      "HPDC",
+      "Pressure die casting"
+    ],
+    "materials": [
+      "Aluminum alloys",
+      "Zinc alloys",
+      "Magnesium alloys"
+    ],
+    "applications": [
+      "Housings",
+      "High-volume hardware"
+    ],
+    "inputs": [
+      "Molten alloy",
+      "Steel die",
+      "Release agent",
+      "Cooling system"
+    ],
+    "outputs": [
+      "Die casting",
+      "Runners",
+      "Flash"
+    ],
+    "parameters": [
+      {
+        "name": "Injection pressure",
+        "unit": "MPa",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "die"
+        ]
+      },
+      {
+        "name": "Shot speed",
+        "unit": "m/s",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "die"
+        ]
+      },
+      {
+        "name": "Die temperature",
+        "unit": "°C",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "die"
+        ]
+      },
+      {
+        "name": "Cooling time",
+        "unit": "s",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "die"
+        ]
+      }
+    ],
+    "steps": [
+      "Prepare and close die",
+      "Meter metal",
+      "Inject",
+      "Maintain pressure during solidification",
+      "Open and eject",
+      "Trim and inspect"
+    ],
+    "capabilities": [
+      "Melt Metering",
+      "Pressure-Controlled Injection",
+      "Die Clamping",
+      "Thermal Control",
+      "Part Ejection",
+      "Quality Inspection"
+    ],
+    "limitations": [
+      "Dedicated tooling favors repeat production",
+      "Porosity and heat-treatment suitability depend on the specific variant."
+    ],
+    "sourceIds": [
+      "die"
+    ],
+    "mechanism": "casting",
+    "related": [
+      "casting",
+      "sand-casting"
+    ],
+    "reviewStatus": "source-backed-draft",
+    "reviewedAt": null,
+    "updatedAt": "2026-11-16"
+  },
+  {
+    "id": "process:investment-casting",
+    "slug": "investment-casting",
+    "name": "Investment Casting",
+    "family": "Casting",
+    "definition": "A sacrificial pattern creates a ceramic shell cavity that receives molten metal. The shell is removed after solidification.",
+    "aliases": [
+      "Lost-wax casting"
+    ],
+    "materials": [
+      "Castable steels",
+      "Castable nonferrous alloys"
+    ],
+    "applications": [
+      "Detailed cast components",
+      "Complex tooling parts"
+    ],
+    "inputs": [
+      "Wax pattern",
+      "Ceramic slurry",
+      "Stucco",
+      "Molten alloy"
+    ],
+    "outputs": [
+      "Casting",
+      "Recovered feed metal",
+      "Broken shell"
+    ],
+    "parameters": [
+      {
+        "name": "Shell thickness",
+        "unit": "mm",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "investment"
+        ]
+      },
+      {
+        "name": "Shell temperature",
+        "unit": "°C",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "investment"
+        ]
+      },
+      {
+        "name": "Pouring temperature",
+        "unit": "°C",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "investment"
+        ]
+      },
+      {
+        "name": "Cooling time",
+        "unit": "s",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "investment"
+        ]
+      }
+    ],
+    "steps": [
+      "Make pattern",
+      "Assemble tree",
+      "Build and dry shell",
+      "Remove wax",
+      "Pour and solidify",
+      "Remove shell and cut off parts"
+    ],
+    "capabilities": [
+      "Pattern Forming",
+      "Slurry Coating",
+      "Controlled Drying",
+      "Dewaxing",
+      "Melt Handling",
+      "Quality Inspection"
+    ],
+    "limitations": [
+      "Shell building adds stages",
+      "The ceramic mold is consumed for each casting."
+    ],
+    "sourceIds": [
+      "investment"
+    ],
+    "mechanism": "casting",
+    "related": [
+      "casting",
+      "sand-casting"
+    ],
+    "reviewStatus": "source-backed-draft",
+    "reviewedAt": null,
+    "updatedAt": "2026-11-16"
+  },
+  {
+    "id": "process:forging",
+    "slug": "forging",
+    "name": "Forging",
+    "family": "Forming",
+    "definition": "Compressive loads plastically shape solid metal between tools. Open-die and impression-die methods use different tooling and flow constraints.",
+    "aliases": [
+      "Metal forging"
+    ],
+    "materials": [
+      "Forgeable steels",
+      "Forgeable aluminum alloys"
+    ],
+    "applications": [
+      "Shaft blanks",
+      "Structural parts"
+    ],
+    "inputs": [
+      "Billet",
+      "Dies",
+      "Lubricant",
+      "Heating when specified"
+    ],
+    "outputs": [
+      "Forging",
+      "Flash when produced",
+      "Scale when formed"
+    ],
+    "parameters": [
+      {
+        "name": "Stock temperature",
+        "unit": "°C",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "forging"
+        ]
+      },
+      {
+        "name": "Forming force",
+        "unit": "kN",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "forging"
+        ]
+      },
+      {
+        "name": "Stroke",
+        "unit": "mm",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "forging"
+        ]
+      },
+      {
+        "name": "Deformation speed",
+        "unit": "mm/s",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "forging"
+        ]
+      }
+    ],
+    "steps": [
+      "Select stock",
+      "Condition temperature",
+      "Lubricate tools",
+      "Position billet",
+      "Deform in stages",
+      "Trim and inspect"
+    ],
+    "capabilities": [
+      "Controlled Force Application",
+      "Die Positioning",
+      "Workpiece Handling",
+      "Controlled Heating when required",
+      "Quality Inspection"
+    ],
+    "limitations": [
+      "Load and temperature windows depend on alloy",
+      "Die fill, grain flow and defects require process design."
+    ],
+    "sourceIds": [
+      "forging"
+    ],
+    "mechanism": "press",
+    "related": [
+      "rolling",
+      "extrusion",
+      "annealing"
+    ],
+    "reviewStatus": "source-backed-draft",
+    "reviewedAt": null,
+    "updatedAt": "2026-11-16"
+  },
+  {
+    "id": "process:rolling",
+    "slug": "rolling",
+    "name": "Flat Rolling",
+    "family": "Forming",
+    "definition": "Counter-rotating rolls compress metal stock to reduce thickness and extend its length. Hot and cold rolling have different thermal histories.",
+    "aliases": [
+      "Sheet rolling",
+      "Strip rolling"
+    ],
+    "materials": [
+      "Aluminum alloys",
+      "Steel"
+    ],
+    "applications": [
+      "Sheet",
+      "Strip"
+    ],
+    "inputs": [
+      "Metal stock",
+      "Rolls",
+      "Lubricant or coolant when specified"
+    ],
+    "outputs": [
+      "Rolled stock",
+      "Edge trim when produced"
+    ],
+    "parameters": [
+      {
+        "name": "Roll gap",
+        "unit": "mm",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "rolling"
+        ]
+      },
+      {
+        "name": "Rolling speed",
+        "unit": "m/min",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "rolling"
+        ]
+      },
+      {
+        "name": "Roll force",
+        "unit": "kN",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "rolling"
+        ]
+      },
+      {
+        "name": "Strip tension",
+        "unit": "N",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "rolling"
+        ]
+      }
+    ],
+    "steps": [
+      "Prepare stock",
+      "Set roll gap",
+      "Thread or feed stock",
+      "Apply rolling reduction",
+      "Control thickness",
+      "Coil or cut and inspect"
+    ],
+    "capabilities": [
+      "Controlled Rotary Motion",
+      "Roll-Gap Control",
+      "Force Application",
+      "Strip Transport",
+      "Thickness Measurement"
+    ],
+    "limitations": [
+      "Reduction per pass and flatness depend on mill and alloy",
+      "Cold work may require subsequent annealing."
+    ],
+    "sourceIds": [
+      "rolling"
+    ],
+    "mechanism": "rolling",
+    "related": [
+      "extrusion",
+      "annealing"
+    ],
+    "reviewStatus": "source-backed-draft",
+    "reviewedAt": null,
+    "updatedAt": "2026-11-16"
+  },
+  {
+    "id": "process:extrusion",
+    "slug": "extrusion",
+    "name": "Aluminum Extrusion",
+    "family": "Forming",
+    "definition": "A press forces an aluminum billet through a die to produce a length with a defined cross-section.",
+    "aliases": [
+      "Metal extrusion",
+      "Direct extrusion"
+    ],
+    "materials": [
+      "Extrudable aluminum alloys"
+    ],
+    "applications": [
+      "Profiles",
+      "Structural sections"
+    ],
+    "inputs": [
+      "Billet",
+      "Profile die",
+      "Press",
+      "Thermal conditioning"
+    ],
+    "outputs": [
+      "Extruded profile",
+      "Butt discard",
+      "Cut lengths"
+    ],
+    "parameters": [
+      {
+        "name": "Billet temperature",
+        "unit": "°C",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "extrusion"
+        ]
+      },
+      {
+        "name": "Ram speed",
+        "unit": "mm/s",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "extrusion"
+        ]
+      },
+      {
+        "name": "Extrusion force",
+        "unit": "kN",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "extrusion"
+        ]
+      },
+      {
+        "name": "Exit temperature",
+        "unit": "°C",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "extrusion"
+        ]
+      }
+    ],
+    "steps": [
+      "Prepare billet and die",
+      "Load billet",
+      "Press through die",
+      "Support and cool profile",
+      "Straighten as required",
+      "Cut and inspect"
+    ],
+    "capabilities": [
+      "Controlled Heating",
+      "Compressive Force Application",
+      "Die Support",
+      "Material Transport",
+      "Controlled Cooling",
+      "Quality Inspection"
+    ],
+    "limitations": [
+      "Cross-section and alloy govern extrudability",
+      "Post-extrusion treatment depends on the required temper."
+    ],
+    "sourceIds": [
+      "extrusion"
+    ],
+    "mechanism": "extrusion",
+    "related": [
+      "rolling",
+      "forging"
+    ],
+    "reviewStatus": "source-backed-draft",
+    "reviewedAt": null,
+    "updatedAt": "2026-11-16"
+  },
+  {
+    "id": "process:sheet-bending",
+    "slug": "sheet-bending",
+    "name": "Sheet Metal Bending",
+    "family": "Forming",
+    "definition": "A punch and die plastically bend sheet along a controlled line. Air bending controls angle through punch travel rather than complete die contact.",
+    "aliases": [
+      "Press-brake bending",
+      "Air bending"
+    ],
+    "materials": [
+      "Formable steel sheet",
+      "Aluminum sheet"
+    ],
+    "applications": [
+      "Brackets",
+      "Enclosures"
+    ],
+    "inputs": [
+      "Sheet blank",
+      "Punch",
+      "Die",
+      "Bend program"
+    ],
+    "outputs": [
+      "Bent component",
+      "Inspection record"
+    ],
+    "parameters": [
+      {
+        "name": "Bend angle",
+        "unit": "degrees",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "bending"
+        ]
+      },
+      {
+        "name": "Punch stroke",
+        "unit": "mm",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "bending"
+        ]
+      },
+      {
+        "name": "Die opening",
+        "unit": "mm",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "bending"
+        ]
+      },
+      {
+        "name": "Bending force",
+        "unit": "kN",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "bending"
+        ]
+      }
+    ],
+    "steps": [
+      "Plan bend sequence",
+      "Select tooling",
+      "Locate blank",
+      "Apply controlled stroke",
+      "Release and assess springback",
+      "Inspect bend"
+    ],
+    "capabilities": [
+      "Force-Controlled Forming",
+      "Tool Positioning",
+      "Workpiece Location",
+      "Angle Measurement"
+    ],
+    "limitations": [
+      "Springback depends on material and geometry",
+      "Tool clearance and minimum bend radius limit shape."
+    ],
+    "sourceIds": [
+      "bending"
+    ],
+    "mechanism": "bending",
+    "related": [
+      "deep-drawing",
+      "laser-cutting"
+    ],
+    "reviewStatus": "source-backed-draft",
+    "reviewedAt": null,
+    "updatedAt": "2026-11-16"
+  },
+  {
+    "id": "process:deep-drawing",
+    "slug": "deep-drawing",
+    "name": "Deep Drawing",
+    "family": "Forming",
+    "definition": "A punch draws a sheet blank into a die cavity while blank-holder action regulates material flow.",
+    "aliases": [
+      "Sheet drawing"
+    ],
+    "materials": [
+      "Deep-drawing steel",
+      "Formable aluminum sheet"
+    ],
+    "applications": [
+      "Cups",
+      "Shells"
+    ],
+    "inputs": [
+      "Sheet blank",
+      "Punch and die",
+      "Blank holder",
+      "Lubricant"
+    ],
+    "outputs": [
+      "Drawn shell",
+      "Trim scrap when produced"
+    ],
+    "parameters": [
+      {
+        "name": "Blank-holder force",
+        "unit": "kN",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "drawing"
+        ]
+      },
+      {
+        "name": "Punch travel",
+        "unit": "mm",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "drawing"
+        ]
+      },
+      {
+        "name": "Drawing speed",
+        "unit": "mm/s",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "drawing"
+        ]
+      },
+      {
+        "name": "Tool clearance",
+        "unit": "mm",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "drawing"
+        ]
+      }
+    ],
+    "steps": [
+      "Prepare blank",
+      "Apply lubricant",
+      "Position and hold blank",
+      "Draw into die",
+      "Release and trim",
+      "Inspect wall and shape"
+    ],
+    "capabilities": [
+      "Controlled Punch Motion",
+      "Blank Holding",
+      "Lubricant Delivery",
+      "Part Ejection",
+      "Quality Inspection"
+    ],
+    "limitations": [
+      "Material flow must balance wrinkling and tearing",
+      "Complex parts may require multiple draws."
+    ],
+    "sourceIds": [
+      "drawing"
+    ],
+    "mechanism": "drawing",
+    "related": [
+      "sheet-bending",
+      "annealing"
+    ],
+    "reviewStatus": "source-backed-draft",
+    "reviewedAt": null,
+    "updatedAt": "2026-11-16"
+  },
+  {
+    "id": "process:injection-molding",
+    "slug": "injection-molding",
+    "name": "Thermoplastic Injection Molding",
+    "family": "Forming",
+    "definition": "A molding machine melts thermoplastic feedstock, fills a closed mold under pressure, and releases the part after cooling.",
+    "aliases": [
+      "Plastic injection molding",
+      "Injection moulding"
+    ],
+    "materials": [
+      "Moldable thermoplastics"
+    ],
+    "applications": [
+      "Housings",
+      "Repeat plastic components"
+    ],
+    "inputs": [
+      "Resin pellets",
+      "Mold",
+      "Heating energy",
+      "Cooling medium"
+    ],
+    "outputs": [
+      "Molded part",
+      "Runner material where applicable"
+    ],
+    "parameters": [
+      {
+        "name": "Melt temperature",
+        "unit": "°C",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "injection"
+        ]
+      },
+      {
+        "name": "Mold temperature",
+        "unit": "°C",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "injection"
+        ]
+      },
+      {
+        "name": "Injection pressure",
+        "unit": "MPa",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "injection"
+        ]
+      },
+      {
+        "name": "Hold time",
+        "unit": "s",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "injection"
+        ]
+      },
+      {
+        "name": "Cooling time",
+        "unit": "s",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "injection"
+        ]
+      }
+    ],
+    "steps": [
+      "Prepare resin",
+      "Melt and meter",
+      "Clamp mold",
+      "Inject and pack",
+      "Cool",
+      "Eject and inspect"
+    ],
+    "capabilities": [
+      "Polymer Melting",
+      "Material Metering",
+      "Pressure Injection",
+      "Mold Clamping",
+      "Controlled Cooling",
+      "Part Ejection"
+    ],
+    "limitations": [
+      "Gates, draft and wall thickness affect fill and release",
+      "Shrinkage and settings depend on resin grade."
+    ],
+    "sourceIds": [
+      "injection"
+    ],
+    "mechanism": "injection",
+    "related": [
+      "fused-filament-fabrication",
+      "die-casting"
+    ],
+    "reviewStatus": "source-backed-draft",
+    "reviewedAt": null,
+    "updatedAt": "2026-11-16"
+  },
+  {
+    "id": "process:fused-filament-fabrication",
+    "slug": "fused-filament-fabrication",
+    "name": "Fused Filament Fabrication",
+    "family": "Additive Manufacturing",
+    "definition": "A heated nozzle deposits thermoplastic filament along planned paths; successive layers build the part.",
+    "aliases": [
+      "FFF",
+      "FDM",
+      "Fused deposition modeling"
+    ],
+    "materials": [
+      "Printable thermoplastics"
+    ],
+    "applications": [
+      "Prototypes",
+      "Fixtures"
+    ],
+    "inputs": [
+      "Filament",
+      "Sliced model",
+      "Build platform",
+      "Supports when required"
+    ],
+    "outputs": [
+      "Printed part",
+      "Support and purge waste"
+    ],
+    "parameters": [
+      {
+        "name": "Nozzle temperature",
+        "unit": "°C",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "fff"
+        ]
+      },
+      {
+        "name": "Layer height",
+        "unit": "mm",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "fff"
+        ]
+      },
+      {
+        "name": "Travel speed",
+        "unit": "mm/s",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "fff"
+        ]
+      },
+      {
+        "name": "Extrusion rate",
+        "unit": "mm³/s",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "fff"
+        ]
+      }
+    ],
+    "steps": [
+      "Orient and slice model",
+      "Load filament",
+      "Prepare platform",
+      "Deposit layers",
+      "Cool and remove",
+      "Remove supports and inspect"
+    ],
+    "capabilities": [
+      "Polymer Melting",
+      "Filament Feeding",
+      "XYZ Positioning",
+      "Thermal Control",
+      "Quality Inspection"
+    ],
+    "limitations": [
+      "Layer direction affects properties",
+      "Overhangs and thermal shrinkage constrain geometry."
+    ],
+    "sourceIds": [
+      "fff"
+    ],
+    "mechanism": "fff",
+    "related": [
+      "stereolithography",
+      "injection-molding"
+    ],
+    "reviewStatus": "source-backed-draft",
+    "reviewedAt": null,
+    "updatedAt": "2026-11-16"
+  },
+  {
+    "id": "process:stereolithography",
+    "slug": "stereolithography",
+    "name": "Stereolithography",
+    "family": "Additive Manufacturing",
+    "definition": "Controlled light cures selected regions of liquid photopolymer layer by layer. This profile covers vat photopolymerization, with the exposure method recorded separately.",
+    "aliases": [
+      "SLA",
+      "Resin printing",
+      "Vat photopolymerization"
+    ],
+    "materials": [
+      "Compatible photopolymer resins"
+    ],
+    "applications": [
+      "Detailed prototypes",
+      "Models"
+    ],
+    "inputs": [
+      "Resin",
+      "Build file",
+      "Build platform",
+      "Washing medium"
+    ],
+    "outputs": [
+      "Printed part",
+      "Support waste",
+      "Resin-contaminated wash medium"
+    ],
+    "parameters": [
+      {
+        "name": "Layer height",
+        "unit": "mm",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "sla"
+        ]
+      },
+      {
+        "name": "Exposure time",
+        "unit": "s",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "sla"
+        ]
+      },
+      {
+        "name": "Light wavelength",
+        "unit": "nm",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "sla"
+        ]
+      },
+      {
+        "name": "Post-cure time",
+        "unit": "min",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "sla"
+        ]
+      }
+    ],
+    "steps": [
+      "Orient and support model",
+      "Prepare resin",
+      "Expose layer",
+      "Reposition and repeat",
+      "Wash part",
+      "Post-cure as specified"
+    ],
+    "capabilities": [
+      "Controlled Light Exposure",
+      "Build-Platform Positioning",
+      "Resin Recoating",
+      "Washing",
+      "Post-Curing",
+      "Quality Inspection"
+    ],
+    "limitations": [
+      "Resin properties and post-cure are material-specific",
+      "Laser SLA, DLP and masked exposure are distinct variants."
+    ],
+    "sourceIds": [
+      "sla"
+    ],
+    "mechanism": "sla",
+    "related": [
+      "fused-filament-fabrication",
+      "selective-laser-sintering"
+    ],
+    "reviewStatus": "source-backed-draft",
+    "reviewedAt": null,
+    "updatedAt": "2026-11-16"
+  },
+  {
+    "id": "process:selective-laser-sintering",
+    "slug": "selective-laser-sintering",
+    "name": "Selective Laser Sintering",
+    "family": "Additive Manufacturing",
+    "definition": "A laser fuses selected regions of a polymer powder layer. Surrounding loose powder supports the build.",
+    "aliases": [
+      "SLS",
+      "Polymer powder bed fusion"
+    ],
+    "materials": [
+      "Qualified polymer powders",
+      "Nylon powders"
+    ],
+    "applications": [
+      "Functional prototypes",
+      "Complex polymer parts"
+    ],
+    "inputs": [
+      "Polymer powder",
+      "Build file",
+      "Laser energy"
+    ],
+    "outputs": [
+      "Printed parts",
+      "Recoverable powder",
+      "Unusable powder fraction"
+    ],
+    "parameters": [
+      {
+        "name": "Layer thickness",
+        "unit": "mm",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "sls"
+        ]
+      },
+      {
+        "name": "Bed temperature",
+        "unit": "°C",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "sls"
+        ]
+      },
+      {
+        "name": "Laser power",
+        "unit": "W",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "sls"
+        ]
+      },
+      {
+        "name": "Scan speed",
+        "unit": "mm/s",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "sls"
+        ]
+      }
+    ],
+    "steps": [
+      "Prepare powder and layout",
+      "Spread layer",
+      "Heat powder bed",
+      "Scan and repeat",
+      "Cool build",
+      "Depowder and inspect"
+    ],
+    "capabilities": [
+      "Powder Spreading",
+      "Bed Heating",
+      "Controlled Laser Energy",
+      "Scan Positioning",
+      "Powder Recovery",
+      "Quality Inspection"
+    ],
+    "limitations": [
+      "Cooling and powder history affect quality",
+      "Powder reuse must follow material-specific rules."
+    ],
+    "sourceIds": [
+      "sls"
+    ],
+    "mechanism": "powder",
+    "related": [
+      "fused-filament-fabrication",
+      "laser-powder-bed-fusion"
+    ],
+    "reviewStatus": "source-backed-draft",
+    "reviewedAt": null,
+    "updatedAt": "2026-11-16"
+  },
+  {
+    "id": "process:laser-powder-bed-fusion",
+    "slug": "laser-powder-bed-fusion",
+    "name": "Metal Laser Powder Bed Fusion",
+    "family": "Additive Manufacturing",
+    "definition": "A laser melts selected regions of metal powder layers to build a part from digital geometry.",
+    "aliases": [
+      "LPBF",
+      "PBF-LB/M",
+      "DMLS",
+      "SLM"
+    ],
+    "materials": [
+      "Qualified metal powders"
+    ],
+    "applications": [
+      "Complex metal components",
+      "Tooling"
+    ],
+    "inputs": [
+      "Metal powder",
+      "Build file",
+      "Build plate",
+      "Controlled atmosphere"
+    ],
+    "outputs": [
+      "Built part",
+      "Supports",
+      "Recoverable and waste powder"
+    ],
+    "parameters": [
+      {
+        "name": "Layer thickness",
+        "unit": "mm",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "lpbf"
+        ]
+      },
+      {
+        "name": "Laser power",
+        "unit": "W",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "lpbf"
+        ]
+      },
+      {
+        "name": "Scan speed",
+        "unit": "mm/s",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "lpbf"
+        ]
+      },
+      {
+        "name": "Hatch spacing",
+        "unit": "mm",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "lpbf"
+        ]
+      }
+    ],
+    "steps": [
+      "Prepare build and supports",
+      "Load powder",
+      "Spread layer",
+      "Scan and repeat",
+      "Cool and depowder",
+      "Separate and finish"
+    ],
+    "capabilities": [
+      "Powder Spreading",
+      "Controlled Laser Energy",
+      "Scan Positioning",
+      "Atmosphere Control",
+      "Build-Platform Positioning",
+      "Quality Inspection"
+    ],
+    "limitations": [
+      "Supports and thermal distortion constrain design",
+      "Qualified material-machine parameter sets are required."
+    ],
+    "sourceIds": [
+      "lpbf"
+    ],
+    "mechanism": "powder",
+    "related": [
+      "selective-laser-sintering",
+      "milling"
+    ],
+    "reviewStatus": "source-backed-draft",
+    "reviewedAt": null,
+    "updatedAt": "2026-11-16"
+  },
+  {
+    "id": "process:gas-metal-arc-welding",
+    "slug": "gas-metal-arc-welding",
+    "name": "Gas Metal Arc Welding",
+    "family": "Joining",
+    "definition": "An electric arc melts a continuously fed consumable wire and the joint region. Shielding gas protects the molten weld pool.",
+    "aliases": [
+      "GMAW",
+      "MIG",
+      "MAG"
+    ],
+    "materials": [
+      "Compatible steels",
+      "Aluminum alloys with suitable procedure"
+    ],
+    "applications": [
+      "Fabricated frames",
+      "Sheet assemblies"
+    ],
+    "inputs": [
+      "Prepared joint",
+      "Filler wire",
+      "Shielding gas",
+      "Electrical energy"
+    ],
+    "outputs": [
+      "Welded assembly",
+      "Fume",
+      "Spatter"
+    ],
+    "parameters": [
+      {
+        "name": "Current",
+        "unit": "A",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "mig"
+        ]
+      },
+      {
+        "name": "Arc voltage",
+        "unit": "V",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "mig"
+        ]
+      },
+      {
+        "name": "Wire feed",
+        "unit": "m/min",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "mig"
+        ]
+      },
+      {
+        "name": "Travel speed",
+        "unit": "mm/min",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "mig"
+        ]
+      },
+      {
+        "name": "Gas flow",
+        "unit": "L/min",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "mig"
+        ]
+      }
+    ],
+    "steps": [
+      "Prepare joint",
+      "Fixture parts",
+      "Select wire and gas",
+      "Establish arc",
+      "Travel along joint",
+      "Cool and inspect"
+    ],
+    "capabilities": [
+      "Controlled Arc Energy",
+      "Wire Feeding",
+      "Gas Delivery",
+      "Torch Positioning",
+      "Workpiece Fixturing",
+      "Quality Inspection"
+    ],
+    "limitations": [
+      "Gas and wire must match material and transfer mode",
+      "MIG uses inert shielding, MAG active shielding."
+    ],
+    "sourceIds": [
+      "mig"
+    ],
+    "mechanism": "welding",
+    "related": [
+      "gas-tungsten-arc-welding",
+      "resistance-spot-welding"
+    ],
+    "reviewStatus": "source-backed-draft",
+    "reviewedAt": null,
+    "updatedAt": "2026-11-16"
+  },
+  {
+    "id": "process:gas-tungsten-arc-welding",
+    "slug": "gas-tungsten-arc-welding",
+    "name": "Gas Tungsten Arc Welding",
+    "family": "Joining",
+    "definition": "A nonconsumable tungsten electrode sustains an arc that melts the joint. Filler is supplied separately when required.",
+    "aliases": [
+      "GTAW",
+      "TIG"
+    ],
+    "materials": [
+      "Suitable steels",
+      "Aluminum alloys"
+    ],
+    "applications": [
+      "Controlled welds",
+      "Detailed fabrication"
+    ],
+    "inputs": [
+      "Prepared joint",
+      "Tungsten electrode",
+      "Shielding gas",
+      "Optional filler"
+    ],
+    "outputs": [
+      "Welded assembly",
+      "Process emissions"
+    ],
+    "parameters": [
+      {
+        "name": "Welding current",
+        "unit": "A",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "tig"
+        ]
+      },
+      {
+        "name": "Travel speed",
+        "unit": "mm/min",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "tig"
+        ]
+      },
+      {
+        "name": "Gas flow",
+        "unit": "L/min",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "tig"
+        ]
+      },
+      {
+        "name": "Arc length",
+        "unit": "mm",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "tig"
+        ]
+      }
+    ],
+    "steps": [
+      "Clean and fit joint",
+      "Select tungsten and gas",
+      "Fixture parts",
+      "Establish arc",
+      "Add filler as specified",
+      "Cool and inspect"
+    ],
+    "capabilities": [
+      "Controlled Arc Energy",
+      "Gas Delivery",
+      "Torch Positioning",
+      "Optional Filler Feeding",
+      "Quality Inspection"
+    ],
+    "limitations": [
+      "Contamination and gas coverage affect quality",
+      "Polarity and waveform depend on material and procedure."
+    ],
+    "sourceIds": [
+      "tig"
+    ],
+    "mechanism": "welding",
+    "related": [
+      "gas-metal-arc-welding",
+      "brazing"
+    ],
+    "reviewStatus": "source-backed-draft",
+    "reviewedAt": null,
+    "updatedAt": "2026-11-16"
+  },
+  {
+    "id": "process:resistance-spot-welding",
+    "slug": "resistance-spot-welding",
+    "name": "Resistance Spot Welding",
+    "family": "Joining",
+    "definition": "Electrodes press overlapping metal sheets together while electrical resistance heating forms a local weld nugget.",
+    "aliases": [
+      "RSW",
+      "Spot welding"
+    ],
+    "materials": [
+      "Weldable sheet metals",
+      "Low-carbon steel"
+    ],
+    "applications": [
+      "Sheet assemblies"
+    ],
+    "inputs": [
+      "Overlapping sheets",
+      "Electrodes",
+      "Electrical energy",
+      "Cooling water"
+    ],
+    "outputs": [
+      "Spot-welded assembly",
+      "Electrode wear"
+    ],
+    "parameters": [
+      {
+        "name": "Weld current",
+        "unit": "kA",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "spot"
+        ]
+      },
+      {
+        "name": "Weld time",
+        "unit": "ms",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "spot"
+        ]
+      },
+      {
+        "name": "Electrode force",
+        "unit": "kN",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "spot"
+        ]
+      },
+      {
+        "name": "Hold time",
+        "unit": "ms",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "spot"
+        ]
+      }
+    ],
+    "steps": [
+      "Prepare overlap",
+      "Locate electrodes",
+      "Apply force",
+      "Pass current",
+      "Hold during cooling",
+      "Release and inspect"
+    ],
+    "capabilities": [
+      "Electrode Force Control",
+      "Timed Electrical Current",
+      "Electrode Positioning",
+      "Electrode Cooling",
+      "Quality Inspection"
+    ],
+    "limitations": [
+      "Electrode access and stack composition constrain joints",
+      "A spot schedule must be qualified for the sheet stack."
+    ],
+    "sourceIds": [
+      "spot"
+    ],
+    "mechanism": "spot",
+    "related": [
+      "gas-metal-arc-welding",
+      "brazing"
+    ],
+    "reviewStatus": "source-backed-draft",
+    "reviewedAt": null,
+    "updatedAt": "2026-11-16"
+  },
+  {
+    "id": "process:brazing",
+    "slug": "brazing",
+    "name": "Brazing",
+    "family": "Joining",
+    "definition": "Molten filler flows into a prepared joint while the base materials remain solid. The filler liquidus is above 450 °C, distinguishing brazing from soldering.",
+    "aliases": [
+      "Capillary brazing"
+    ],
+    "materials": [
+      "Compatible metals",
+      "Selected metallized or active-brazed ceramics"
+    ],
+    "applications": [
+      "Leak-tight assemblies",
+      "Dissimilar-material joints"
+    ],
+    "inputs": [
+      "Clean joint",
+      "Braze filler",
+      "Flux or protective atmosphere",
+      "Heat"
+    ],
+    "outputs": [
+      "Brazed assembly",
+      "Flux residue when used"
+    ],
+    "parameters": [
+      {
+        "name": "Joint clearance",
+        "unit": "mm",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "braze"
+        ]
+      },
+      {
+        "name": "Brazing temperature",
+        "unit": "°C",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "braze"
+        ]
+      },
+      {
+        "name": "Hold time",
+        "unit": "s",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "braze"
+        ]
+      }
+    ],
+    "steps": [
+      "Prepare surfaces",
+      "Set clearance",
+      "Place filler and protection",
+      "Heat joint",
+      "Allow filler flow and cooling",
+      "Clean and inspect"
+    ],
+    "capabilities": [
+      "Controlled Heating",
+      "Joint Fixturing",
+      "Filler Placement",
+      "Atmosphere or Flux Control",
+      "Quality Inspection"
+    ],
+    "limitations": [
+      "Wetting and joint clearance are essential",
+      "Flux or atmosphere must suit the materials and filler."
+    ],
+    "sourceIds": [
+      "braze"
+    ],
+    "mechanism": "brazing",
+    "related": [
+      "gas-tungsten-arc-welding"
+    ],
+    "reviewStatus": "source-backed-draft",
+    "reviewedAt": null,
+    "updatedAt": "2026-11-16"
+  },
+  {
+    "id": "process:anodizing",
+    "slug": "anodizing",
+    "name": "Aluminum Anodizing",
+    "family": "Surface Engineering & Finishing",
+    "definition": "An electrochemical treatment grows an oxide layer from the aluminum surface. Coloring and sealing may follow according to the finish specification.",
+    "aliases": [
+      "Anodising",
+      "Anodic oxidation"
+    ],
+    "materials": [
+      "Suitable aluminum alloys"
+    ],
+    "applications": [
+      "Protective finishes",
+      "Decorative finishes"
+    ],
+    "inputs": [
+      "Aluminum part",
+      "Electrolyte",
+      "Electrical supply",
+      "Rinse water"
+    ],
+    "outputs": [
+      "Anodized part",
+      "Rinse effluent"
+    ],
+    "parameters": [
+      {
+        "name": "Current density",
+        "unit": "A/dm²",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "anodize"
+        ]
+      },
+      {
+        "name": "Bath temperature",
+        "unit": "°C",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "anodize"
+        ]
+      },
+      {
+        "name": "Treatment time",
+        "unit": "min",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "anodize"
+        ]
+      },
+      {
+        "name": "Oxide thickness",
+        "unit": "µm",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "anodize"
+        ]
+      }
+    ],
+    "steps": [
+      "Clean surface",
+      "Rack part",
+      "Anodize",
+      "Rinse",
+      "Color and seal as specified",
+      "Inspect finish"
+    ],
+    "capabilities": [
+      "Surface Cleaning",
+      "Controlled Electrical Current",
+      "Bath Temperature Control",
+      "Rinsing",
+      "Coating Inspection"
+    ],
+    "limitations": [
+      "Alloy and surface condition affect appearance",
+      "Oxide growth affects dimensional allowances."
+    ],
+    "sourceIds": [
+      "anodize"
+    ],
+    "mechanism": "bath",
+    "related": [
+      "electroplating",
+      "abrasive-blasting"
+    ],
+    "reviewStatus": "source-backed-draft",
+    "reviewedAt": null,
+    "updatedAt": "2026-11-16"
+  },
+  {
+    "id": "process:electroplating",
+    "slug": "electroplating",
+    "name": "Nickel Electroplating",
+    "family": "Surface Engineering & Finishing",
+    "definition": "Electrical current deposits nickel from an electrolyte onto a suitably prepared conductive surface. This profile covers electrolytic nickel, not electroless plating.",
+    "aliases": [
+      "Electrolytic nickel plating"
+    ],
+    "materials": [
+      "Prepared conductive substrates"
+    ],
+    "applications": [
+      "Functional coatings",
+      "Decorative coatings"
+    ],
+    "inputs": [
+      "Prepared part",
+      "Nickel electrolyte",
+      "Anodes",
+      "DC supply",
+      "Rinse water"
+    ],
+    "outputs": [
+      "Nickel-coated part",
+      "Rinse effluent",
+      "Bath residues"
+    ],
+    "parameters": [
+      {
+        "name": "Current density",
+        "unit": "A/dm²",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "plate"
+        ]
+      },
+      {
+        "name": "Bath temperature",
+        "unit": "°C",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "plate"
+        ]
+      },
+      {
+        "name": "Bath pH",
+        "unit": "pH",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "plate"
+        ]
+      },
+      {
+        "name": "Plating time",
+        "unit": "min",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "plate"
+        ]
+      },
+      {
+        "name": "Coating thickness",
+        "unit": "µm",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "plate"
+        ]
+      }
+    ],
+    "steps": [
+      "Clean and activate",
+      "Rack or load parts",
+      "Establish bath conditions",
+      "Apply current",
+      "Rinse",
+      "Inspect deposit"
+    ],
+    "capabilities": [
+      "Surface Preparation",
+      "DC Current Control",
+      "Bath Chemistry Control",
+      "Temperature Control",
+      "Rinsing",
+      "Coating Inspection"
+    ],
+    "limitations": [
+      "Adhesion depends on preparation",
+      "Geometry affects current distribution and thickness uniformity."
+    ],
+    "sourceIds": [
+      "plate"
+    ],
+    "mechanism": "bath",
+    "related": [
+      "anodizing",
+      "abrasive-blasting"
+    ],
+    "reviewStatus": "source-backed-draft",
+    "reviewedAt": null,
+    "updatedAt": "2026-11-16"
+  },
+  {
+    "id": "process:abrasive-blasting",
+    "slug": "abrasive-blasting",
+    "name": "Abrasive Blasting",
+    "family": "Surface Engineering & Finishing",
+    "definition": "A directed abrasive stream cleans or textures a surface. This profile describes gas-driven blasting, not wheel blasting or shot peening.",
+    "aliases": [
+      "Grit blasting",
+      "Microblasting"
+    ],
+    "materials": [
+      "Compatible metals",
+      "Glass",
+      "Ceramics"
+    ],
+    "applications": [
+      "Surface preparation",
+      "Cleaning"
+    ],
+    "inputs": [
+      "Workpiece",
+      "Abrasive",
+      "Compressed gas",
+      "Nozzle"
+    ],
+    "outputs": [
+      "Prepared surface",
+      "Dust",
+      "Spent media"
+    ],
+    "parameters": [
+      {
+        "name": "Blast pressure",
+        "unit": "bar",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "blast"
+        ]
+      },
+      {
+        "name": "Media size",
+        "unit": "µm",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "blast"
+        ]
+      },
+      {
+        "name": "Nozzle distance",
+        "unit": "mm",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "blast"
+        ]
+      },
+      {
+        "name": "Exposure time",
+        "unit": "s",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "blast"
+        ]
+      }
+    ],
+    "steps": [
+      "Select media",
+      "Mask protected areas",
+      "Condition gas",
+      "Direct abrasive stream",
+      "Remove residue",
+      "Inspect surface"
+    ],
+    "capabilities": [
+      "Gas Compression",
+      "Abrasive Metering",
+      "Nozzle Positioning",
+      "Dust Collection",
+      "Quality Inspection"
+    ],
+    "limitations": [
+      "Media and intensity must suit the substrate",
+      "Cleaning and controlled material removal are different objectives."
+    ],
+    "sourceIds": [
+      "blast"
+    ],
+    "mechanism": "jet",
+    "related": [
+      "abrasive-jet-machining",
+      "anodizing"
+    ],
+    "reviewStatus": "source-backed-draft",
+    "reviewedAt": null,
+    "updatedAt": "2026-11-16"
+  },
+  {
+    "id": "process:annealing",
+    "slug": "annealing",
+    "name": "Annealing",
+    "family": "Heat Treatment",
+    "definition": "A controlled heating and cooling cycle changes a metal microstructure. The intended result depends on the annealing variant and prior condition.",
+    "aliases": [
+      "Full annealing",
+      "Recrystallization annealing"
+    ],
+    "materials": [
+      "Suitable metals and alloys"
+    ],
+    "applications": [
+      "Softening before forming",
+      "Microstructure conditioning"
+    ],
+    "inputs": [
+      "Workpiece",
+      "Thermal energy",
+      "Atmosphere when specified"
+    ],
+    "outputs": [
+      "Annealed workpiece",
+      "Cycle record"
+    ],
+    "parameters": [
+      {
+        "name": "Treatment temperature",
+        "unit": "°C",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "anneal"
+        ]
+      },
+      {
+        "name": "Hold time",
+        "unit": "min",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "anneal"
+        ]
+      },
+      {
+        "name": "Cooling rate",
+        "unit": "°C/min",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "anneal"
+        ]
+      }
+    ],
+    "steps": [
+      "Identify material condition",
+      "Select cycle",
+      "Load furnace",
+      "Heat and hold",
+      "Cool as specified",
+      "Inspect properties"
+    ],
+    "capabilities": [
+      "Controlled Heating",
+      "Temperature Measurement",
+      "Soak-Time Control",
+      "Controlled Cooling",
+      "Property Inspection"
+    ],
+    "limitations": [
+      "Annealing is not one universal schedule",
+      "Normalising is a related but distinct treatment."
+    ],
+    "sourceIds": [
+      "anneal"
+    ],
+    "mechanism": "furnace",
+    "related": [
+      "forging",
+      "rolling",
+      "quench-and-temper"
+    ],
+    "reviewStatus": "source-backed-draft",
+    "reviewedAt": null,
+    "updatedAt": "2026-11-16"
+  },
+  {
+    "id": "process:quench-and-temper",
+    "slug": "quench-and-temper",
+    "name": "Quench and Temper",
+    "family": "Heat Treatment",
+    "definition": "Suitable steel is austenitized and quenched to harden it, then tempered to adjust the hardness–toughness balance.",
+    "aliases": [
+      "Hardening and tempering",
+      "Q&T"
+    ],
+    "materials": [
+      "Hardenable steels"
+    ],
+    "applications": [
+      "Shafts",
+      "Tools"
+    ],
+    "inputs": [
+      "Steel workpiece",
+      "Heat",
+      "Quench medium",
+      "Specified atmosphere"
+    ],
+    "outputs": [
+      "Heat-treated workpiece",
+      "Cycle and inspection records"
+    ],
+    "parameters": [
+      {
+        "name": "Austenitizing temperature",
+        "unit": "°C",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "harden",
+          "temper"
+        ]
+      },
+      {
+        "name": "Hold time",
+        "unit": "min",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "harden",
+          "temper"
+        ]
+      },
+      {
+        "name": "Quench-medium temperature",
+        "unit": "°C",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "harden",
+          "temper"
+        ]
+      },
+      {
+        "name": "Tempering temperature",
+        "unit": "°C",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "harden",
+          "temper"
+        ]
+      }
+    ],
+    "steps": [
+      "Confirm steel and cycle",
+      "Heat to austenitize",
+      "Hold",
+      "Quench",
+      "Temper",
+      "Inspect hardness and distortion"
+    ],
+    "capabilities": [
+      "Controlled Heating",
+      "Temperature Measurement",
+      "Quench Delivery",
+      "Tempering",
+      "Hardness Inspection"
+    ],
+    "limitations": [
+      "Hardenability and section size govern response",
+      "Distortion and cracking must be assessed."
+    ],
+    "sourceIds": [
+      "harden",
+      "temper"
+    ],
+    "mechanism": "furnace",
+    "related": [
+      "annealing",
+      "carburizing"
+    ],
+    "reviewStatus": "source-backed-draft",
+    "reviewedAt": null,
+    "updatedAt": "2026-11-16"
+  },
+  {
+    "id": "process:carburizing",
+    "slug": "carburizing",
+    "name": "Carburizing and Case Hardening",
+    "family": "Heat Treatment",
+    "definition": "Carbon diffuses into the surface of suitable steel at elevated temperature. Subsequent quenching and tempering develop a hard case with a different core response.",
+    "aliases": [
+      "Carburising",
+      "Carburized case hardening"
+    ],
+    "materials": [
+      "Suitable low-carbon carburizing steels"
+    ],
+    "applications": [
+      "Gears",
+      "Wear-loaded components"
+    ],
+    "inputs": [
+      "Steel part",
+      "Carbon-bearing atmosphere",
+      "Heat",
+      "Quench medium"
+    ],
+    "outputs": [
+      "Case-hardened part",
+      "Cycle record"
+    ],
+    "parameters": [
+      {
+        "name": "Carburizing temperature",
+        "unit": "°C",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "carburize"
+        ]
+      },
+      {
+        "name": "Time at temperature",
+        "unit": "h",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "carburize"
+        ]
+      },
+      {
+        "name": "Carbon potential",
+        "unit": "% C",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "carburize"
+        ]
+      },
+      {
+        "name": "Case depth",
+        "unit": "mm",
+        "value": null,
+        "status": "requires-job-specific-selection",
+        "conditions": "Select for the material grade, geometry, equipment, tooling and approved process procedure. No universal operating range is asserted.",
+        "sourceIds": [
+          "carburize"
+        ]
+      }
+    ],
+    "steps": [
+      "Prepare part",
+      "Establish atmosphere",
+      "Heat and diffuse carbon",
+      "Quench",
+      "Temper",
+      "Verify case and hardness"
+    ],
+    "capabilities": [
+      "Controlled Heating",
+      "Atmosphere Control",
+      "Carbon-Potential Control",
+      "Quenching",
+      "Tempering",
+      "Case-Depth Inspection"
+    ],
+    "limitations": [
+      "Case depth and core properties require alloy-specific qualification",
+      "Carburizing is not through hardening."
+    ],
+    "sourceIds": [
+      "carburize"
+    ],
+    "mechanism": "furnace",
+    "related": [
+      "gear-hobbing",
+      "quench-and-temper"
+    ],
+    "reviewStatus": "source-backed-draft",
+    "reviewedAt": null,
+    "updatedAt": "2026-11-16"
+  }
+]

@@ -22,7 +22,7 @@ try{
  const submitted=await request('/api/reports',member,'POST',{page_path:'/processes/drilling',message:'Integration test only: please verify the source reference.'});assert.equal(submitted.status,201);reportId=(await submitted.json()).id;
  assert.ok((await request('/api/reports',member).then(r=>r.json())).some(r=>r.id===reportId));assert.ok(!(await request('/api/reports',other).then(r=>r.json())).some(r=>r.id===reportId));
  assert.equal((await request('/api/reports',member,'PATCH',{id:reportId,status:'resolved',admin_note:'forbidden'})).status,403);
- assert.equal((await request('/api/reports',admin,'PATCH',{id:reportId,status:'resolved',admin_note:'Test review complete.'})).status,200);
+ assert.equal((await request('/api/reports',admin,'PATCH',{id:reportId,status:'resolved',previous_status:'open',admin_note:'Test review complete.'})).status,200);
  assert.equal((await request('/api/reports',member).then(r=>r.json())).find(r=>r.id===reportId).status,'resolved');
  console.log('PASS correction persistence, member isolation, CSRF protection and admin review.');
  const loaded=await request('/api/admin/content?key='+entryKey,admin).then(r=>r.json());assert.equal(loaded.version,0,'Use an untouched test entry');

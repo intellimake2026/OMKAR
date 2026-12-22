@@ -1,10 +1,9 @@
-import { identity } from '@/lib/supabase/server';
 import { GetObjectCommand } from '@aws-sdk/client-s3';
 import { createR2Client } from '@/lib/r2';
 import { importedProcess } from '@/lib/imported-content';
 export const runtime = 'nodejs';
 export async function GET(_request:Request, {params}:{params:Promise<{slug:string;index:string}>}) {
- if(!await identity())return new Response('Unauthorized',{status:401});
+ 
  const {slug,index}=await params;
  if (!/^\d+$/.test(index)) return new Response('Not found',{status:404});
  const entry=importedProcess(slug)?.images?.[Number(index)];

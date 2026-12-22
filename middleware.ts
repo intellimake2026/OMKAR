@@ -2,6 +2,10 @@ import { createServerClient } from '@supabase/ssr';
 import { NextRequest, NextResponse } from 'next/server';
 export async function middleware(request:NextRequest){
  const path=request.nextUrl.pathname;
+ const isRead=request.method==='GET'||request.method==='HEAD';
+ const publicPages=['/','/processes','/machines','/capabilities','/requirements','/search','/learn','/compare','/contribute','/about','/process-library'];
+ const publicAssets=['/api/health/database','/api/catalog','/api/content/','/api/media/','/api/diagram/','/api/illustration/'];
+ if(isRead&&(publicPages.includes(path)||path.startsWith('/processes/')||path.startsWith('/learn/')||publicAssets.some(p=>p.endsWith('/')?path.startsWith(p):path===p)))return NextResponse.next();
  const publicRoute=['/login','/signup','/admin/login','/auth/confirm','/api/auth/logout'].includes(path);
  let response=NextResponse.next({request});
  const client=createServerClient(process.env.NEXT_PUBLIC_OMKAR_SUPABASE_URL!,process.env.NEXT_PUBLIC_OMKAR_SUPABASE_PUBLISHABLE_KEY!,{cookies:{getAll:()=>request.cookies.getAll(),setAll:items=>{items.forEach(({name,value})=>request.cookies.set(name,value));response=NextResponse.next({request});items.forEach(({name,value,options})=>response.cookies.set(name,value,options));}}});
